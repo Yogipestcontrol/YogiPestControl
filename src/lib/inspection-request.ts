@@ -9,6 +9,7 @@ import {
   sendLeadNotification,
   subjectSafe,
 } from "@/lib/leads";
+import { forwardLeadToOffice } from "@/lib/office-intake";
 
 /**
  * One place for "a customer asked for a free inspection": validation, normalization,
@@ -398,6 +399,20 @@ export async function submitInspectionRequest(
       }),
     });
   }
+
+  forwardLeadToOffice({
+    source: agent ? "chatgpt" : "web_booking",
+    name: v.name,
+    email: v.email,
+    phone: v.phone,
+    address: v.address,
+    city: v.cityName,
+    zip: v.zip,
+    pest: v.pestName,
+    preferredDate: v.date,
+    preferredWindow: v.time,
+    message: `${flag}${v.notes}`.trim() || null,
+  });
 
   return {
     ok: true,

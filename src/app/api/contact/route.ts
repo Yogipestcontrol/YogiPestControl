@@ -10,6 +10,7 @@ import {
   sendLeadNotification,
   subjectSafe,
 } from "@/lib/leads";
+import { forwardLeadToOffice } from "@/lib/office-intake";
 
 export async function POST(request: Request) {
   try {
@@ -74,6 +75,17 @@ export async function POST(request: Request) {
         html: contactConfirmationEmail({ name: safe.name }),
       });
     }
+
+    forwardLeadToOffice({
+      source: source === "free-inspection" ? "free_inspection" : "contact",
+      name: String(name),
+      email: hasEmail ? email : null,
+      phone: String(phone),
+      address: address || null,
+      zip: zip || null,
+      pest: typeof service === "string" && service ? service : null,
+      message: `${flag}${message}`.trim() || null,
+    });
 
     return NextResponse.json({ success: true });
   } catch (error) {
