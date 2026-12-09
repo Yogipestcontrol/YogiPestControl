@@ -10,10 +10,13 @@ import { trackPhoneClick, trackBookClick } from "@/lib/analytics";
 
 export function CTABanner({
   headline = "Ready to Get Rid of Pests?",
-  subtext = "Schedule your free inspection today. Same-day service available.",
+  subtext = "Schedule your free inspection. Open 7 days a week, 8 AM to 8 PM.",
+  bookHref = "/book",
 }: {
   headline?: string;
   subtext?: string;
+  /** Booking link, ideally prefilled: /book?pest=<service>&city=<city>. */
+  bookHref?: string;
 }) {
   return (
     <section className="relative overflow-hidden bg-primary py-20 sm:py-24">
@@ -34,7 +37,7 @@ export function CTABanner({
         <AnimateIn delay={0.4}>
           <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <Link
-              href="/book"
+              href={bookHref}
               onClick={() => trackBookClick("cta_banner")}
               className="inline-flex items-center gap-2 rounded-xl bg-accent px-8 py-4 text-base font-bold text-primary-dark shadow-lg transition-all duration-300 hover:-translate-y-0.5 hover:bg-accent-light hover:shadow-[0_8px_25px_rgba(212,168,67,0.4)]"
             >

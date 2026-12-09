@@ -1,9 +1,13 @@
 import type { CityServicePage } from "./local-seo-types";
+import { CITY_SERVICE_PAGES_MONEY_1 } from "./city-services-money-1";
+import { CITY_SERVICE_PAGES_MONEY_2 } from "./city-services-money-2";
+import { CITY_SERVICE_PAGES_MONEY_3 } from "./city-services-money-3";
+import { CITY_SERVICE_PAGES_MONEY_4 } from "./city-services-money-4";
 
 // City × service pages. Only built where Search Console shows real demand for the pair.
 // Each page is written from scratch for its city (geography, housing, yard types, FAQs).
 // Prices must stay inside the ranges on /pest-control-cost and the FAQs in services.ts.
-export const CITY_SERVICE_PAGES: CityServicePage[] = [
+const BASE_CITY_SERVICE_PAGES: CityServicePage[] = [
   // ─────────────────────────────────────────────────────────────
   // 1. Costa Mesa × Mosquito Control
   // ─────────────────────────────────────────────────────────────
@@ -510,6 +514,22 @@ export const CITY_SERVICE_PAGES: CityServicePage[] = [
     ],
     updated: "2026-10-19",
   },
+];
+
+// Rodent control and wildlife trapping pages for the top OC and LA cities. A later entry
+// replaces an earlier one with the same city + service (the improved Costa Mesa rodent page).
+const pairKey = (p: CityServicePage) => `${p.citySlug}/${p.serviceSlug}`;
+const MONEY_PAGES = [
+  ...CITY_SERVICE_PAGES_MONEY_1,
+  ...CITY_SERVICE_PAGES_MONEY_2,
+  ...CITY_SERVICE_PAGES_MONEY_3,
+  ...CITY_SERVICE_PAGES_MONEY_4,
+];
+const replaced = new Set(MONEY_PAGES.map(pairKey));
+
+export const CITY_SERVICE_PAGES: CityServicePage[] = [
+  ...BASE_CITY_SERVICE_PAGES.filter((p) => !replaced.has(pairKey(p))),
+  ...MONEY_PAGES,
 ];
 
 export const getCityServicePage = (citySlug: string, serviceSlug: string) =>

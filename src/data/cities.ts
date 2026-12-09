@@ -1,3 +1,9 @@
+import { CITY_DATA_LA_1 } from "./cities-la-1";
+import { CITY_DATA_LA_2 } from "./cities-la-2";
+import { CITY_DATA_LA_3 } from "./cities-la-3";
+import { CITY_DATA_LA_4 } from "./cities-la-4";
+import { LAGUNA_WOODS_CITY } from "./laguna-woods";
+
 export interface CityFAQ {
   question: string;
   answer: string;
@@ -17,7 +23,7 @@ export interface CityData {
   lng: number;
 }
 
-export const CITY_DATA: CityData[] = [
+const OC_CITY_DATA: CityData[] = [
   {
     slug: "anaheim",
     name: "Anaheim",
@@ -1072,6 +1078,16 @@ export const CITY_DATA: CityData[] = [
     lat: 33.5472,
     lng: -117.6353,
   },
+];
+
+/** Every city page: Orange County first, then southeast Los Angeles County. */
+export const CITY_DATA: CityData[] = [
+  ...OC_CITY_DATA,
+  LAGUNA_WOODS_CITY,
+  ...CITY_DATA_LA_1,
+  ...CITY_DATA_LA_2,
+  ...CITY_DATA_LA_3,
+  ...CITY_DATA_LA_4,
 ];
 
 /** Alias for backwards-compatibility with page imports */

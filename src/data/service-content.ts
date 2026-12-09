@@ -1,8 +1,9 @@
 import type { ServiceContent } from "./local-seo-types";
+import { SERVICE_CONTENT_MONEY } from "./service-content-money";
 
 // Upgraded content for service pages. Pages without an entry render the base servicesData content.
 // Prices must agree with /pest-control-cost and the base FAQs in services.ts.
-export const SERVICE_CONTENT: ServiceContent[] = [
+const BASE_SERVICE_CONTENT: ServiceContent[] = [
   // ───────────────────────────── Rodent control ─────────────────────────────
   {
     slug: "rodent-control",
@@ -626,6 +627,13 @@ export const SERVICE_CONTENT: ServiceContent[] = [
     ],
     updated: "2026-10-19",
   },
+];
+
+// The full exclusion, attic cleanout and wildlife guides replace any entry with the same slug.
+const moneySlugs = new Set(SERVICE_CONTENT_MONEY.map((s) => s.slug));
+export const SERVICE_CONTENT: ServiceContent[] = [
+  ...BASE_SERVICE_CONTENT.filter((s) => !moneySlugs.has(s.slug)),
+  ...SERVICE_CONTENT_MONEY,
 ];
 
 export const getServiceContent = (slug: string) => SERVICE_CONTENT.find((s) => s.slug === slug);

@@ -2,6 +2,11 @@ import type { CityContent } from "./local-seo-types";
 import { CITY_CONTENT_2 } from "./city-content-2";
 import { CITY_CONTENT_3 } from "./city-content-3";
 import { CITY_CONTENT_4 } from "./city-content-4";
+import { CITY_CONTENT_LA_1 } from "./city-content-la-1";
+import { CITY_CONTENT_LA_2 } from "./city-content-la-2";
+import { CITY_CONTENT_LA_3 } from "./city-content-la-3";
+import { CITY_CONTENT_LA_4 } from "./city-content-la-4";
+import { LAGUNA_WOODS_CONTENT } from "./laguna-woods";
 
 // Upgraded content for priority city pages. Pages without an entry render the base CITY_DATA content.
 // Prices must stay consistent with /pest-control-cost.
@@ -926,6 +931,16 @@ export const CITY_CONTENT: CityContent[] = [
   },
 ];
 
-const ALL_CITY_CONTENT = [...CITY_CONTENT, ...CITY_CONTENT_2, ...CITY_CONTENT_3, ...CITY_CONTENT_4];
+const ALL_CITY_CONTENT = [
+  ...CITY_CONTENT,
+  ...CITY_CONTENT_2,
+  ...CITY_CONTENT_3,
+  ...CITY_CONTENT_4,
+  LAGUNA_WOODS_CONTENT,
+  ...CITY_CONTENT_LA_1,
+  ...CITY_CONTENT_LA_2,
+  ...CITY_CONTENT_LA_3,
+  ...CITY_CONTENT_LA_4,
+];
 
 export const getCityContent = (slug: string) => ALL_CITY_CONTENT.find((c) => c.slug === slug);

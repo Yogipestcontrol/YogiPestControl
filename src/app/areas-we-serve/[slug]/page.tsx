@@ -6,7 +6,7 @@ import { Phone, ArrowRight, MapPin, CheckCircle } from "lucide-react";
 import { CITY_DATA } from "@/data/cities";
 import { CTABanner } from "@/components/CTABanner";
 import { GuaranteeBadges } from "@/components/GuaranteeBadges";
-import { SITE_CONFIG, SERVICES } from "@/lib/constants";
+import { SITE_CONFIG, SERVICES, bookHref } from "@/lib/constants";
 import { getCityHeroImage } from "@/lib/images";
 import { pageMeta, breadcrumbJsonLd, BUSINESS_ID } from "@/lib/seo";
 import { getCityContent } from "@/data/city-content";
@@ -49,6 +49,8 @@ export default async function CityPage({
   const extra = getCityContent(slug);
   const localPages = cityServicePagesFor(slug);
   const allFaqs = [...city.faqs, ...(extra?.extraFaqs ?? [])];
+  const book = bookHref({ city: city.slug });
+  const isLA = city.county === "Los Angeles County";
   const nearby = (extra?.nearby ?? [])
     .map((s) => CITY_DATA.find((c) => c.slug === s))
     .filter((c): c is (typeof CITY_DATA)[number] => Boolean(c));
@@ -82,11 +84,11 @@ export default async function CityPage({
           </h1>
           <p className="mb-8 max-w-2xl text-lg text-white/70">
             {extra?.heroSubtext ??
-              `Licensed, owner-operated pest control for homes and businesses in ${city.name}, based nearby in Tustin. Free inspections and same-day service when available.`}
+              `Licensed, owner-operated pest control for homes and businesses in ${city.name}. Based in Anaheim, with free inspections 7 days a week.`}
           </p>
           <div className="flex flex-col gap-4 sm:flex-row">
             <Link
-              href="/book"
+              href={book}
               className="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-8 py-4 text-base font-semibold text-primary-dark transition-all hover:bg-accent-light hover:shadow-lg"
             >
               Book Free Inspection <ArrowRight className="h-5 w-5" />
@@ -209,10 +211,10 @@ export default async function CityPage({
                   <h3 className="mb-2 text-lg font-bold text-foreground">
                     Get a Free Quote in {city.name}
                   </h3>
-                  <p className="mb-4 text-sm text-muted">Same-day service available</p>
+                  <p className="mb-4 text-sm text-muted">Free inspection. Open 7 days, 8 AM to 8 PM.</p>
                   <div className="flex flex-col gap-3">
                     <Link
-                      href="/book"
+                      href={book}
                       className="rounded-lg bg-accent px-6 py-3 text-center text-sm font-semibold text-primary-dark transition-all hover:bg-accent-light"
                     >
                       Book Free Inspection
@@ -244,7 +246,12 @@ export default async function CityPage({
 
       <CTABanner
         headline={`Need Pest Control in ${city.name}?`}
-        subtext="Schedule your free inspection today. We serve all of Orange County with same-day availability."
+        subtext={
+          isLA
+            ? `Schedule your free inspection. We serve ${city.name} and nearby southeast Los Angeles County cities, plus all of Orange County.`
+            : `Schedule your free inspection. We serve ${city.name} and the rest of Orange County, plus nearby southeast Los Angeles County.`
+        }
+        bookHref={book}
       />
 
       {/* JSON-LD */}
@@ -260,11 +267,13 @@ export default async function CityPage({
             "@type": "Service",
             name: `Pest Control in ${city.name}, CA`,
             serviceType: "Pest control",
+            "@id": `${SITE_CONFIG.url}/areas-we-serve/${city.slug}#service`,
             url: `${SITE_CONFIG.url}/areas-we-serve/${city.slug}`,
             provider: { "@id": BUSINESS_ID },
             areaServed: {
               "@type": "City",
               name: `${city.name}, CA`,
+              containedInPlace: { "@type": "AdministrativeArea", name: `${city.county}, CA` },
               geo: {
                 "@type": "GeoCoordinates",
                 latitude: city.lat,

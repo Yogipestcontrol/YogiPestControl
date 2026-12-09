@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SITE_CONFIG } from "@/lib/constants";
 
 /** Last substantive site-wide content update (sitemap lastmod). */
-export const CONTENT_UPDATED = "2026-10-19";
+export const CONTENT_UPDATED = "2026-12-08";
 
 export const BUSINESS_ID = `${SITE_CONFIG.url}/#business`;
 export const DEFAULT_OG_IMAGE = {

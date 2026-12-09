@@ -9,7 +9,7 @@ import { CITY_SERVICE_PAGES, getCityServicePage } from "@/data/city-services";
 import { GOOGLE_PROFILE } from "@/data/reviews";
 import { CTABanner } from "@/components/CTABanner";
 import { ContentSections, FAQList, PriceTable, faqJsonLd } from "@/components/ContentBlocks";
-import { SITE_CONFIG } from "@/lib/constants";
+import { SITE_CONFIG, bookHref } from "@/lib/constants";
 import { getCityHeroImage } from "@/lib/images";
 import { pageMeta, breadcrumbJsonLd, BUSINESS_ID } from "@/lib/seo";
 
@@ -44,6 +44,8 @@ export default async function CityServicePage({ params }: { params: Params }) {
   const { slug, service: serviceSlug } = await params;
   const { page, city, service } = resolve(slug, serviceSlug);
   const path = `/areas-we-serve/${city.slug}/${service.slug}`;
+  const book = bookHref({ pest: service.slug, city: city.slug });
+  const isWildlife = service.slug === "wildlife-trapping";
 
   return (
     <>
@@ -68,7 +70,7 @@ export default async function CityServicePage({ params }: { params: Params }) {
           <p className="mb-8 max-w-2xl text-lg text-white/70">{page.heroSubtext}</p>
           <div className="flex flex-col gap-4 sm:flex-row">
             <Link
-              href="/book"
+              href={book}
               className="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-8 py-4 text-base font-semibold text-primary-dark transition-all hover:bg-accent-light hover:shadow-lg"
             >
               Book Free Inspection <ArrowRight className="h-5 w-5" />
@@ -100,7 +102,7 @@ export default async function CityServicePage({ params }: { params: Params }) {
                   All pest control in {city.name}
                 </Link>
                 <Link href={`/services/${service.slug}`} className="font-medium text-primary hover:text-primary-light">
-                  {service.name} across Orange County
+                  {service.name} across Orange and Los Angeles Counties
                 </Link>
               </div>
               <p className="mt-6 text-xs text-muted">Page updated {page.updated}</p>
@@ -110,11 +112,12 @@ export default async function CityServicePage({ params }: { params: Params }) {
               <div className="sticky top-32 rounded-xl border border-border bg-surface p-6">
                 <h2 className="mb-2 text-lg font-bold text-foreground">{service.name} in {city.name}</h2>
                 <p className="mb-4 text-sm text-muted">
-                  Licensed operator {SITE_CONFIG.license}. Free inspection, same-day when available.
+                  Owner-operated. Licensed operator {SITE_CONFIG.license}
+                  {isWildlife ? `, ${SITE_CONFIG.trappingLicenseLabel}` : ""}. Free inspection, open 7 days, 8 AM to 8 PM.
                 </p>
                 <div className="flex flex-col gap-3">
                   <Link
-                    href="/book"
+                    href={book}
                     className="rounded-lg bg-accent px-6 py-3 text-center text-sm font-semibold text-primary-dark transition-all hover:bg-accent-light"
                   >
                     Book Free Inspection
@@ -132,7 +135,7 @@ export default async function CityServicePage({ params }: { params: Params }) {
         </div>
       </section>
 
-      <CTABanner headline={`Need ${service.name.toLowerCase()} in ${city.name}?`} />
+      <CTABanner headline={`Need ${service.name.toLowerCase()} in ${city.name}?`} bookHref={book} />
 
       <script
         type="application/ld+json"
@@ -156,9 +159,11 @@ export default async function CityServicePage({ params }: { params: Params }) {
             serviceType: service.name,
             description: page.summary,
             url: `${SITE_CONFIG.url}${path}`,
+            "@id": `${SITE_CONFIG.url}${path}#service`,
             provider: { "@id": BUSINESS_ID },
             areaServed: {
               "@type": "City",
+              containedInPlace: { "@type": "AdministrativeArea", name: `${city.county}, CA` },
               name: `${city.name}, CA`,
               geo: { "@type": "GeoCoordinates", latitude: city.lat, longitude: city.lng },
             },

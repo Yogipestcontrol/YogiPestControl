@@ -11,7 +11,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "Pest Library: Identify Common Orange County Pests",
   description:
-    "Identify common Orange County pests: roof rats, Argentine ants, German cockroaches, black widows, bed bugs, wildlife and more, with signs and treatment.",
+    "Identify common Orange County and Los Angeles County pests: roof rats, Argentine ants, German cockroaches, black widows, bed bugs, wildlife and more, with signs and treatment.",
   path: "/pests",
 });
 
@@ -20,7 +20,7 @@ const pestCategories = [
   {
     name: "Rodents",
     icon: Rat,
-    description: "Rats, mice, and other rodents that invade Orange County homes",
+    description: "Rats, mice, and other rodents that invade Orange County and LA County homes",
     pests: pestsData.filter((p) =>
       ["norway-rats", "roof-rats"].includes(p.slug)
     ),
@@ -28,7 +28,7 @@ const pestCategories = [
   {
     name: "Insects",
     icon: Bug,
-    description: "Common household insects found throughout Orange County",
+    description: "Common household insects found throughout Orange and LA Counties",
     pests: pestsData.filter((p) =>
       [
         "argentine-ants",
@@ -46,7 +46,7 @@ const pestCategories = [
   {
     name: "Stinging Pests",
     icon: Shield,
-    description: "Wasps, bees, and other stinging insects in Orange County",
+    description: "Wasps, bees, and other stinging insects in Orange and LA Counties",
     pests: pestsData.filter((p) =>
       ["paper-wasps", "yellow-jackets", "honeybees"].includes(p.slug)
     ),
@@ -54,7 +54,7 @@ const pestCategories = [
   {
     name: "Spiders",
     icon: Bug,
-    description: "Common and venomous spiders found in Orange County homes",
+    description: "Common and venomous spiders found in Orange and LA County homes",
     pests: pestsData.filter((p) =>
       ["black-widows", "brown-recluses"].includes(p.slug)
     ),
@@ -62,9 +62,9 @@ const pestCategories = [
   {
     name: "Wildlife",
     icon: Shield,
-    description: "Nuisance wildlife that enters Orange County properties",
+    description: "Nuisance wildlife that enters Orange and LA County properties",
     pests: pestsData.filter((p) =>
-      ["raccoons", "opossums", "squirrels"].includes(p.slug)
+      ["raccoons", "opossums", "skunks", "squirrels"].includes(p.slug)
     ),
   },
 ];

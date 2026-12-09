@@ -1,12 +1,14 @@
-import { Clock, CheckCircle, Leaf, ShieldCheck, Heart, Search } from "lucide-react";
+import { Clock, CheckCircle, Camera, ShieldCheck, Heart, Search } from "lucide-react";
 
+// Only facts Yobani has confirmed: no response-time promises, satisfaction guarantees
+// or insurance claims.
 const badges = [
-  { label: "Same-Day Response", Icon: Clock },
-  { label: "100% Satisfaction Guarantee", Icon: CheckCircle },
-  { label: "Eco-Friendly Products", Icon: Leaf },
-  { label: "Licensed & Insured", Icon: ShieldCheck },
-  { label: "Family & Pet Safe", Icon: Heart },
+  { label: "Owner-Operated", Icon: Heart },
   { label: "Free Inspections", Icon: Search },
+  { label: "Photos of Every Entry Point", Icon: Camera },
+  { label: "1-Year Warranty on Sealing Work", Icon: CheckCircle },
+  { label: "CA License OPR 14866", Icon: ShieldCheck },
+  { label: "Open 7 Days, 8 AM to 8 PM", Icon: Clock },
 ];
 
 export function GuaranteeBadges() {

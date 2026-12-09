@@ -1,3 +1,5 @@
+import { SKUNK_PEST } from "./pests-skunk";
+
 export interface PestData {
   slug: string;
   commonName: string;
@@ -10,7 +12,7 @@ export interface PestData {
   relatedServiceSlug: string;
 }
 
-export const pestsData: PestData[] = [
+const BASE_PESTS: PestData[] = [
   {
     slug: "argentine-ants",
     commonName: "Argentine Ants",
@@ -456,3 +458,5 @@ export const pestsData: PestData[] = [
     relatedServiceSlug: "wildlife-trapping",
   },
 ];
+
+export const pestsData: PestData[] = [...BASE_PESTS, SKUNK_PEST];

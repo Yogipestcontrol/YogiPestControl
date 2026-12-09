@@ -56,9 +56,47 @@ export const heroImages = {
   realPhoto3: "/images/heroes/real-photo-3.jpg",
 };
 
-// City hero images — Gemini Imagen 4.0 generated (one per city)
+// City hero images, Gemini Imagen 4.0 generated (one per city). Cities without their
+// own file yet (Laguna Woods and the Los Angeles County cities) use the areas hero.
+const CITY_HERO_SLUGS = new Set<string>([
+  "aliso-viejo",
+  "anaheim",
+  "brea",
+  "buena-park",
+  "costa-mesa",
+  "cypress",
+  "dana-point",
+  "fountain-valley",
+  "fullerton",
+  "garden-grove",
+  "huntington-beach",
+  "irvine",
+  "la-habra",
+  "la-palma",
+  "ladera-ranch",
+  "laguna-beach",
+  "laguna-hills",
+  "laguna-niguel",
+  "lake-forest",
+  "los-alamitos",
+  "mission-viejo",
+  "newport-beach",
+  "orange",
+  "placentia",
+  "rancho-santa-margarita",
+  "san-clemente",
+  "san-juan-capistrano",
+  "santa-ana",
+  "seal-beach",
+  "stanton",
+  "tustin",
+  "villa-park",
+  "westminster",
+  "yorba-linda",
+]);
+
 export function getCityHeroImage(slug: string): string {
-  return `/images/cities/${slug}.jpg`;
+  return CITY_HERO_SLUGS.has(slug) ? `/images/cities/${slug}.jpg` : heroImages.areas;
 }
 
 // Logo
