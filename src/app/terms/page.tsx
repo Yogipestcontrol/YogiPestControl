@@ -5,7 +5,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Terms of Use",
-  description: "Terms for using the Yogi's Pest Control website, online booking requests and price estimates.",
+  description: "Terms for using the Yogis Pest Control website, online booking requests and price estimates.",
   path: "/terms",
 });
 

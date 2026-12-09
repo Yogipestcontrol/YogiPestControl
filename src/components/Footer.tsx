@@ -16,7 +16,7 @@ export function Footer() {
           {/* Company info */}
           <div>
             <h3 className="mb-4 text-lg font-bold">
-              Yogi&apos;s<span className="text-accent"> Pest Control</span>
+              Yogis<span className="text-accent"> Pest Control</span>
             </h3>
             <p className="mb-6 text-sm leading-relaxed text-white/70">
               Owner-operated pest control for homes and businesses in Orange County and southeast Los Angeles County, CA.
@@ -42,6 +42,7 @@ export function Footer() {
                 <ShieldCheck className="h-4 w-4 shrink-0" />
                 CDFW Trapping License {SITE_CONFIG.trappingLicense}
               </div>
+              <div className="text-white/70">Se habla español</div>
               <a
                 href={GOOGLE_PROFILE.mapsUrl}
                 target="_blank"

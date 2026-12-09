@@ -43,8 +43,8 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
   title: {
-    default: "Pest Control in Orange County & LA County, CA | Yogi's Pest Control",
-    template: "%s | Yogi's Pest Control",
+    default: "Pest Control in Orange County & LA County, CA | Yogis Pest Control",
+    template: "%s | Yogis Pest Control",
   },
   description:
     "Owner-operated pest control in Orange County and southeast LA County, based in Santa Ana. Rats, attic cleanouts, wildlife and more. 5.0 on Google. 714-323-8262.",
@@ -116,8 +116,9 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "HomeAndConstructionBusiness",
               "@id": BUSINESS_ID,
-              name: "Yogi's Pest Control",
+              name: "Yogis Pest Control",
               url: SITE_CONFIG.url,
+              knowsLanguage: ["en", "es"],
               logo: "https://yogispestcontrol.com/images/logo-transparent.png",
               image: "https://yogispestcontrol.com/images/logo-full.jpg",
               telephone: "+1-714-323-8262",

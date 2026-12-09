@@ -10,11 +10,11 @@ export const LAGUNA_WOODS_CITY: CityData = {
   county: "Orange County",
   state: "CA",
   priority: "low",
-  metaTitle: "Pest Control in Laguna Woods, CA | Yogi's Pest Control",
+  metaTitle: "Pest Control in Laguna Woods, CA | Yogis Pest Control",
   metaDescription:
     "Laguna Woods pest control for roof rats, ants, roaches and spiders in Village manors and nearby homes. Owner-operated, free inspection, open 7 days a week.",
   content:
-    "Laguna Woods is a small city with one very large neighbor inside it. Laguna Woods Village, which opened in 1964 as Leisure World, covers roughly ninety percent of the city, and the city itself only incorporated in 1999. Most homes are condos and co-op manors in low buildings with shared walls, shared attics and long runs of landscaping between them. That layout shapes the pest work. Argentine ants follow irrigation lines and foundation edges into kitchens and bathrooms, especially in hot weather. German cockroaches move between units through plumbing chases, so one unit with a problem can affect the units around it. Roof rats live in the mature trees, ivy and shrubs that sixty years of landscaping have produced, and they get into attics and carports through gaps at the roofline. Spiders, including black widows, settle in carports, patio storage and garden areas. Yogi's Pest Control is owned and run by Yobani Arreola, who does every inspection and treatment himself. The inspection is free, and for rodent work the estimate includes photos of each entry point he finds. Because many residents rent or own within a mutual with its own rules, he will talk through who handles what before any work starts. Open 7 days a week, 8 AM to 8 PM.",
+    "Laguna Woods is a small city with one very large neighbor inside it. Laguna Woods Village, which opened in 1964 as Leisure World, covers roughly ninety percent of the city, and the city itself only incorporated in 1999. Most homes are condos and co-op manors in low buildings with shared walls, shared attics and long runs of landscaping between them. That layout shapes the pest work. Argentine ants follow irrigation lines and foundation edges into kitchens and bathrooms, especially in hot weather. German cockroaches move between units through plumbing chases, so one unit with a problem can affect the units around it. Roof rats live in the mature trees, ivy and shrubs that sixty years of landscaping have produced, and they get into attics and carports through gaps at the roofline. Spiders, including black widows, settle in carports, patio storage and garden areas. Yogis Pest Control is owned and run by Yobani Arreola, who does every inspection and treatment himself. The inspection is free, and for rodent work the estimate includes photos of each entry point he finds. Because many residents rent or own within a mutual with its own rules, he will talk through who handles what before any work starts. Open 7 days a week, 8 AM to 8 PM.",
   faqs: [
     {
       question: "Do you service homes inside Laguna Woods Village?",
@@ -107,7 +107,7 @@ export const LAGUNA_WOODS_CONTENT: CityContent = {
     {
       question: "Where are you based?",
       answer:
-        "Yogi's Pest Control is based in Santa Ana and serves all of Orange County, including Laguna Woods. We are open 7 days a week, 8 AM to 8 PM. Call 714-323-8262.",
+        "Yogis Pest Control is based in Santa Ana and serves all of Orange County, including Laguna Woods. We are open 7 days a week, 8 AM to 8 PM. Call 714-323-8262.",
     },
     {
       question: "Do you use rat poison inside the Village?",

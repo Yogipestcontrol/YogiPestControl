@@ -63,7 +63,7 @@ const costFaqs = [
   {
     question: "How much does a pest control inspection cost?",
     answer:
-      "At Yogi's Pest Control, inspections are always free. We will assess your property, identify the pest problem, and provide a detailed quote at no charge and with no obligation.",
+      "At Yogis Pest Control, inspections are always free. We will assess your property, identify the pest problem, and provide a detailed quote at no charge and with no obligation.",
   },
   {
     question: "Is a recurring pest control plan worth the cost?",

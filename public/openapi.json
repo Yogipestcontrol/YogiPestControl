@@ -1,9 +1,9 @@
 {
   "openapi": "3.1.0",
   "info": {
-    "title": "Yogi's Pest Control — Free Inspection Requests",
+    "title": "Yogis Pest Control — Free Inspection Requests",
     "version": "1.0.0",
-    "description": "Book a free pest inspection with Yogi's Pest Control, a licensed, owner-operated company based in Santa Ana serving Orange County and southeast Los Angeles County, CA (OPR 14866, CDFW TP-10962). The owner calls to confirm the time."
+    "description": "Book a free pest inspection with Yogis Pest Control, a licensed, owner-operated company based in Santa Ana serving Orange County and southeast Los Angeles County, CA (OPR 14866, CDFW TP-10962). The owner calls to confirm the time."
   },
   "servers": [
     {
@@ -15,7 +15,7 @@
       "post": {
         "operationId": "requestInspection",
         "summary": "Request a free pest inspection",
-        "description": "Submits a free inspection request to Yogi's Pest Control. Only call after collecting every required detail and reading it back, and only once the customer explicitly confirms (customerConfirmed=true). Never call twice for the same request.",
+        "description": "Submits a free inspection request to Yogis Pest Control. Only call after collecting every required detail and reading it back, and only once the customer explicitly confirms (customerConfirmed=true). Never call twice for the same request.",
         "x-openai-isConsequential": true,
         "requestBody": {
           "required": true,
@@ -29,7 +29,7 @@
         },
         "responses": {
           "200": {
-            "description": "The request was delivered to Yogi's Pest Control. Relay `message` to the customer.",
+            "description": "The request was delivered to Yogis Pest Control. Relay `message` to the customer.",
             "content": {
               "application/json": {
                 "schema": {

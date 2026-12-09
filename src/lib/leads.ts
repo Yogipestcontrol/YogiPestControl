@@ -8,8 +8,8 @@ function resend(): Resend {
 }
 
 export const LEAD_INBOX = "yobani.a@yogispestcontrol.com";
-const FROM_LEADS = "Yogi's Pest Control <leads@yogispestcontrol.com>";
-const FROM_NOREPLY = "Yogi's Pest Control <noreply@yogispestcontrol.com>";
+const FROM_LEADS = "Yogis Pest Control <leads@yogispestcontrol.com>";
+const FROM_NOREPLY = "Yogis Pest Control <noreply@yogispestcontrol.com>";
 
 /** Escape user input before it is placed in email HTML. */
 export function escapeHtml(value: unknown): string {

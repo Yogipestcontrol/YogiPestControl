@@ -10,7 +10,7 @@ export const CITY_CONTENT_LA_4: CityContent[] = [
     metaDescription:
       "Hacienda Heights rat and wildlife control: attic trapping, raccoon and skunk removal, sealing with a 1-year warranty. Free inspection. Call 714-323-8262.",
     heroSubtext:
-      "Yogi's Pest Control removes roof rats from attics and raccoons, skunks and opossums from under homes in Hacienda Heights. Owner Yobani Arreola inspects for free, photographs each entry point, and quotes trapping and sealing separately.",
+      "Yogis Pest Control removes roof rats from attics and raccoons, skunks and opossums from under homes in Hacienda Heights. Owner Yobani Arreola inspects for free, photographs each entry point, and quotes trapping and sealing separately.",
     sections: [
       {
         heading: "Roof Rats in Hacienda Heights Attics",
@@ -29,7 +29,7 @@ export const CITY_CONTENT_LA_4: CityContent[] = [
         heading: "Raccoons, Skunks and Opossums Coming Down From the Puente Hills",
         body: [
           "The Puente Hills Preserve runs along the south side of Hacienda Heights, with the Hacienda Hills trailhead at Seventh Avenue and Orange Grove Avenue and Turnbull Canyon farther west. Homes that back onto that open land see wildlife almost every night. Raccoons go for pet food and koi ponds, opossums eat fallen fruit, and skunks dig lawns for grubs. The real trouble starts when one of them finds a way under the house, a deck or a shed and decides to stay.",
-          "Yogi's holds a California Department of Fish and Wildlife trapping license, TP-10962, which a pest control company needs before it can trap raccoons, skunks or opossums for hire. We find the opening, set traps, remove the animal humanely, and then close the space with heavy mesh. In spring we check for young before sealing anything, because closing a mother out and her babies in creates a much worse problem.",
+          "Yogis holds a California Department of Fish and Wildlife trapping license, TP-10962, which a pest control company needs before it can trap raccoons, skunks or opossums for hire. We find the opening, set traps, remove the animal humanely, and then close the space with heavy mesh. In spring we check for young before sealing anything, because closing a mother out and her babies in creates a much worse problem.",
         ],
         link: { href: "/services/wildlife-trapping", label: "Wildlife trapping and removal" },
       },
@@ -100,13 +100,13 @@ export const CITY_CONTENT_LA_4: CityContent[] = [
     metaDescription:
       "Rowland Heights pest control: roof rats and raccoons near the Puente Hills, restaurant roach service on Colima Road. Licensed owner-operator. 714-323-8262.",
     heroSubtext:
-      "Yogi's Pest Control handles attic rats and wildlife in Rowland Heights homes, and recurring roach and rodent service for restaurants along Colima Road. Free inspection, photos of every entry point, open 7 days.",
+      "Yogis Pest Control handles attic rats and wildlife in Rowland Heights homes, and recurring roach and rodent service for restaurants along Colima Road. Free inspection, photos of every entry point, open 7 days.",
     sections: [
       {
         heading: "Roof Rats and Wildlife in Rowland Heights Hillside Homes",
         body: [
           "The south side of Rowland Heights climbs into the Puente Hills, and the streets off Pathfinder Road and around Schabarum Regional Park sit against hundreds of acres of brush, oak and grassland. Schabarum alone is about 575 acres, most of it left wild, and the Schabarum Extension Trail connects it to Pathfinder Park. That much cover means raccoons, opossums, skunks and roof rats are part of daily life for the homes along its edge.",
-          "Roof rats move from the hillside into pines, palms and fruit trees and then onto the roof. Raccoons pull up loose roof vents and tear into attic spaces, especially in spring when females are looking for a place to have young. Skunks and opossums prefer the dark space under decks and raised floors, which sloped lots here have plenty of. We trap and remove what's inside, check for young before sealing, and close the openings with steel mesh and sheet metal. Yogi's holds California wildlife trapping license TP-10962.",
+          "Roof rats move from the hillside into pines, palms and fruit trees and then onto the roof. Raccoons pull up loose roof vents and tear into attic spaces, especially in spring when females are looking for a place to have young. Skunks and opossums prefer the dark space under decks and raised floors, which sloped lots here have plenty of. We trap and remove what's inside, check for young before sealing, and close the openings with steel mesh and sheet metal. Yogis holds California wildlife trapping license TP-10962.",
         ],
         link: { href: "/services/wildlife-trapping", label: "Wildlife trapping and removal" },
       },
@@ -189,7 +189,7 @@ export const CITY_CONTENT_LA_4: CityContent[] = [
     metaDescription:
       "Diamond Bar pest control for roof rats in tile roofs, raccoons, skunks and gophers on hillside lots. Free inspection with photos: 714-323-8262.",
     heroSubtext:
-      "Yogi's Pest Control traps roof rats and removes raccoons, skunks and opossums from Diamond Bar homes, then seals the tile eaves, vents and crawl spaces they used. Free inspection with photos, one-year warranty on sealing.",
+      "Yogis Pest Control traps roof rats and removes raccoons, skunks and opossums from Diamond Bar homes, then seals the tile eaves, vents and crawl spaces they used. Free inspection with photos, one-year warranty on sealing.",
     sections: [
       {
         heading: "Roof Rats in Diamond Bar Tile Roofs",
@@ -203,7 +203,7 @@ export const CITY_CONTENT_LA_4: CityContent[] = [
         heading: "Raccoons, Skunks and Opossums From Diamond Bar's Canyons",
         body: [
           "Diamond Bar is threaded with open space: Sycamore Canyon Park along Golden Springs Drive, the Summitridge and Pantera trail systems, the slopes around the Diamond Bar Golf Course next to the 57, and the open land toward Tonner Canyon south of town. Wildlife uses all of it as a highway into residential streets.",
-          "Raccoons tear up roof vents and get into attics, often to have their young in spring. Skunks and opossums move under decks, into gaps under slab additions and into crawl spaces. Homes in The Country Estates and along the ridge streets tend to have larger rooflines and decks over steep slopes, which means more places to check. Yogi's holds California wildlife trapping license TP-10962. We trap and humanely remove the animal, check for young, and then seal the opening so the next one can't use it.",
+          "Raccoons tear up roof vents and get into attics, often to have their young in spring. Skunks and opossums move under decks, into gaps under slab additions and into crawl spaces. Homes in The Country Estates and along the ridge streets tend to have larger rooflines and decks over steep slopes, which means more places to check. Yogis holds California wildlife trapping license TP-10962. We trap and humanely remove the animal, check for young, and then seal the opening so the next one can't use it.",
         ],
         link: { href: "/services/wildlife-trapping", label: "Wildlife trapping and removal" },
       },
@@ -274,7 +274,7 @@ export const CITY_CONTENT_LA_4: CityContent[] = [
     metaDescription:
       "Walnut, CA pest control for roof rats, raccoons, skunks and gophers on larger and horse-property lots. Licensed owner-operator. Call 714-323-8262.",
     heroSubtext:
-      "Yogi's Pest Control traps rats and wildlife on Walnut properties, from tract homes near Valley Boulevard to larger lots on the trail system. Free inspection, photos of each entry point, one-year warranty on sealing.",
+      "Yogis Pest Control traps rats and wildlife on Walnut properties, from tract homes near Valley Boulevard to larger lots on the trail system. Free inspection, photos of each entry point, one-year warranty on sealing.",
     sections: [
       {
         heading: "Rats on Larger Lots and Horse Properties in Walnut",
@@ -293,7 +293,7 @@ export const CITY_CONTENT_LA_4: CityContent[] = [
         heading: "Raccoons, Skunks and Opossums Along Walnut's Trails and Creeks",
         body: [
           "The trails, greenbelts and creek corridors that run between Walnut neighborhoods, past places like Lemon Creek Park, Snow Creek Park and Creekside Park, work as travel routes for wildlife. Raccoons, skunks and opossums can cross much of town without leaving cover, and they find the crawl spaces, deck voids and loose attic vents of the homes along the way.",
-          "We trace the entry, trap and humanely remove the animal, and close the opening with heavy mesh or a one-way door that we check before the final seal. Yogi's holds California wildlife trapping license TP-10962, which is required for a company to trap raccoons, skunks and opossums for hire.",
+          "We trace the entry, trap and humanely remove the animal, and close the opening with heavy mesh or a one-way door that we check before the final seal. Yogis holds California wildlife trapping license TP-10962, which is required for a company to trap raccoons, skunks and opossums for hire.",
         ],
         link: { href: "/services/wildlife-trapping", label: "Wildlife trapping and removal" },
       },
@@ -364,7 +364,7 @@ export const CITY_CONTENT_LA_4: CityContent[] = [
     metaDescription:
       "La Habra Heights rodent, gopher and wildlife control for acre lots, avocado groves and outbuildings. Licensed owner-operator. Call 714-323-8262.",
     heroSubtext:
-      "Yogi's Pest Control traps roof rats, gophers and wildlife on La Habra Heights acre lots and groves. Yobani Arreola walks the whole property on a free inspection and photographs each entry point on every building.",
+      "Yogis Pest Control traps roof rats, gophers and wildlife on La Habra Heights acre lots and groves. Yobani Arreola walks the whole property on a free inspection and photographs each entry point on every building.",
     sections: [
       {
         heading: "Roof Rats in La Habra Heights Avocado and Citrus Groves",
@@ -391,7 +391,7 @@ export const CITY_CONTENT_LA_4: CityContent[] = [
         heading: "Raccoons, Skunks and Opossums From Powder Canyon and the Puente Hills",
         body: [
           "La Habra Heights sits in the Puente Hills, and the Puente Hills Preserve, including Powder Canyon, is right next door. Raccoons, skunks and opossums move freely between the preserve, the groves and the houses. Hillside homes here often have decks over slopes and raised floors with crawl-space vents, and those are the spaces animals den in.",
-          "Yogi's holds California wildlife trapping license TP-10962. We locate the entry, trap and humanely remove the animal, check for young in spring, and then close the opening with heavy mesh. California doesn't allow trapped raccoons, skunks or opossums to be relocated, so we never promise that.",
+          "Yogis holds California wildlife trapping license TP-10962. We locate the entry, trap and humanely remove the animal, check for young in spring, and then close the opening with heavy mesh. California doesn't allow trapped raccoons, skunks or opossums to be relocated, so we never promise that.",
         ],
         link: { href: "/services/wildlife-trapping", label: "Wildlife trapping and removal" },
       },

@@ -60,6 +60,7 @@ export function getBusinessInfo() {
     guides: HUB_GUIDES,
     license: SITE_CONFIG.licenseLabel,
     licenseNumber: SITE_CONFIG.license,
+    languages: "English and Spanish (Yobani speaks Spanish with customers)",
     trappingLicense: SITE_CONFIG.trappingLicenseLabel,
     trappingLicenseNumber: SITE_CONFIG.trappingLicense,
     basedIn: SITE_CONFIG.addressLine,

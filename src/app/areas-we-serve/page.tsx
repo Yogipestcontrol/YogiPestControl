@@ -10,7 +10,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "Pest Control Service Areas in Orange County & LA County",
   description:
-    "Yogi's Pest Control serves every Orange County city and southeast LA County from Long Beach to Diamond Bar, based in Santa Ana. Free inspections. 714-323-8262.",
+    "Yogis Pest Control serves every Orange County city and southeast LA County from Long Beach to Diamond Bar, based in Santa Ana. Free inspections. 714-323-8262.",
   path: "/areas-we-serve",
 });
 

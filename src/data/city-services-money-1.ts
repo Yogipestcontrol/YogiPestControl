@@ -21,7 +21,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
     heroSubtext:
       "Roof rats in tile-roof attics, mice in garages near new construction: owner-operator Yobani Arreola inspects, traps and seals Irvine homes himself.",
     summary:
-      "Yogi's Pest Control removes rats from attics in Irvine. Owner-operator Yobani Arreola inspects the attic and exterior entry points for free, then quotes trapping, exclusion, and any cleanup separately. Trapping with follow-up visits typically runs $200 to $500, sealing runs $300 to $1,500 or more depending on the number of openings, and the exact price comes after the inspection. Exclusion work carries a one-year warranty.",
+      "Yogis Pest Control removes rats from attics in Irvine. Owner-operator Yobani Arreola inspects the attic and exterior entry points for free, then quotes trapping, exclusion, and any cleanup separately. Trapping with follow-up visits typically runs $200 to $500, sealing runs $300 to $1,500 or more depending on the number of openings, and the exact price comes after the inspection. Exclusion work carries a one-year warranty.",
     sections: [
       {
         heading: "Why Irvine Gets Roof Rats, Even in Planned Villages",
@@ -92,7 +92,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
       {
         question: "Who removes rats from attics in Irvine?",
         answer:
-          "Yogi's Pest Control does. Owner-operator Yobani Arreola (CA Structural Pest Control Board license OPR 14866) inspects the attic and roofline for free, photographs each entry point, then traps, seals and follows up until activity stops. Call 714-323-8262.",
+          "Yogis Pest Control does. Owner-operator Yobani Arreola (CA Structural Pest Control Board license OPR 14866) inspects the attic and roofline for free, photographs each entry point, then traps, seals and follows up until activity stops. Call 714-323-8262.",
       },
       {
         question: "How much does rat removal cost in Irvine?",
@@ -136,7 +136,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
     heroSubtext:
       "Raccoons from the lakes and greenbelts, skunks and opossums from the canyons: humane wildlife removal and sealing by a CDFW-licensed trapper.",
     summary:
-      "Yogi's Pest Control traps and removes raccoons, skunks, opossums and tree squirrels from Irvine attics, crawl spaces, decks and sheds, then seals the opening so another animal can't move in. Owner-operator Yobani Arreola holds a CDFW trapping license (TP-10962) and a Structural Pest Control Board license (OPR 14866). Wildlife trapping typically runs $250 to $600, sealing is quoted separately, and the exact price comes after a free inspection.",
+      "Yogis Pest Control traps and removes raccoons, skunks, opossums and tree squirrels from Irvine attics, crawl spaces, decks and sheds, then seals the opening so another animal can't move in. Owner-operator Yobani Arreola holds a CDFW trapping license (TP-10962) and a Structural Pest Control Board license (OPR 14866). Wildlife trapping typically runs $250 to $600, sealing is quoted separately, and the exact price comes after a free inspection.",
     sections: [
       {
         heading: "Where Irvine's Wildlife Comes From",
@@ -195,7 +195,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
       {
         question: "Who removes raccoons from attics in Irvine?",
         answer:
-          "Yogi's Pest Control. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962), traps and removes the raccoon humanely, and seals the openings it used. The inspection is free. Call 714-323-8262.",
+          "Yogis Pest Control. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962), traps and removes the raccoon humanely, and seals the openings it used. The inspection is free. Call 714-323-8262.",
       },
       {
         question: "How much does raccoon or skunk removal cost in Irvine?",
@@ -234,7 +234,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
     heroSubtext:
       "Citrus-grove roof rats in Old Town, rats over Tustin Ranch tile roofs and mice in new Tustin Legacy homes, handled start to finish by the owner.",
     summary:
-      "Yogi's Pest Control removes rats and mice from Tustin homes. Owner-operator Yobani Arreola inspects the attic, crawl space, garage and roofline for free, photographs each entry point, then quotes trapping, sealing and any cleanup separately. Trapping with follow-up visits typically runs $200 to $500 and sealing typically $300 to $1,500 or more, with the exact price set after the inspection and a one-year warranty on exclusion work.",
+      "Yogis Pest Control removes rats and mice from Tustin homes. Owner-operator Yobani Arreola inspects the attic, crawl space, garage and roofline for free, photographs each entry point, then quotes trapping, sealing and any cleanup separately. Trapping with follow-up visits typically runs $200 to $500 and sealing typically $300 to $1,500 or more, with the exact price set after the inspection and a one-year warranty on exclusion work.",
     sections: [
       {
         heading: "Tustin's Citrus History Still Feeds Its Roof Rats",
@@ -295,7 +295,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
       {
         question: "Who does rat removal in Tustin?",
         answer:
-          "Yogi's Pest Control. Owner-operator Yobani Arreola, license OPR 14866, does the inspection, trapping, sealing and follow-up himself. Inspections are free. Call 714-323-8262, 7 days a week, 8 AM to 8 PM.",
+          "Yogis Pest Control. Owner-operator Yobani Arreola, license OPR 14866, does the inspection, trapping, sealing and follow-up himself. Inspections are free. Call 714-323-8262, 7 days a week, 8 AM to 8 PM.",
       },
       {
         question: "How much does rodent control cost in Tustin?",
@@ -334,7 +334,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
     heroSubtext:
       "Skunks under Old Town raised floors, raccoons and opossums from Peters Canyon: trapping, removal and sealing by a CDFW-licensed trapper.",
     summary:
-      "Yogi's Pest Control traps and removes skunks, raccoons, opossums and tree squirrels from Tustin crawl spaces, attics, decks and sheds, then seals the opening so another animal can't move in. Owner-operator Yobani Arreola holds CDFW trapping license TP-10962. Wildlife trapping typically costs $250 to $600, sealing is quoted separately, and the exact price comes after a free inspection.",
+      "Yogis Pest Control traps and removes skunks, raccoons, opossums and tree squirrels from Tustin crawl spaces, attics, decks and sheds, then seals the opening so another animal can't move in. Owner-operator Yobani Arreola holds CDFW trapping license TP-10962. Wildlife trapping typically costs $250 to $600, sealing is quoted separately, and the exact price comes after a free inspection.",
     sections: [
       {
         heading: "Skunks and Opossums Under Tustin Houses",
@@ -394,7 +394,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
       {
         question: "Who removes skunks from under houses in Tustin?",
         answer:
-          "Yogi's Pest Control. Owner-operator Yobani Arreola holds CDFW trapping license TP-10962. He finds the den, traps and removes the skunk humanely, and seals the opening. The inspection is free. Call 714-323-8262.",
+          "Yogis Pest Control. Owner-operator Yobani Arreola holds CDFW trapping license TP-10962. He finds the den, traps and removes the skunk humanely, and seals the opening. The inspection is free. Call 714-323-8262.",
       },
       {
         question: "How much does skunk removal cost in Tustin?",
@@ -433,7 +433,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
     heroSubtext:
       "Roof rats in West Anaheim tract homes and Colony bungalows, and rats on tile roofs in Anaheim Hills.",
     summary:
-      "Yogi's Pest Control removes rats and mice from Anaheim homes and businesses. Owner-operator Yobani Arreola, based in Santa Ana, inspects the attic, garage and roofline for free, photographs each entry point, then quotes trapping, sealing and cleanup separately. Trapping with follow-up typically runs $200 to $500, sealing typically $300 to $1,500 or more, and the exact price comes after the inspection.",
+      "Yogis Pest Control removes rats and mice from Anaheim homes and businesses. Owner-operator Yobani Arreola, based in Santa Ana, inspects the attic, garage and roofline for free, photographs each entry point, then quotes trapping, sealing and cleanup separately. Trapping with follow-up typically runs $200 to $500, sealing typically $300 to $1,500 or more, and the exact price comes after the inspection.",
     sections: [
       {
         heading: "Anaheim's Rodent Problem Changes Across the City",
@@ -478,7 +478,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
         heading: "Rat Poison Rules, Vector Control and Booking",
         body: [
           "California restricts most anticoagulant rat poisons. AB 1788, signed in 2020, banned most uses of second-generation products, and later laws added limits on diphacinone and first-generation baits near wildlife habitat, which includes the canyon edges in Anaheim Hills. Poison in an attic also leaves rats dying in walls. Traps and sealing avoid both problems.",
-          "The Orange County Mosquito and Vector Control District (ocvector.org, 714-971-2421) serves Anaheim and offers free advice on rats in yards and neighborhoods. Exclusion work done by Yogi's comes with a one-year warranty.",
+          "The Orange County Mosquito and Vector Control District (ocvector.org, 714-971-2421) serves Anaheim and offers free advice on rats in yards and neighborhoods. Exclusion work done by Yogis comes with a one-year warranty.",
         ],
         link: { href: "/book?pest=rodent-control&city=anaheim", label: "Book a free rodent inspection in Anaheim" },
       },
@@ -494,7 +494,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
       {
         question: "Who removes rats from attics in Anaheim?",
         answer:
-          "Yogi's Pest Control, based in Santa Ana. Owner-operator Yobani Arreola (license OPR 14866) does the free inspection, trapping, sealing and follow-up himself. Call 714-323-8262, 7 days a week, 8 AM to 8 PM.",
+          "Yogis Pest Control, based in Santa Ana. Owner-operator Yobani Arreola (license OPR 14866) does the free inspection, trapping, sealing and follow-up himself. Call 714-323-8262, 7 days a week, 8 AM to 8 PM.",
       },
       {
         question: "How much does rat removal cost in Anaheim?",
@@ -533,7 +533,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
     heroSubtext:
       "Raccoons from the Anaheim Hills canyons and the Santa Ana River, skunks and opossums under West Anaheim homes: humane removal and sealing.",
     summary:
-      "Yogi's Pest Control traps and removes raccoons, skunks, opossums and tree squirrels from Anaheim attics, crawl spaces, decks and sheds, then seals the openings so another animal can't move in. Owner-operator Yobani Arreola is based in nearby Santa Ana and holds CDFW trapping license TP-10962. Removal typically costs $250 to $600, sealing is quoted separately, and the exact price comes after a free inspection.",
+      "Yogis Pest Control traps and removes raccoons, skunks, opossums and tree squirrels from Anaheim attics, crawl spaces, decks and sheds, then seals the openings so another animal can't move in. Owner-operator Yobani Arreola is based in nearby Santa Ana and holds CDFW trapping license TP-10962. Removal typically costs $250 to $600, sealing is quoted separately, and the exact price comes after a free inspection.",
     sections: [
       {
         heading: "Anaheim Hills Backs Onto Wildlife Country",
@@ -592,7 +592,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
       {
         question: "Who removes raccoons in Anaheim Hills?",
         answer:
-          "Yogi's Pest Control, based in Santa Ana. Owner-operator Yobani Arreola holds CDFW trapping license TP-10962, removes the raccoon humanely and seals the roof or vent openings it used. The inspection is free. Call 714-323-8262.",
+          "Yogis Pest Control, based in Santa Ana. Owner-operator Yobani Arreola holds CDFW trapping license TP-10962, removes the raccoon humanely and seals the roof or vent openings it used. The inspection is free. Call 714-323-8262.",
       },
       {
         question: "How much does wildlife removal cost in Anaheim?",
@@ -631,7 +631,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
     heroSubtext:
       "Raised-floor homes in Floral Park and French Park, duplexes and fourplexes, and storefronts downtown: trapping and sealing that covers the whole building.",
     summary:
-      "Yogi's Pest Control removes rats and mice from Santa Ana homes, rentals and businesses. Owner-operator Yobani Arreola inspects the attic, crawl space, garage and exterior for free, photographs each entry point, then quotes trapping, sealing and cleanup separately. Trapping with follow-up typically runs $200 to $500, sealing typically $300 to $1,500 or more, and the exact price comes after the inspection.",
+      "Yogis Pest Control removes rats and mice from Santa Ana homes, rentals and businesses. Owner-operator Yobani Arreola inspects the attic, crawl space, garage and exterior for free, photographs each entry point, then quotes trapping, sealing and cleanup separately. Trapping with follow-up typically runs $200 to $500, sealing typically $300 to $1,500 or more, and the exact price comes after the inspection.",
     sections: [
       {
         heading: "Why Santa Ana's Older Neighborhoods Have Rats",
@@ -675,7 +675,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
         heading: "Rat Poison Rules, Vector Control and Booking",
         body: [
           "California restricts most anticoagulant rat poisons. AB 1788 (2020) banned most uses of second-generation products, and later laws limited diphacinone and first-generation baits near wildlife habitat. Inside homes, traps and sealing are the safer approach anyway, and they don't leave rats dying in walls.",
-          "Santa Ana is served by the Orange County Mosquito and Vector Control District (ocvector.org, 714-971-2421), which gives free advice on rats in yards and neighborhoods. Exclusion work done by Yogi's comes with a one-year warranty.",
+          "Santa Ana is served by the Orange County Mosquito and Vector Control District (ocvector.org, 714-971-2421), which gives free advice on rats in yards and neighborhoods. Exclusion work done by Yogis comes with a one-year warranty.",
         ],
         link: { href: "/book?pest=rodent-control&city=santa-ana", label: "Book a free rodent inspection in Santa Ana" },
       },
@@ -691,7 +691,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
       {
         question: "Who gets rid of rats in Santa Ana?",
         answer:
-          "Yogi's Pest Control. Owner-operator Yobani Arreola (license OPR 14866) does the free inspection, trapping, sealing and follow-up himself. Call 714-323-8262, 7 days a week, 8 AM to 8 PM.",
+          "Yogis Pest Control. Owner-operator Yobani Arreola (license OPR 14866) does the free inspection, trapping, sealing and follow-up himself. Call 714-323-8262, 7 days a week, 8 AM to 8 PM.",
       },
       {
         question: "How much does rat control cost in Santa Ana?",
@@ -730,7 +730,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
     heroSubtext:
       "Opossums and skunks under raised-floor homes, raccoons along Santiago Creek: humane removal, then vent screens and sealing so the next one can't move in.",
     summary:
-      "Yogi's Pest Control traps and removes opossums, skunks, raccoons and tree squirrels from Santa Ana crawl spaces, attics, sheds and porches, then seals the openings. Owner-operator Yobani Arreola holds CDFW trapping license TP-10962. Removal typically costs $250 to $600, sealing is quoted separately, and the exact price comes after a free inspection.",
+      "Yogis Pest Control traps and removes opossums, skunks, raccoons and tree squirrels from Santa Ana crawl spaces, attics, sheds and porches, then seals the openings. Owner-operator Yobani Arreola holds CDFW trapping license TP-10962. Removal typically costs $250 to $600, sealing is quoted separately, and the exact price comes after a free inspection.",
     sections: [
       {
         heading: "Opossums Are Santa Ana's Most Common Wildlife Call",
@@ -788,7 +788,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
       {
         question: "Who removes opossums from under houses in Santa Ana?",
         answer:
-          "Yogi's Pest Control. Owner-operator Yobani Arreola holds CDFW trapping license TP-10962, removes the opossum humanely and seals the crawl space so another can't move in. The inspection is free. Call 714-323-8262.",
+          "Yogis Pest Control. Owner-operator Yobani Arreola holds CDFW trapping license TP-10962, removes the opossum humanely and seals the crawl space so another can't move in. The inspection is free. Call 714-323-8262.",
       },
       {
         question: "How much does opossum or skunk removal cost in Santa Ana?",
@@ -827,7 +827,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
     heroSubtext:
       "Craftsman bungalows in California Heights, post-war homes in Los Altos and alley garages in Belmont Shore: trapping, sealing and follow-up by the owner.",
     summary:
-      "Yogi's Pest Control removes rats and mice from Long Beach homes and seals the entry points they use. Owner-operator Yobani Arreola inspects the attic, crawl space, garage and roofline for free, photographs each entry point, then quotes trapping, exclusion and any cleanup separately. Trapping with follow-up typically runs $200 to $500 and sealing typically $300 to $1,500 or more, with the exact price set after the inspection and a one-year warranty on exclusion work.",
+      "Yogis Pest Control removes rats and mice from Long Beach homes and seals the entry points they use. Owner-operator Yobani Arreola inspects the attic, crawl space, garage and roofline for free, photographs each entry point, then quotes trapping, exclusion and any cleanup separately. Trapping with follow-up typically runs $200 to $500 and sealing typically $300 to $1,500 or more, with the exact price set after the inspection and a one-year warranty on exclusion work.",
     sections: [
       {
         heading: "Long Beach Housing and Why Rats Like It",
@@ -871,7 +871,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
         heading: "Rat Poison Rules and Nearby Cities",
         body: [
           "California restricts most anticoagulant rat poisons. AB 1788 (2020) banned most uses of second-generation products, and later laws limited diphacinone and first-generation baits near wildlife habitat, which includes the El Dorado Park area and the Los Cerritos Wetlands. Traps and sealing avoid those restrictions and keep rats from dying in walls.",
-          "Yogi's Pest Control also serves nearby Signal Hill, Lakewood, Bellflower, Paramount and Hawaiian Gardens, and the rest of its selected southeast Los Angeles County cities.",
+          "Yogis Pest Control also serves nearby Signal Hill, Lakewood, Bellflower, Paramount and Hawaiian Gardens, and the rest of its selected southeast Los Angeles County cities.",
         ],
         link: { href: "/book?pest=rodent-control&city=long-beach", label: "Book a free rodent inspection in Long Beach" },
       },
@@ -887,7 +887,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
       {
         question: "Who does rodent exclusion in Long Beach?",
         answer:
-          "Yogi's Pest Control. Owner-operator Yobani Arreola (license OPR 14866) inspects for free, photographs each entry point, traps the rats inside and seals the openings with steel mesh, hardware cloth and sheet metal. Call 714-323-8262.",
+          "Yogis Pest Control. Owner-operator Yobani Arreola (license OPR 14866) inspects for free, photographs each entry point, traps the rats inside and seals the openings with steel mesh, hardware cloth and sheet metal. Call 714-323-8262.",
       },
       {
         question: "How much does rodent exclusion cost in Long Beach?",
@@ -926,7 +926,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
     heroSubtext:
       "Opossums and skunks under raised-floor bungalows, raccoons near El Dorado Park and the wetlands: humane removal and sealing by a CDFW-licensed trapper.",
     summary:
-      "Yogi's Pest Control traps and removes opossums, raccoons, skunks and tree squirrels from Long Beach crawl spaces, attics, decks and garages, then seals the openings so another animal can't move in. Owner-operator Yobani Arreola holds CDFW trapping license TP-10962. Removal typically costs $250 to $600, sealing is quoted separately, and the exact price comes after a free inspection.",
+      "Yogis Pest Control traps and removes opossums, raccoons, skunks and tree squirrels from Long Beach crawl spaces, attics, decks and garages, then seals the openings so another animal can't move in. Owner-operator Yobani Arreola holds CDFW trapping license TP-10962. Removal typically costs $250 to $600, sealing is quoted separately, and the exact price comes after a free inspection.",
     sections: [
       {
         heading: "Long Beach Wildlife: From the Wetlands to the Bungalows",
@@ -970,7 +970,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
         heading: "Wildlife Removal Costs in Long Beach",
         body: [
           "Trapping and removal typically costs $250 to $600, the same range as in Orange County. Sealing is a separate line, typically $300 to $1,500 or more, with a one-year warranty. Dead animal removal typically runs $150 to $400, and crawl space or attic cleanup is quoted on its own.",
-          "Yogi's Pest Control also handles wildlife in nearby Signal Hill, Lakewood, Bellflower, Paramount and Hawaiian Gardens.",
+          "Yogis Pest Control also handles wildlife in nearby Signal Hill, Lakewood, Bellflower, Paramount and Hawaiian Gardens.",
         ],
         link: { href: "/book?pest=wildlife-trapping&city=long-beach", label: "Book a free wildlife inspection in Long Beach" },
       },
@@ -986,7 +986,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
       {
         question: "Who removes opossums and raccoons in Long Beach?",
         answer:
-          "Yogi's Pest Control. Owner-operator Yobani Arreola holds CDFW trapping license TP-10962, removes the animal humanely and seals the openings it used. The inspection is free. Call 714-323-8262.",
+          "Yogis Pest Control. Owner-operator Yobani Arreola holds CDFW trapping license TP-10962, removes the animal humanely and seals the openings it used. The inspection is free. Call 714-323-8262.",
       },
       {
         question: "How much does wildlife removal cost in Long Beach?",

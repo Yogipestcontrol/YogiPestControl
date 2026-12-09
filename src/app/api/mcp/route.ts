@@ -13,14 +13,14 @@ import {
 import { getBusinessInfo } from "./business-info";
 
 /**
- * Stateless Streamable HTTP MCP server for the "Yogi's Pest Control" ChatGPT app /
+ * Stateless Streamable HTTP MCP server for the "Yogis Pest Control" ChatGPT app /
  * connector. Every POST builds a fresh server + transport (no sessions), which suits
  * serverless. GET (standalone SSE) and DELETE (session end) aren't used in stateless mode.
  */
 
 const RATE_LIMIT = { bucket: "chatgpt-app", max: 20, windowMs: 10 * 60 * 1000 };
 
-const REQUEST_INSPECTION_DESCRIPTION = `Send a free pest inspection request to Yogi's Pest Control (licensed, owner-operated, serving Orange County and selected southeast Los Angeles County cities, CA). Use when the user wants someone to come out, wants a quote, or describes an active rodent, attic or wildlife problem and agrees to share contact details. The owner, Yobani, receives it by email and calls the customer to confirm the time.
+const REQUEST_INSPECTION_DESCRIPTION = `Send a free pest inspection request to Yogis Pest Control (licensed, owner-operated, serving Orange County and selected southeast Los Angeles County cities, CA). Use when the user wants someone to come out, wants a quote, or describes an active rodent, attic or wildlife problem and agrees to share contact details. The owner, Yobani, receives it by email and calls the customer to confirm the time.
 
 Before calling this tool:
 1. Collect from the user: full name, phone number, email, street address, city, 5-digit ZIP, the pest problem, a preferred date and a preferred 2-hour time window. Ask for anything missing; never invent or guess values.
@@ -95,12 +95,12 @@ function buildServer(request: Request) {
   server.registerTool(
     "get_business_info",
     {
-      title: "Yogi's Pest Control business info",
+      title: "Yogis Pest Control business info",
       description:
-        "Read-only facts about Yogi's Pest Control. Use when the user asks about rodent control, rodent exclusion, attic cleanout, insulation replacement or wildlife (raccoon, opossum, skunk, squirrel) service, prices, which Orange County and southeast LA County cities are served, hours, licenses (OPR 14866, CDFW TP-10962), or the free inspection. Returns specialties, guides, cities with county, price ranges, time windows and today's Pacific date. Quote prices as ranges; the exact price comes after the free inspection.",
+        "Read-only facts about Yogis Pest Control. Use when the user asks about rodent control, rodent exclusion, attic cleanout, insulation replacement or wildlife (raccoon, opossum, skunk, squirrel) service, prices, which Orange County and southeast LA County cities are served, hours, licenses (OPR 14866, CDFW TP-10962), or the free inspection. Returns specialties, guides, cities with county, price ranges, time windows and today's Pacific date. Quote prices as ranges; the exact price comes after the free inspection.",
       inputSchema: {},
       annotations: {
-        title: "Yogi's Pest Control business info",
+        title: "Yogis Pest Control business info",
         readOnlyHint: true,
         destructiveHint: false,
         idempotentHint: true,

@@ -333,7 +333,7 @@ export default function ContactPage() {
           </div>
           <div className="overflow-hidden rounded-2xl border border-border">
             <iframe
-              title={`Yogi's Pest Control, ${SITE_CONFIG.addressLine}`}
+              title={`Yogis Pest Control, ${SITE_CONFIG.addressLine}`}
               src={`https://www.google.com/maps?q=${encodeURIComponent(SITE_CONFIG.addressLine)}&z=10&output=embed`}
               width="100%"
               height="450"

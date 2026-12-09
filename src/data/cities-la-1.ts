@@ -9,7 +9,7 @@ export const CITY_DATA_LA_1: CityData[] = [
     county: "Los Angeles County",
     state: "CA",
     priority: "high",
-    metaTitle: "Pest Control in Long Beach, CA | Yogi's Pest Control",
+    metaTitle: "Pest Control in Long Beach, CA | Yogis Pest Control",
     metaDescription:
       "Rat, raccoon and skunk removal in Long Beach, plus entry-point sealing with photos of every gap. Licensed owner-operator, free inspection. Call 714-323-8262.",
     content:
@@ -40,7 +40,7 @@ export const CITY_DATA_LA_1: CityData[] = [
     county: "Los Angeles County",
     state: "CA",
     priority: "medium",
-    metaTitle: "Pest Control in Lakewood, CA | Yogi's Pest Control",
+    metaTitle: "Pest Control in Lakewood, CA | Yogis Pest Control",
     metaDescription:
       "Rat removal and attic sealing for Lakewood's 1950s homes, plus skunk and opossum trapping near the San Gabriel River. Free inspection: 714-323-8262.",
     content:
@@ -71,7 +71,7 @@ export const CITY_DATA_LA_1: CityData[] = [
     county: "Los Angeles County",
     state: "CA",
     priority: "medium",
-    metaTitle: "Pest Control in Cerritos, CA | Yogi's Pest Control",
+    metaTitle: "Pest Control in Cerritos, CA | Yogis Pest Control",
     metaDescription:
       "Cerritos rat control, attic sealing and wildlife removal from a licensed owner-operator. Roof rats, opossums, skunks, ants and roaches. Call 714-323-8262.",
     content:
@@ -102,7 +102,7 @@ export const CITY_DATA_LA_1: CityData[] = [
     county: "Los Angeles County",
     state: "CA",
     priority: "medium",
-    metaTitle: "Pest Control in Whittier, CA | Yogi's Pest Control",
+    metaTitle: "Pest Control in Whittier, CA | Yogis Pest Control",
     metaDescription:
       "Whittier raccoon, skunk and rat removal near the Puente Hills, plus sealing for older Uptown homes. Licensed for wildlife trapping. Call 714-323-8262.",
     content:
@@ -133,7 +133,7 @@ export const CITY_DATA_LA_1: CityData[] = [
     county: "Los Angeles County",
     state: "CA",
     priority: "medium",
-    metaTitle: "Pest Control in Norwalk, CA | Yogi's Pest Control",
+    metaTitle: "Pest Control in Norwalk, CA | Yogis Pest Control",
     metaDescription:
       "Norwalk rat and roach control for older homes, rentals and restaurants, plus opossum and skunk removal. Free inspection, licensed. Call 714-323-8262.",
     content:

@@ -1,7 +1,7 @@
 import { after } from "next/server";
 
 /**
- * Copy a lead into Yogi's Office (app.yogispestcontrol.com) so it shows up in the /leads inbox.
+ * Copy a lead into Yogis Office (app.yogispestcontrol.com) so it shows up in the /leads inbox.
  * Runs after the response is sent, never throws, gives up after 4 seconds, and does nothing
  * unless OFFICE_INTAKE_URL and OFFICE_INTAKE_SECRET are both set. The emails stay the source
  * of truth; this is a convenience copy.

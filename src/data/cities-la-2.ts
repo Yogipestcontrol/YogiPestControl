@@ -9,7 +9,7 @@ export const CITY_DATA_LA_2: CityData[] = [
     county: "Los Angeles County",
     state: "CA",
     priority: "medium",
-    metaTitle: "Pest Control in Downey, CA | Yogi's Pest Control",
+    metaTitle: "Pest Control in Downey, CA | Yogis Pest Control",
     metaDescription:
       "Rodent and wildlife control in Downey, CA. Roof rats, raccoons, opossums and skunks trapped and entry points sealed. Licensed OPR 14866. Free inspection.",
     content:
@@ -40,7 +40,7 @@ export const CITY_DATA_LA_2: CityData[] = [
     county: "Los Angeles County",
     state: "CA",
     priority: "low",
-    metaTitle: "Pest Control in La Mirada, CA | Yogi's Pest Control",
+    metaTitle: "Pest Control in La Mirada, CA | Yogis Pest Control",
     metaDescription:
       "La Mirada pest control for roof rats in olive and citrus trees, raccoons, skunks and ants. Owner-operated, licensed OPR 14866. Free inspection with photos.",
     content:
@@ -71,7 +71,7 @@ export const CITY_DATA_LA_2: CityData[] = [
     county: "Los Angeles County",
     state: "CA",
     priority: "low",
-    metaTitle: "Pest Control in Bellflower, CA | Yogi's Pest Control",
+    metaTitle: "Pest Control in Bellflower, CA | Yogis Pest Control",
     metaDescription:
       "Bellflower pest control for rats, roaches and wildlife in homes and apartments. Owner-operated, licensed OPR 14866. Free inspection: 714-323-8262.",
     content:
@@ -102,7 +102,7 @@ export const CITY_DATA_LA_2: CityData[] = [
     county: "Los Angeles County",
     state: "CA",
     priority: "low",
-    metaTitle: "Pest Control in Hawaiian Gardens, CA | Yogi's Pest Control",
+    metaTitle: "Pest Control in Hawaiian Gardens, CA | Yogis Pest Control",
     metaDescription:
       "Hawaiian Gardens pest control for rats, roaches, opossums and fleas in small homes and apartments. Licensed OPR 14866. Free inspection, open 7 days.",
     content:
@@ -133,7 +133,7 @@ export const CITY_DATA_LA_2: CityData[] = [
     county: "Los Angeles County",
     state: "CA",
     priority: "low",
-    metaTitle: "Pest Control in Signal Hill, CA | Yogi's Pest Control",
+    metaTitle: "Pest Control in Signal Hill, CA | Yogis Pest Control",
     metaDescription:
       "Signal Hill pest control for hillside roof rats, raccoons, skunks, ants and spiders. Owner-operated, licensed OPR 14866. Free inspection with photos.",
     content:

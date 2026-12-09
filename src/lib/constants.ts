@@ -1,5 +1,5 @@
 export const SITE_CONFIG = {
-  name: "Yogi's Pest Control",
+  name: "Yogis Pest Control",
   phone: "714-323-8262",
   phoneTel: "tel:7143238262",
   email: "yobani.a@yogispestcontrol.com",

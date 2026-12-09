@@ -100,7 +100,7 @@ const SOURCE_TAG: Record<InspectionSource, string> = {
 const SOURCE_LABEL: Record<InspectionSource, string> = {
   web: "the website booking form",
   chatgpt: "ChatGPT (custom GPT action)",
-  "chatgpt-app": "ChatGPT (Yogi's Pest Control app)",
+  "chatgpt-app": "ChatGPT (Yogis Pest Control app)",
 };
 
 function str(value: unknown): string {
@@ -394,7 +394,7 @@ export async function submitInspectionRequest(
   if (verdict === "ok") {
     await sendConfirmation({
       to: v.email,
-      subject: "Your inspection is booked! — Yogi's Pest Control",
+      subject: "Your inspection is booked! — Yogis Pest Control",
       html: bookingConfirmationEmail({
         name: safe.name,
         date: safe.date,
@@ -423,7 +423,7 @@ export async function submitInspectionRequest(
     ok: true,
     status: 200,
     message:
-      `Free inspection request sent to Yogi's Pest Control for ${formatDateLong(v.date)}, ${v.time}, at ${fullAddress} (${v.pestName}). ` +
+      `Free inspection request sent to Yogis Pest Control for ${formatDateLong(v.date)}, ${v.time}, at ${fullAddress} (${v.pestName}). ` +
       `Yobani will call ${v.phone} to confirm the exact time` +
       (verdict === "ok" ? `, and a confirmation email is on its way to ${v.email}.` : ".") +
       ` Questions or changes: call ${SITE_CONFIG.phone} (open 7 days, 8 AM to 8 PM).`,

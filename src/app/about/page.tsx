@@ -9,7 +9,7 @@ import { heroImages } from "@/lib/images";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "About Yogi's Pest Control | Owner Yobani Arreola, Santa Ana CA",
+  title: "About Yogis Pest Control | Owner Yobani Arreola, Santa Ana CA",
   absoluteTitle: true,
   description:
     "Owner-operated by Yobani Arreola (CA SPCB OPR 14866, CDFW trapping TP-10962), based in Santa Ana, serving Orange County and southeast LA County.",
@@ -70,10 +70,10 @@ export default function AboutPage() {
         <div className="absolute inset-0 bg-gradient-to-r from-primary/80 via-primary/65 to-primary/50" />
         <div className="relative mx-auto max-w-7xl px-4 pb-24 pt-16 text-center sm:pb-32 sm:pt-20">
           <h1 className="mb-4 text-4xl font-extrabold text-white sm:text-5xl">
-            About Yogi&apos;s Pest Control
+            About Yogis Pest Control
           </h1>
           <p className="mx-auto max-w-2xl text-lg text-white/70">
-            Owner-operated pest control from Santa Ana. When you call Yogi&apos;s, you
+            Owner-operated pest control from Santa Ana. When you call Yogis, you
             get Yobani: the licensed operator who does the inspection and the work.
           </p>
         </div>
@@ -92,7 +92,7 @@ export default function AboutPage() {
               </h2>
               <div className="space-y-4 text-muted leading-relaxed">
                 <p>
-                  Yogi&apos;s Pest Control is run by {SITE_CONFIG.owner}, a pest
+                  Yogis Pest Control is run by {SITE_CONFIG.owner}, a pest
                   control operator licensed by the California Structural Pest Control
                   Board (license {SITE_CONFIG.license}) who also holds a California Department of Fish and
                   Wildlife trapping license ({SITE_CONFIG.trappingLicense}), which the state requires to trap
@@ -131,7 +131,7 @@ export default function AboutPage() {
             <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-border">
               <Image
                 src="/images/heroes/real-photo-2.jpg"
-                alt="Yobani Arreola, owner of Yogi's Pest Control, with his branded Yogi's Pest Control truck"
+                alt="Yobani Arreola, owner of Yogis Pest Control, with his branded Yogis Pest Control truck"
                 fill
                 sizes="(min-width: 1024px) 50vw, 100vw"
                 className="object-cover object-[50%_85%]"

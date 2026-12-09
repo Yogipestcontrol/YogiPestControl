@@ -10,7 +10,7 @@ export const CITY_CONTENT_LA_2: CityContent[] = [
     metaDescription:
       "Downey rodent and wildlife control near the Rio Hondo and San Gabriel River. Roof rats trapped, entry points sealed, 1-year warranty. Call 714-323-8262.",
     heroSubtext:
-      "Downey's two river channels and its old orchard trees keep rats and wildlife busy across town. Yogi's Pest Control traps what's inside, seals how it got in, and sends you photos of every entry point.",
+      "Downey's two river channels and its old orchard trees keep rats and wildlife busy across town. Yogis Pest Control traps what's inside, seals how it got in, and sends you photos of every entry point.",
     sections: [
       {
         heading: "Roof Rats in Downey Attics and Fruit Trees",

@@ -4,7 +4,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Privacy Policy",
-  description: "How Yogi's Pest Control collects, uses and protects the information you share through our website, forms and phone calls.",
+  description: "How Yogis Pest Control collects, uses and protects the information you share through our website, forms and phone calls.",
   path: "/privacy",
 });
 

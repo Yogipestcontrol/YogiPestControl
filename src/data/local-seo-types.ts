@@ -35,7 +35,7 @@ export interface AnchorLink {
 export interface CityContent {
   /** Must match a slug in CITY_DATA. */
   slug: string;
-  /** ≤ 60 chars, WITHOUT the brand (the site template appends "| Yogi's Pest Control"). */
+  /** ≤ 60 chars, WITHOUT the brand (the site template appends "| Yogis Pest Control"). */
   metaTitle: string;
   /** 140–155 chars. */
   metaDescription: string;

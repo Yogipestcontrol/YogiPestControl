@@ -9,7 +9,7 @@ export const CITY_DATA_LA_3: CityData[] = [
     county: "Los Angeles County",
     state: "CA",
     priority: "medium",
-    metaTitle: "Pest Control in Artesia, CA | Yogi's Pest Control",
+    metaTitle: "Pest Control in Artesia, CA | Yogis Pest Control",
     metaDescription:
       "Artesia pest control for roof rats, opossums, skunks and restaurant roaches on Pioneer Blvd. Licensed, owner-operated. Free inspection: 714-323-8262.",
     content:
@@ -40,7 +40,7 @@ export const CITY_DATA_LA_3: CityData[] = [
     county: "Los Angeles County",
     state: "CA",
     priority: "medium",
-    metaTitle: "Pest Control in Paramount, CA | Yogi's Pest Control",
+    metaTitle: "Pest Control in Paramount, CA | Yogis Pest Control",
     metaDescription:
       "Paramount pest control for rats near the LA River, opossums, skunks and roaches in older homes. Licensed, owner-operated. Free inspection: 714-323-8262.",
     content:
@@ -71,7 +71,7 @@ export const CITY_DATA_LA_3: CityData[] = [
     county: "Los Angeles County",
     state: "CA",
     priority: "medium",
-    metaTitle: "Pest Control in Pico Rivera, CA | Yogi's Pest Control",
+    metaTitle: "Pest Control in Pico Rivera, CA | Yogis Pest Control",
     metaDescription:
       "Pico Rivera pest control for raccoons, skunks, opossums and roof rats near the Rio Hondo and San Gabriel River. Licensed, owner-run. Call 714-323-8262.",
     content:
@@ -102,7 +102,7 @@ export const CITY_DATA_LA_3: CityData[] = [
     county: "Los Angeles County",
     state: "CA",
     priority: "medium",
-    metaTitle: "Pest Control in Santa Fe Springs, CA | Yogi's Pest Control",
+    metaTitle: "Pest Control in Santa Fe Springs, CA | Yogis Pest Control",
     metaDescription:
       "Santa Fe Springs pest control for warehouses, food businesses and homes. Rats, mice, roaches and wildlife. Licensed, owner-operated. Call 714-323-8262.",
     content:
@@ -133,7 +133,7 @@ export const CITY_DATA_LA_3: CityData[] = [
     county: "Los Angeles County",
     state: "CA",
     priority: "medium",
-    metaTitle: "Pest Control in La Puente, CA | Yogi's Pest Control",
+    metaTitle: "Pest Control in La Puente, CA | Yogis Pest Control",
     metaDescription:
       "La Puente pest control for roof rats in fruit trees, opossums, skunks and raccoons, plus ants and roaches. Licensed, owner-run. Call 714-323-8262.",
     content:

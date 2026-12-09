@@ -11,7 +11,7 @@ import { GOOGLE_PROFILE, GOOGLE_REVIEWS, HOMEADVISOR_PROFILE, TOTAL_REVIEWS } fr
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Pest Control in Orange County & LA County, CA | Yogi's Pest Control",
+  title: "Pest Control in Orange County & LA County, CA | Yogis Pest Control",
   absoluteTitle: true,
   description:
     "Owner-operated pest control in Orange County and southeast LA County, based in Santa Ana. Rats, attic cleanouts, wildlife, ants and more. 5.0 on Google.",
@@ -49,7 +49,7 @@ const FAQS = [
       "Roof rats, Norway rats and mice, Argentine ants and fire ants, German and American cockroaches, bed bugs, black widows and other spiders, wasps and bees, mosquitoes, flies, fleas and ticks, and wildlife such as raccoons, opossums, skunks and squirrels.",
   },
   {
-    question: "Is Yogi's Pest Control licensed?",
+    question: "Is Yogis Pest Control licensed?",
     answer: `Yes. Owner Yobani Arreola is licensed by the California Structural Pest Control Board (operator license ${SITE_CONFIG.license}) and holds a California Department of Fish and Wildlife trapping license (${SITE_CONFIG.trappingLicense}), which the state requires to trap raccoons, skunks and opossums for hire. You can verify the operator license at pestboard.ca.gov.`,
   },
 ];
@@ -81,7 +81,7 @@ export default function Home() {
             </h2>
             <div className="mt-6 max-w-xl space-y-4 text-lg leading-relaxed text-[#10201A]/75">
               <p>
-                Yogi&apos;s Pest Control is Yobani Arreola, a pest control operator licensed by the California Structural
+                Yogis Pest Control is Yobani Arreola, a pest control operator licensed by the California Structural
                 Pest Control Board ({SITE_CONFIG.license}). He answers the phone, does the inspection and does the work.
               </p>
               <p>

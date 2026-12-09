@@ -6,7 +6,7 @@ import { SITE_CONFIG } from "@/lib/constants";
 import { heroImages } from "@/lib/images";
 
 export const metadata = pageMeta({
-  title: "Control de Plagas en Orange County y Los Angeles County | Yogi's Pest Control",
+  title: "Control de Plagas en Orange County y Los Angeles County | Yogis Pest Control",
   absoluteTitle: true,
   description:
     "Control de plagas con licencia en Orange County y el sureste de Los Angeles County, con base en Santa Ana. Ratas, áticos, fauna silvestre y más. 714-323-8262.",
@@ -80,7 +80,7 @@ export default function SpanishPage() {
         <div className="mx-auto max-w-7xl px-4">
           <div className="mb-12 text-center">
             <h2 className="mb-4 text-3xl font-bold text-foreground sm:text-4xl">
-              ¿Por Qué Elegir Yogi&apos;s Pest Control?
+              ¿Por Qué Elegir Yogis Pest Control?
             </h2>
             <p className="mx-auto max-w-2xl text-lg text-muted">
               El dueño, Yobani Arreola, hace cada inspección y cada trabajo él mismo.

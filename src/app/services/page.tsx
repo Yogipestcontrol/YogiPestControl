@@ -21,7 +21,7 @@ export default function ServicesPage() {
       <section className="relative overflow-hidden bg-primary section-divider">
         <Image
           src={heroImages.services}
-          alt="Yogi's Pest Control team"
+          alt="Yogis Pest Control team"
           fill
           className="object-cover opacity-35"
           priority

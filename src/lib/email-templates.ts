@@ -22,7 +22,7 @@ function emailWrapper(content: string) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Yogi's Pest Control</title>
+  <title>Yogis Pest Control</title>
 </head>
 <body style="margin: 0; padding: 0; background-color: ${BRAND.bg}; font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; -webkit-font-smoothing: antialiased;">
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color: ${BRAND.bg};">
@@ -33,7 +33,7 @@ function emailWrapper(content: string) {
           <!-- Logo Header -->
           <tr>
             <td align="center" style="padding-bottom: 24px;">
-              <img src="${LOGO_URL}" alt="Yogi's Pest Control" width="80" height="80" style="display: block; border-radius: 50%; border: 3px solid ${BRAND.gold};" />
+              <img src="${LOGO_URL}" alt="Yogis Pest Control" width="80" height="80" style="display: block; border-radius: 50%; border: 3px solid ${BRAND.gold};" />
             </td>
           </tr>
 
@@ -48,7 +48,7 @@ function emailWrapper(content: string) {
           <tr>
             <td style="padding: 32px 24px; text-align: center;">
               <p style="margin: 0 0 8px; font-size: 13px; font-weight: 600; color: ${BRAND.text};">
-                Yogi's Pest Control
+                Yogis Pest Control
               </p>
               <p style="margin: 0 0 4px; font-size: 12px; color: ${BRAND.muted};">
                 CA License OPR 14866 &bull; Orange County &amp; LA County, CA
@@ -60,7 +60,7 @@ function emailWrapper(content: string) {
               </p>
               <div style="width: 40px; height: 2px; background: ${BRAND.border}; margin: 0 auto 16px;"></div>
               <p style="margin: 0; font-size: 11px; color: ${BRAND.muted};">
-                &copy; ${new Date().getFullYear()} Yogi's Pest Control. All rights reserved.
+                &copy; ${new Date().getFullYear()} Yogis Pest Control. All rights reserved.
               </p>
             </td>
           </tr>

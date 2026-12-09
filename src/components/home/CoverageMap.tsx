@@ -67,7 +67,7 @@ export function CoverageMap() {
             role="img"
             aria-labelledby="coverage-title"
           >
-            <title id="coverage-title">{`Map of the ${CITY_DATA.length} Orange County and Los Angeles County cities Yogi's Pest Control serves, with Santa Ana marked as home base`}</title>
+            <title id="coverage-title">{`Map of the ${CITY_DATA.length} Orange County and Los Angeles County cities Yogis Pest Control serves, with Santa Ana marked as home base`}</title>
             {/* drive-time rings around home base */}
             {[90, 180, 270].map((r) => (
               <circle key={r} cx={home.x} cy={home.y} r={r} fill="none" stroke="#1B4332" strokeOpacity={0.12} strokeDasharray="3 6" />

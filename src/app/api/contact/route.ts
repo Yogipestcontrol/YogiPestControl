@@ -71,7 +71,7 @@ export async function POST(request: Request) {
     if (verdict === "ok" && hasEmail) {
       await sendConfirmation({
         to: email,
-        subject: "We received your message — Yogi's Pest Control",
+        subject: "We received your message — Yogis Pest Control",
         html: contactConfirmationEmail({ name: safe.name }),
       });
     }

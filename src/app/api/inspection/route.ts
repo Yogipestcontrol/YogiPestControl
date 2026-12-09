@@ -4,7 +4,7 @@ import { submitInspectionRequest } from "@/lib/inspection-request";
 import { SITE_CONFIG } from "@/lib/constants";
 
 /**
- * JSON endpoint for the "Yogi's Pest Control" custom GPT (GPT Action).
+ * JSON endpoint for the "Yogis Pest Control" custom GPT (GPT Action).
  * Spec: /openapi.json (operationId requestInspection).
  *
  * No browser honeypot here, so protection is: per-IP rate limit, per-customer daily cap,

@@ -61,7 +61,7 @@ export function NightToDayHero({ rating, reviewCount }: { rating: number; review
         <div className={`absolute inset-0 lg:left-[34%] ${fade} ${day ? "opacity-100" : "opacity-0"}`}>
           <Image
             src="/images/heroes/real-photo-2.jpg"
-            alt="Yobani Arreola, owner of Yogi's Pest Control, beside his service truck outside a Southern California home"
+            alt="Yobani Arreola, owner of Yogis Pest Control, beside his service truck outside a Southern California home"
             fill
             priority
             sizes="(min-width: 1024px) 66vw, 100vw"
@@ -77,7 +77,7 @@ export function NightToDayHero({ rating, reviewCount }: { rating: number; review
 
         <div className="relative mx-auto flex h-full max-w-7xl flex-col justify-end px-5 pb-14 sm:px-8 sm:pb-20">
           <h1 className="mb-6 max-w-xl">
-            <span className="block text-sm font-semibold text-[#D4A843] sm:text-base">Yogi&apos;s Pest Control</span>
+            <span className="block text-sm font-semibold text-[#D4A843] sm:text-base">Yogis Pest Control</span>
             <span className="mt-1 block text-xl font-bold leading-snug text-white sm:text-3xl">
               Licensed pest control in Orange County and southeast LA County, run by the owner who shows up
             </span>

@@ -9,7 +9,7 @@ export const CITY_DATA_LA_4: CityData[] = [
     county: "Los Angeles County",
     state: "CA",
     priority: "medium",
-    metaTitle: "Pest Control in Hacienda Heights, CA | Yogi's Pest Control",
+    metaTitle: "Pest Control in Hacienda Heights, CA | Yogis Pest Control",
     metaDescription:
       "Rat, raccoon and skunk removal in Hacienda Heights from a licensed owner-operator. Attic sealing with a 1-year warranty. Free inspection: 714-323-8262.",
     content:
@@ -23,7 +23,7 @@ export const CITY_DATA_LA_4: CityData[] = [
       {
         question: "Do you remove raccoons and skunks in Hacienda Heights?",
         answer:
-          "Yes. Yogi's holds a California Department of Fish and Wildlife trapping license (TP-10962), so we can legally trap raccoons, skunks and opossums for hire. We remove the animal humanely and then close the opening it used so another one can't move in.",
+          "Yes. Yogis holds a California Department of Fish and Wildlife trapping license (TP-10962), so we can legally trap raccoons, skunks and opossums for hire. We remove the animal humanely and then close the opening it used so another one can't move in.",
       },
       {
         question: "Who handles mosquito complaints in Hacienda Heights?",
@@ -40,11 +40,11 @@ export const CITY_DATA_LA_4: CityData[] = [
     county: "Los Angeles County",
     state: "CA",
     priority: "medium",
-    metaTitle: "Pest Control in Rowland Heights, CA | Yogi's Pest Control",
+    metaTitle: "Pest Control in Rowland Heights, CA | Yogis Pest Control",
     metaDescription:
       "Rowland Heights pest control for roof rats, raccoons and skunks near the Puente Hills, plus restaurant roach service on Colima Rd. Free inspection.",
     content:
-      "Rowland Heights is mostly single-family homes spread between the 60 freeway and the ridge of the Puente Hills, with the busiest stretch of town along Colima Road and Nogales Street. That mix gives it two different pest problems. In the neighborhoods, the hillside streets off Pathfinder Road and the homes near Schabarum Regional Park sit right against hundreds of acres of brush and oak woodland. Raccoons, opossums and skunks use those hills as cover and come into yards after dark, and roof rats move from the slopes into ornamental trees and then into attics through unsealed vents and roof gaps. Many homes here are on sloped lots with decks or raised sections, which leaves dark spaces underneath that wildlife likes to den in. Along Colima Road, the strip of restaurants, bakeries, tea shops and markets keeps German cockroaches and mice in steady supply, usually arriving in deliveries and spreading between shared walls. Restaurants need regular service and a paper trail for the county health inspector. Yogi's Pest Control is owner-operated: Yobani Arreola inspects for free, photographs each entry point, and quotes exclusion, trapping and treatment before any work starts. Sealing is done with steel mesh and sheet metal, never foam, and carries a one-year warranty. In spring we check for young before closing any opening, since sealing a mother out and her babies in makes the problem worse. Rowland Heights is in the San Gabriel Valley Mosquito and Vector Control District for public mosquito issues.",
+      "Rowland Heights is mostly single-family homes spread between the 60 freeway and the ridge of the Puente Hills, with the busiest stretch of town along Colima Road and Nogales Street. That mix gives it two different pest problems. In the neighborhoods, the hillside streets off Pathfinder Road and the homes near Schabarum Regional Park sit right against hundreds of acres of brush and oak woodland. Raccoons, opossums and skunks use those hills as cover and come into yards after dark, and roof rats move from the slopes into ornamental trees and then into attics through unsealed vents and roof gaps. Many homes here are on sloped lots with decks or raised sections, which leaves dark spaces underneath that wildlife likes to den in. Along Colima Road, the strip of restaurants, bakeries, tea shops and markets keeps German cockroaches and mice in steady supply, usually arriving in deliveries and spreading between shared walls. Restaurants need regular service and a paper trail for the county health inspector. Yogis Pest Control is owner-operated: Yobani Arreola inspects for free, photographs each entry point, and quotes exclusion, trapping and treatment before any work starts. Sealing is done with steel mesh and sheet metal, never foam, and carries a one-year warranty. In spring we check for young before closing any opening, since sealing a mother out and her babies in makes the problem worse. Rowland Heights is in the San Gabriel Valley Mosquito and Vector Control District for public mosquito issues.",
     faqs: [
       {
         question: "What are the most common pest problems in Rowland Heights?",
@@ -71,7 +71,7 @@ export const CITY_DATA_LA_4: CityData[] = [
     county: "Los Angeles County",
     state: "CA",
     priority: "medium",
-    metaTitle: "Pest Control in Diamond Bar, CA | Yogi's Pest Control",
+    metaTitle: "Pest Control in Diamond Bar, CA | Yogis Pest Control",
     metaDescription:
       "Diamond Bar pest control for attic rats, raccoons, skunks and gophers on hillside lots. Licensed owner-operator, free inspection, open 7 days. 714-323-8262.",
     content:
@@ -102,7 +102,7 @@ export const CITY_DATA_LA_4: CityData[] = [
     county: "Los Angeles County",
     state: "CA",
     priority: "low",
-    metaTitle: "Pest Control in Walnut, CA | Yogi's Pest Control",
+    metaTitle: "Pest Control in Walnut, CA | Yogis Pest Control",
     metaDescription:
       "Walnut, CA pest control for roof rats, raccoons, skunks and gophers on larger and equestrian lots. Licensed owner-operator. Free inspection: 714-323-8262.",
     content:
@@ -133,7 +133,7 @@ export const CITY_DATA_LA_4: CityData[] = [
     county: "Los Angeles County",
     state: "CA",
     priority: "low",
-    metaTitle: "Pest Control in La Habra Heights, CA | Yogi's Pest Control",
+    metaTitle: "Pest Control in La Habra Heights, CA | Yogis Pest Control",
     metaDescription:
       "Roof rat, gopher and wildlife control in La Habra Heights for acre lots and avocado groves. Licensed owner-operator, free inspection. Call 714-323-8262.",
     content:

@@ -26,7 +26,7 @@ export const servicesData: ServiceData[] = [
     heroHeadline: "Professional Rodent Control in Orange County",
     heroSubtext: "Expert rat and mouse removal with thorough inspection, trapping, and exclusion services. We eliminate infestations and prevent future problems.",
     content: {
-      overview: "Orange County's mild climate and dense suburban development make it a hotspot for rodent activity year-round. Roof rats, Norway rats, and house mice commonly invade homes through gaps as small as a quarter. At Yogi's Pest Control, we provide comprehensive rodent control that goes beyond basic trapping — we identify entry points, eliminate the infestation, and seal your home to prevent re-entry.",
+      overview: "Orange County's mild climate and dense suburban development make it a hotspot for rodent activity year-round. Roof rats, Norway rats, and house mice commonly invade homes through gaps as small as a quarter. At Yogis Pest Control, we provide comprehensive rodent control that goes beyond basic trapping — we identify entry points, eliminate the infestation, and seal your home to prevent re-entry.",
       signs: [
         "Droppings found along walls, in cabinets, or near food sources",
         "Gnaw marks on wood, wires, or food packaging",
@@ -75,7 +75,7 @@ export const servicesData: ServiceData[] = [
     heroHeadline: "Expert Cockroach Control in Orange County",
     heroSubtext: "Targeted treatments to eliminate cockroach infestations quickly and safely. Our experts handle infestations in kitchens, offices, and commercial spaces.",
     content: {
-      overview: "Cockroaches are among the most resilient pests in Orange County, thriving in the warm climate and finding easy access to food and water in residential and commercial properties. German cockroaches, American cockroaches, and Oriental cockroaches are the most common species in OC. At Yogi's Pest Control, we use targeted gel baits, residual treatments, and integrated pest management to eliminate roaches at the source.",
+      overview: "Cockroaches are among the most resilient pests in Orange County, thriving in the warm climate and finding easy access to food and water in residential and commercial properties. German cockroaches, American cockroaches, and Oriental cockroaches are the most common species in OC. At Yogis Pest Control, we use targeted gel baits, residual treatments, and integrated pest management to eliminate roaches at the source.",
       signs: [
         "Live roaches spotted during daytime — indicates a large infestation",
         "Small dark droppings resembling coffee grounds or black pepper",
@@ -121,7 +121,7 @@ export const servicesData: ServiceData[] = [
     heroHeadline: "Effective Ant Control in Orange County",
     heroSubtext: "From sugar ants to fire ants, we provide fast, reliable, and effective ant extermination and prevention methods to keep your home completely pest-free.",
     content: {
-      overview: "Ants are the most common household pest in Orange County. Argentine ants, fire ants, and carpenter ants regularly invade homes seeking food and water, especially during warm months and after rainfall. At Yogi's Pest Control, we identify the species, locate the colony, and apply targeted treatments that eliminate the entire colony — not just the ants you see.",
+      overview: "Ants are the most common household pest in Orange County. Argentine ants, fire ants, and carpenter ants regularly invade homes seeking food and water, especially during warm months and after rainfall. At Yogis Pest Control, we identify the species, locate the colony, and apply targeted treatments that eliminate the entire colony — not just the ants you see.",
       signs: [
         "Trails of ants marching along walls, countertops, or floors",
         "Small piles of dirt or sand near foundations or walkways",
@@ -167,7 +167,7 @@ export const servicesData: ServiceData[] = [
     heroHeadline: "Safe Wasp Control in Orange County",
     heroSubtext: "We safely locate and remove wasp nests around your property using professional-grade treatments that ensure long-term protection while keeping your family and pets safe.",
     content: {
-      overview: "Wasps are a common concern for Orange County homeowners, especially during spring and summer when colonies are most active. Paper wasps, yellow jackets, and mud daubers frequently build nests under eaves, in attics, around decks, and in ground cavities. At Yogi's Pest Control, we safely remove wasp nests and apply preventive treatments to discourage future nesting.",
+      overview: "Wasps are a common concern for Orange County homeowners, especially during spring and summer when colonies are most active. Paper wasps, yellow jackets, and mud daubers frequently build nests under eaves, in attics, around decks, and in ground cavities. At Yogis Pest Control, we safely remove wasp nests and apply preventive treatments to discourage future nesting.",
       signs: ["Visible nests under eaves, in bushes, or around outdoor structures", "Increased wasp activity around food, trash, or outdoor gatherings", "Wasps entering and exiting a specific area repeatedly", "Buzzing sounds coming from walls, eaves, or ground holes"],
       risks: ["Painful stings that can cause severe allergic reactions (anaphylaxis)", "Aggressive behavior when nest is disturbed", "Yellow jackets can sting repeatedly, unlike bees", "Ground-nesting wasps are a hazard for children playing in yards"],
       process: ["Identify the wasp species and locate all nests on your property", "Apply professional-grade treatment directly to the nest", "Remove the nest safely once activity has ceased", "Treat surrounding areas to prevent re-nesting", "Seal potential nesting sites where possible"],
@@ -187,7 +187,7 @@ export const servicesData: ServiceData[] = [
     heroHeadline: "Humane Bee Removal in Orange County",
     heroSubtext: "Our humane bee removal service carefully relocates bee colonies without harm whenever possible, protecting both your home and the local ecosystem.",
     content: {
-      overview: "Bees play a vital role in our ecosystem, but when they build hives in or around your home, they can become a safety concern. Honeybees, carpenter bees, and Africanized bees are all found in Orange County. At Yogi's Pest Control, we prioritize humane live removal and relocation whenever possible, working with local beekeepers to give colonies a new home.",
+      overview: "Bees play a vital role in our ecosystem, but when they build hives in or around your home, they can become a safety concern. Honeybees, carpenter bees, and Africanized bees are all found in Orange County. At Yogis Pest Control, we prioritize humane live removal and relocation whenever possible, working with local beekeepers to give colonies a new home.",
       signs: ["Large number of bees swarming or clustering on your property", "Bees entering and exiting a wall, chimney, or soffit", "Visible honeycomb or wax on exterior surfaces", "Buzzing sounds coming from inside walls or ceilings", "Honey stains appearing on interior walls or ceilings"],
       risks: ["Stings can cause severe allergic reactions", "Structural damage from honeycomb buildup inside walls", "Honey attracts other pests like ants, cockroaches, and rodents", "Africanized bees are more aggressive when disturbed"],
       process: ["Assessment of hive location, size, and bee species", "Humane live removal and relocation to a local beekeeper when possible", "Complete removal of honeycomb to prevent attracting other pests", "Repair and seal the entry point to prevent future colonization", "Cleanup of any honey or wax residue"],
@@ -207,7 +207,7 @@ export const servicesData: ServiceData[] = [
     heroHeadline: "Mosquito Control for Orange County Properties",
     heroSubtext: "Protect your yard and outdoor spaces with our mosquito control services. We reduce breeding areas and use safe treatments to keep your property comfortable and bite-free.",
     content: {
-      overview: "Orange County's warm climate and proximity to water features make it a prime habitat for mosquitoes. Invasive Aedes aegypti (yellow fever mosquito) and Aedes albopictus (Asian tiger mosquito), along with native Culex species, thrive in standing water found in yards, planters, and gutters. At Yogi's Pest Control, we provide comprehensive mosquito control that targets both adult mosquitoes and their breeding sites.",
+      overview: "Orange County's warm climate and proximity to water features make it a prime habitat for mosquitoes. Invasive Aedes aegypti (yellow fever mosquito) and Aedes albopictus (Asian tiger mosquito), along with native Culex species, thrive in standing water found in yards, planters, and gutters. At Yogis Pest Control, we provide comprehensive mosquito control that targets both adult mosquitoes and their breeding sites.",
       signs: ["Persistent mosquito bites, especially during dawn and dusk", "Mosquitoes swarming around doorways or patio areas", "Standing water in planters, gutters, or low spots in the yard", "Mosquito larvae visible in stagnant water (tiny wriggling organisms)"],
       risks: ["Transmission of West Nile virus, Zika virus, and dengue fever", "Painful and itchy bites that can become infected", "Reduced enjoyment of outdoor spaces", "Risk to pets — mosquitoes can transmit heartworm to dogs"],
       process: ["Property survey to identify breeding sites and resting areas", "Elimination of standing water sources", "Application of larvicide to water features that can't be drained", "Barrier spray treatment to vegetation, fences, and structures", "Installation of monitoring traps if needed", "Monthly maintenance program during peak season"],
@@ -227,7 +227,7 @@ export const servicesData: ServiceData[] = [
     heroHeadline: "Professional Fly Control in Orange County",
     heroSubtext: "Our fly control solutions target both the source and the infestation, keeping your indoor and outdoor spaces clean, sanitary, and completely pest-free.",
     content: {
-      overview: "Flies are more than a nuisance — they're a health hazard. House flies, fruit flies, and drain flies are common in Orange County homes and restaurants. Flies carry and spread bacteria from garbage, animal waste, and decaying matter to your food and surfaces. At Yogi's Pest Control, we identify the source, eliminate breeding sites, and apply targeted treatments.",
+      overview: "Flies are more than a nuisance — they're a health hazard. House flies, fruit flies, and drain flies are common in Orange County homes and restaurants. Flies carry and spread bacteria from garbage, animal waste, and decaying matter to your food and surfaces. At Yogis Pest Control, we identify the source, eliminate breeding sites, and apply targeted treatments.",
       signs: ["Large numbers of flies congregating indoors", "Fruit flies hovering around produce or drains", "Maggots found near garbage or organic waste", "Flies appearing from drain or plumbing openings"],
       risks: ["Spread over 100 pathogens including E. coli and Salmonella", "Contaminate food and preparation surfaces", "Can trigger health code violations in restaurants", "Indicate underlying sanitation issues"],
       process: ["Identify fly species and breeding sources", "Eliminate breeding sites and organic matter buildup", "Apply targeted treatments to resting areas", "Install UV light traps for commercial properties", "Drain treatment for drain fly infestations", "Ongoing monitoring and maintenance"],
@@ -246,7 +246,7 @@ export const servicesData: ServiceData[] = [
     heroHeadline: "Spider Control for Orange County Homes",
     heroSubtext: "We remove webs, treat hiding spots, and prevent re-infestation, keeping your property safe and free from both common and venomous spiders.",
     content: {
-      overview: "Orange County is home to both harmless and venomous spiders. Black widows pose a genuine health risk, while common house spiders, cellar spiders, and wolf spiders are nuisances. At Yogi's Pest Control, we provide thorough spider control that includes web removal, targeted treatment of harborage areas, and prevention strategies.",
+      overview: "Orange County is home to both harmless and venomous spiders. Black widows pose a genuine health risk, while common house spiders, cellar spiders, and wolf spiders are nuisances. At Yogis Pest Control, we provide thorough spider control that includes web removal, targeted treatment of harborage areas, and prevention strategies.",
       signs: ["Frequent web building in corners, garages, and outdoor areas", "Sighting of black widows (shiny black with red hourglass marking)", "Spider egg sacs in sheltered areas", "Large numbers of spiders in or around the home"],
       risks: ["Black widow bites cause severe pain, muscle cramps, and require medical attention", "Suspected \"brown recluses\" are almost always other spiders; true brown recluses are not established in California, so accurate ID matters", "Spider presence often indicates other pest populations (their food source)", "Psychological distress from arachnophobia"],
       process: ["Inspect interior and exterior for spider activity and species", "Remove all visible webs and egg sacs", "Apply residual treatment to harborage areas and entry points", "Treat exterior perimeter including eaves, window frames, and foundation", "Address underlying pest population that spiders are feeding on"],
@@ -265,7 +265,7 @@ export const servicesData: ServiceData[] = [
     heroHeadline: "Flea & Tick Treatment in Orange County",
     heroSubtext: "Protect your family and pets with our specialized flea and tick treatments that eliminate infestations inside and outside your home.",
     content: {
-      overview: "Fleas and ticks are a persistent problem in Orange County, especially for homes with pets. These parasites reproduce rapidly — a single female flea can lay up to 50 eggs per day. At Yogi's Pest Control, we provide comprehensive treatment that targets all life stages (eggs, larvae, pupae, and adults) to break the reproduction cycle completely.",
+      overview: "Fleas and ticks are a persistent problem in Orange County, especially for homes with pets. These parasites reproduce rapidly — a single female flea can lay up to 50 eggs per day. At Yogis Pest Control, we provide comprehensive treatment that targets all life stages (eggs, larvae, pupae, and adults) to break the reproduction cycle completely.",
       signs: ["Pets scratching excessively or losing fur", "Flea dirt (tiny black specks) on pet bedding or furniture", "Tiny jumping insects on carpet, furniture, or pet fur", "Tick attached to a pet or family member", "Red, itchy bite marks on ankles and legs"],
       risks: ["Fleas transmit tapeworms to pets and occasionally humans", "Ticks carry Lyme disease, Rocky Mountain spotted fever, and other illnesses", "Severe flea infestations cause anemia in pets", "Allergic reactions to flea bites (flea allergy dermatitis)"],
       process: ["Inspect home interior, yard, and pet resting areas", "Identify species and severity of infestation", "Treat interior with growth regulators that break the reproduction cycle", "Treat exterior yard areas where fleas and ticks harbor", "Provide guidance on pet treatment coordination with your veterinarian", "Follow-up treatment in 2-3 weeks to catch newly hatched fleas"],
@@ -284,7 +284,7 @@ export const servicesData: ServiceData[] = [
     heroHeadline: "Pest Exclusion Services in Orange County",
     heroSubtext: "Prevent future pest problems with our exclusion services. We seal cracks, vents, and gaps to keep rodents, wildlife, and insects out of your property for good.",
     content: {
-      overview: "The most effective pest control is prevention. Exclusion work involves identifying and sealing every potential entry point that pests use to enter your home. At Yogi's Pest Control, we perform thorough exclusion repairs using professional-grade materials that keep rodents, wildlife, and insects out permanently. This is the long-term solution that stops infestations before they start.",
+      overview: "The most effective pest control is prevention. Exclusion work involves identifying and sealing every potential entry point that pests use to enter your home. At Yogis Pest Control, we perform thorough exclusion repairs using professional-grade materials that keep rodents, wildlife, and insects out permanently. This is the long-term solution that stops infestations before they start.",
       signs: ["Recurring pest problems despite treatment", "Visible gaps around pipes, vents, or utility lines", "Daylight visible through gaps under doors or around windows", "Damaged weather stripping or door sweeps", "Open soffit vents or damaged roof screens"],
       risks: ["Without exclusion, pests will continue to re-enter after treatment", "Gaps allow moisture intrusion that can cause mold", "Open entry points reduce energy efficiency", "Wildlife can cause significant damage if they gain access to attics"],
       process: ["Complete exterior inspection identifying all potential entry points", "Document findings with photos and detailed report", "Seal gaps with appropriate materials (steel mesh, caulk, expanding foam, metal flashing)", "Install or replace vent screens and chimney caps", "Replace damaged weather stripping and door sweeps", "Final inspection to verify all entry points are sealed"],
@@ -303,7 +303,7 @@ export const servicesData: ServiceData[] = [
     heroHeadline: "Attic Cleanout & Restoration in Orange County",
     heroSubtext: "Our attic cleanout service removes pest waste and contamination, leaving your space clean, fresh, and fully protected from future infestations.",
     content: {
-      overview: "After a rodent or wildlife infestation, your attic can be left with contaminated insulation, droppings, urine, and nesting materials. This creates health hazards and attracts new pests. At Yogi's Pest Control, we provide complete attic cleanout and restoration services — removing contaminated materials, sanitizing the space, and installing new insulation.",
+      overview: "After a rodent or wildlife infestation, your attic can be left with contaminated insulation, droppings, urine, and nesting materials. This creates health hazards and attracts new pests. At Yogis Pest Control, we provide complete attic cleanout and restoration services — removing contaminated materials, sanitizing the space, and installing new insulation.",
       signs: ["Foul odor coming from the attic", "Stained or compressed insulation", "Visible droppings, urine stains, or nesting materials", "Damaged ductwork or wiring in the attic", "Increased allergy symptoms in the home"],
       risks: ["Airborne pathogens from rodent droppings (hantavirus)", "Contaminated insulation loses R-value, increasing energy costs", "Damaged wiring creates fire hazards", "Pest waste attracts new infestations"],
       process: ["Full attic inspection and contamination assessment", "Remove all contaminated insulation and debris", "Vacuum and remove all droppings and nesting materials", "Sanitize and deodorize the entire attic space", "Repair any damaged ductwork or wiring", "Install new insulation to restore energy efficiency"],
@@ -322,7 +322,7 @@ export const servicesData: ServiceData[] = [
     heroHeadline: "Bed Bug Treatment in Orange County",
     heroSubtext: "We offer discreet and thorough bed bug treatments for homes, apartments, and hotels, ensuring these pests are completely eradicated.",
     content: {
-      overview: "Bed bugs are excellent hitchhikers that can infest any home regardless of cleanliness. They hide in mattress seams, furniture joints, and electrical outlets, emerging at night to feed. At Yogi's Pest Control, we provide thorough bed bug treatment using proven methods including residual treatments, dust applications, and mattress encasements for complete eradication.",
+      overview: "Bed bugs are excellent hitchhikers that can infest any home regardless of cleanliness. They hide in mattress seams, furniture joints, and electrical outlets, emerging at night to feed. At Yogis Pest Control, we provide thorough bed bug treatment using proven methods including residual treatments, dust applications, and mattress encasements for complete eradication.",
       signs: ["Waking up with itchy, red bite marks in a line or cluster", "Small blood stains on sheets or pillowcases", "Dark spots (bed bug excrement) on mattress seams", "Tiny white eggs or shed skins in mattress crevices", "A sweet, musty odor in the bedroom"],
       risks: ["Bed bug bites cause itching, discomfort, and sleep disruption", "Secondary infections from scratching bites", "Psychological effects including anxiety and insomnia", "Rapid spread to other rooms and neighboring units"],
       process: ["Thorough inspection of bedrooms, furniture, and common hiding spots", "Identification of infestation severity and spread", "Treatment of all affected areas with residual products and dust", "Mattress and box spring encasement installation", "Treatment of baseboards, furniture joints, and outlets", "Follow-up treatment in 2 weeks to eliminate newly hatched bugs"],
@@ -342,14 +342,14 @@ export const servicesData: ServiceData[] = [
     heroHeadline: "Humane Wildlife Removal in Orange County",
     heroSubtext: "We humanely capture and remove nuisance wildlife like raccoons, opossums, and squirrels, keeping your home safe and your property protected.",
     content: {
-      overview: "Orange County's mix of suburban development and natural canyon areas brings wildlife into close contact with homes. Raccoons, opossums, squirrels, and skunks commonly enter attics, garages, and crawl spaces. At Yogi's Pest Control, we trap and remove nuisance wildlife in compliance with California Department of Fish and Wildlife regulations, then seal the entry points so new animals can't move in.",
+      overview: "Orange County's mix of suburban development and natural canyon areas brings wildlife into close contact with homes. Raccoons, opossums, squirrels, and skunks commonly enter attics, garages, and crawl spaces. At Yogis Pest Control, we trap and remove nuisance wildlife in compliance with California Department of Fish and Wildlife regulations, then seal the entry points so new animals can't move in.",
       signs: ["Loud noises in the attic, especially at night (raccoons, opossums) or morning (squirrels)", "Damage to roofline, soffits, or attic vents", "Overturned trash cans or scattered garbage", "Animal droppings on the roof, in the attic, or around the property", "Strong odor from a den or nesting area"],
       risks: ["Raccoons carry rabies and raccoon roundworm", "Structural damage to roofing, insulation, and wiring", "Flea and tick introduction into your home", "Aggressive behavior when cornered, especially mothers with young", "Fire hazard from damaged electrical wiring"],
       process: ["Inspection to identify the species, entry points, and den locations", "Humane trap placement in strategic locations", "Daily trap monitoring and animal removal", "Exclusion repairs to prevent re-entry", "Attic cleanout if contaminated", "Ongoing monitoring during trapping period"],
       prevention: ["Secure trash cans with bungee cords or animal-proof lids", "Don't leave pet food outdoors overnight", "Trim tree branches 6+ feet from your roofline", "Install chimney caps and vent screens", "Remove fallen fruit from your yard"],
     },
     faqs: [
-      { question: "Is wildlife removal legal in California?", answer: "Yes, but it's regulated. California law requires specific handling for different species. Licensed pest control operators like Yogi's Pest Control are trained in legal and humane wildlife management practices." },
+      { question: "Is wildlife removal legal in California?", answer: "Yes, but it's regulated. California law requires specific handling for different species. Licensed pest control operators like Yogis Pest Control are trained in legal and humane wildlife management practices." },
     ],
   },
   {
@@ -361,7 +361,7 @@ export const servicesData: ServiceData[] = [
     heroHeadline: "Dead Animal Removal in Orange County",
     heroSubtext: "We safely remove deceased animals from your property, handle full cleanup, control odors, and ensure proper disposal to protect your health and environment.",
     content: {
-      overview: "A dead animal in your walls, attic, crawl space, or yard creates a severe odor and health hazard. Decomposition attracts flies, maggots, and other pests, and can release harmful bacteria. At Yogi's Pest Control, we locate and remove dead animals, sanitize the area, and apply deodorizers to eliminate the smell.",
+      overview: "A dead animal in your walls, attic, crawl space, or yard creates a severe odor and health hazard. Decomposition attracts flies, maggots, and other pests, and can release harmful bacteria. At Yogis Pest Control, we locate and remove dead animals, sanitize the area, and apply deodorizers to eliminate the smell.",
       signs: ["Strong, foul odor that worsens over time", "Increased fly activity inside the home", "Stains appearing on walls or ceilings", "Pets fixating on a specific wall or area"],
       risks: ["Health hazards from bacteria and parasites", "Attracts secondary pest infestations (flies, beetles, maggots)", "Persistent odor that permeates the home", "Potential structural staining"],
       process: ["Locate the deceased animal using odor tracking and thermal imaging if needed", "Carefully remove the animal with proper protective equipment", "Sanitize the affected area with hospital-grade disinfectant", "Apply enzyme-based deodorizer to eliminate remaining odor", "Identify how the animal entered and seal the entry point", "Proper disposal in compliance with local regulations"],
@@ -380,7 +380,7 @@ export const servicesData: ServiceData[] = [
     heroHeadline: "Commercial Pest Control in Orange County",
     heroSubtext: "Recurring pest control for restaurants, HOAs, property managers, offices and warehouses, with documented visits and scheduling that works around your business.",
     content: {
-      overview: "A pest problem at a business costs more than a pest problem at home: failed health inspections, unhappy tenants, damaged inventory and bad reviews. Yogi's Pest Control provides recurring commercial pest control across Orange County for restaurants and commercial kitchens, HOAs and property managers, offices, warehouses and places of worship. Every account is handled by licensed operator Yobani Arreola (CA Structural Pest Control Board OPR 14866), with a written service plan, a log of every visit, and service scheduled before opening, after closing or during slow hours.",
+      overview: "A pest problem at a business costs more than a pest problem at home: failed health inspections, unhappy tenants, damaged inventory and bad reviews. Yogis Pest Control provides recurring commercial pest control across Orange County for restaurants and commercial kitchens, HOAs and property managers, offices, warehouses and places of worship. Every account is handled by licensed operator Yobani Arreola (CA Structural Pest Control Board OPR 14866), with a written service plan, a log of every visit, and service scheduled before opening, after closing or during slow hours.",
       signs: [
         "Cockroaches seen in kitchens, dish areas, restrooms or break rooms",
         "Rodent droppings in dry storage, behind equipment or along warehouse walls",
@@ -429,7 +429,7 @@ export const servicesData: ServiceData[] = [
     heroHeadline: "Gopher Control in Orange County",
     heroSubtext: "Stop gophers from tearing up your lawn and garden. We locate the main tunnels, trap the gophers and show you how to protect your plants.",
     content: {
-      overview: "Pocket gophers are a common problem in Orange County lawns, gardens and landscaped slopes, especially near parks, greenbelts and open space. They live almost entirely underground, feeding on roots and plants and pushing up mounds of soil as they dig. At Yogi's Pest Control, we use proven trapping methods: we locate the main tunnel between fresh mounds, set traps in the runway, check them on follow-up visits and keep going until new mounds stop appearing.",
+      overview: "Pocket gophers are a common problem in Orange County lawns, gardens and landscaped slopes, especially near parks, greenbelts and open space. They live almost entirely underground, feeding on roots and plants and pushing up mounds of soil as they dig. At Yogis Pest Control, we use proven trapping methods: we locate the main tunnel between fresh mounds, set traps in the runway, check them on follow-up visits and keep going until new mounds stop appearing.",
       signs: [
         "Fresh crescent- or horseshoe-shaped mounds of loose soil",
         "Mound holes that are plugged rather than open",

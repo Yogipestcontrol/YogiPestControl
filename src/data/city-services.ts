@@ -21,7 +21,7 @@ const BASE_CITY_SERVICE_PAGES: CityServicePage[] = [
     heroSubtext:
       "Yard mosquito treatments for Eastside patios, Mesa Verde backyards and Westside lots, from a licensed owner-operator based in Santa Ana.",
     summary:
-      "Yogi's Pest Control treats Costa Mesa yards for mosquitoes by finding and clearing the small water sources they breed in, treating water that can't be dumped, and applying an EPA-registered barrier spray to the shady spots where adults rest. A one-time treatment typically runs $150 to $300, and a monthly plan during the May–October season runs $100 to $175 per month. Inspections are free and we can usually schedule within a day or two, seven days a week.",
+      "Yogis Pest Control treats Costa Mesa yards for mosquitoes by finding and clearing the small water sources they breed in, treating water that can't be dumped, and applying an EPA-registered barrier spray to the shady spots where adults rest. A one-time treatment typically runs $150 to $300, and a monthly plan during the May–October season runs $100 to $175 per month. Inspections are free and we can usually schedule within a day or two, seven days a week.",
     sections: [
       {
         heading: "Why Costa Mesa Has Mosquitoes Between the River and the Back Bay",
@@ -122,7 +122,7 @@ const BASE_CITY_SERVICE_PAGES: CityServicePage[] = [
     heroSubtext:
       "Invasive daytime-biting mosquitoes have been in Garden Grove since 2015. We find where they breed on your lot and treat where they hide.",
     summary:
-      "Yogi's Pest Control controls mosquitoes in Garden Grove by tracking down container breeding sites in gardens, patios and side yards, scrubbing or treating them, and applying an EPA-registered barrier spray where adult mosquitoes rest. Most Garden Grove yards cost $150 to $300 for a one-time treatment, or $100 to $175 per month on a seasonal plan. The inspection is free, and we can typically be out within a day or two.",
+      "Yogis Pest Control controls mosquitoes in Garden Grove by tracking down container breeding sites in gardens, patios and side yards, scrubbing or treating them, and applying an EPA-registered barrier spray where adult mosquitoes rest. Most Garden Grove yards cost $150 to $300 for a one-time treatment, or $100 to $175 per month on a seasonal plan. The inspection is free, and we can typically be out within a day or two.",
     sections: [
       {
         heading: "Garden Grove Was One of the First Cities With Invasive Aedes",
@@ -224,7 +224,7 @@ const BASE_CITY_SERVICE_PAGES: CityServicePage[] = [
     heroSubtext:
       "From Craftsman bungalows near the Plaza to horse properties in Orange Park Acres, we treat the water features and shade that keep mosquitoes around.",
     summary:
-      "Yogi's Pest Control provides mosquito control in the City of Orange by treating breeding water such as troughs, ponds and fountains, removing container sources, and applying an EPA-registered barrier spray to shaded landscaping where adults rest. A typical home costs $150 to $300 for a one-time treatment or $100 to $175 per month during the May–October season, with larger hillside and equestrian lots quoted after a free inspection. Service is available 7 days a week, usually within a day or two.",
+      "Yogis Pest Control provides mosquito control in the City of Orange by treating breeding water such as troughs, ponds and fountains, removing container sources, and applying an EPA-registered barrier spray to shaded landscaping where adults rest. A typical home costs $150 to $300 for a one-time treatment or $100 to $175 per month during the May–October season, with larger hillside and equestrian lots quoted after a free inspection. Service is available 7 days a week, usually within a day or two.",
     sections: [
       {
         heading: "Santiago Creek, the Santa Ana River and Orange's Mosquito Map",
@@ -325,7 +325,7 @@ const BASE_CITY_SERVICE_PAGES: CityServicePage[] = [
     heroSubtext:
       "Roof rat trapping, attic and garage exclusion, and scheduled follow-up visits for Costa Mesa homes, from the Westside to Mesa Verde.",
     summary:
-      "Yogi's Pest Control removes rats and mice from Costa Mesa homes by inspecting the roofline, attic, garage and crawl space, sealing the entry points, and trapping the rodents still inside, with scheduled follow-up visits until activity stops. Most Costa Mesa rodent jobs cost $200 to $500, with larger sealing work quoted separately. Inspections are free, and most homes are rodent-free within one to two weeks.",
+      "Yogis Pest Control removes rats and mice from Costa Mesa homes by inspecting the roofline, attic, garage and crawl space, sealing the entry points, and trapping the rodents still inside, with scheduled follow-up visits until activity stops. Most Costa Mesa rodent jobs cost $200 to $500, with larger sealing work quoted separately. Inspections are free, and most homes are rodent-free within one to two weeks.",
     sections: [
       {
         heading: "Roof Rats Are Costa Mesa's Main Rodent",
@@ -427,7 +427,7 @@ const BASE_CITY_SERVICE_PAGES: CityServicePage[] = [
     heroSubtext:
       "Swarms on trees and fences, hives in walls, eaves and meter boxes: licensed bee removal for Anaheim homes and businesses, 7 days a week.",
     summary:
-      "Yogi's Pest Control removes bee swarms and established hives from Anaheim homes and businesses, including comb removal and sealing the entry point so bees don't move back in. Exposed swarms and easy-to-reach hives typically cost $150 to $500, while hives built inside walls or roofs can run $500 to $800 or more. Call 714-323-8262; we work 7 days a week and treat bee calls as a priority.",
+      "Yogis Pest Control removes bee swarms and established hives from Anaheim homes and businesses, including comb removal and sealing the entry point so bees don't move back in. Exposed swarms and easy-to-reach hives typically cost $150 to $500, while hives built inside walls or roofs can run $500 to $800 or more. Call 714-323-8262; we work 7 days a week and treat bee calls as a priority.",
     sections: [
       {
         heading: "Why Anaheim Gets So Many Bee Calls",
@@ -474,7 +474,7 @@ const BASE_CITY_SERVICE_PAGES: CityServicePage[] = [
         heading: "Who to Call About Bees in Anaheim",
         body: [
           "For bees on private property in Orange County, removal is the property owner's responsibility. The County of Orange and the county Agricultural Commissioner both direct residents to a private pest control company for hives and swarms on private property. If bees are actively stinging people, call 911 first.",
-          "For everything else, call Yogi's Pest Control at 714-323-8262. We are owner-operated, licensed by the California Structural Pest Control Board (OPR 14866), and work 7 days a week from 8 AM to 8 PM across Anaheim.",
+          "For everything else, call Yogis Pest Control at 714-323-8262. We are owner-operated, licensed by the California Structural Pest Control Board (OPR 14866), and work 7 days a week from 8 AM to 8 PM across Anaheim.",
           "When you call, it helps to tell us where the bees are, roughly how long they have been there, and whether they are hanging in a cluster or flying in and out of a hole. A photo taken from a safe distance helps us plan. We will give you a price range on the phone and confirm it on site before any work begins.",
         ],
       },

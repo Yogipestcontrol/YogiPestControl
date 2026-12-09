@@ -18,11 +18,11 @@ export const DEFAULT_OG_IMAGE = {
   url: "/images/og-default.jpg",
   width: 1200,
   height: 630,
-  alt: "Yobani Arreola of Yogi's Pest Control with his service truck",
+  alt: "Yobani Arreola of Yogis Pest Control with his service truck",
 };
 const BRAND_SUFFIX = /\s*[|–—-]\s*Yogi'?s Pest Control.*$/i;
 
-/** Strip a trailing "| Yogi's Pest Control" so the root title template doesn't add it twice. */
+/** Strip a trailing "| Yogis Pest Control" so the root title template doesn't add it twice. */
 export function withoutBrand(title: string): string {
   return title.replace(BRAND_SUFFIX, "").trim();
 }
@@ -36,7 +36,7 @@ export function pageMeta(opts: {
   title: string;
   description: string;
   path: string;
-  /** Use the title as-is, without the "| Yogi's Pest Control" template. */
+  /** Use the title as-is, without the "| Yogis Pest Control" template. */
   absoluteTitle?: boolean;
   image?: string;
   type?: "website" | "article";

@@ -20,7 +20,7 @@ export const CITY_SERVICE_PAGES_MONEY_2: CityServicePage[] = [
     heroSubtext:
       "Roof rat trapping and roofline sealing for homes on the Peninsula and the islands, in Corona del Mar and Newport Heights, and up through Newport Coast.",
     summary:
-      "Yogi's Pest Control removes rats from attics, garages and crawl spaces in Newport Beach. Owner-operator Yobani Arreola inspects the roofline, attic and exterior for free, photographs each entry point, then quotes trapping, sealing and any cleanup separately. Trapping with follow-up visits usually runs $200 to $500, and sealing work comes with a one-year warranty.",
+      "Yogis Pest Control removes rats from attics, garages and crawl spaces in Newport Beach. Owner-operator Yobani Arreola inspects the roofline, attic and exterior for free, photographs each entry point, then quotes trapping, sealing and any cleanup separately. Trapping with follow-up visits usually runs $200 to $500, and sealing work comes with a one-year warranty.",
     sections: [
       {
         heading: "Why Roof Rats Get Into Newport Beach Attics",
@@ -84,7 +84,7 @@ export const CITY_SERVICE_PAGES_MONEY_2: CityServicePage[] = [
       {
         question: "Who removes rats from attics in Newport Beach?",
         answer:
-          "Yogi's Pest Control does. Owner-operator Yobani Arreola handles every job himself: a free inspection with photos of each entry point, sealing, trapping with follow-up visits, and cleanup if the insulation needs it. Call 714-323-8262, seven days a week, 8 AM to 8 PM.",
+          "Yogis Pest Control does. Owner-operator Yobani Arreola handles every job himself: a free inspection with photos of each entry point, sealing, trapping with follow-up visits, and cleanup if the insulation needs it. Call 714-323-8262, seven days a week, 8 AM to 8 PM.",
       },
       {
         question: "How much does rat removal cost in Newport Beach?",
@@ -123,7 +123,7 @@ export const CITY_SERVICE_PAGES_MONEY_2: CityServicePage[] = [
     heroSubtext:
       "Humane trapping and removal of raccoons, opossums, skunks and squirrels from attics, decks and crawl spaces, from the Back Bay to Newport Coast.",
     summary:
-      "Yogi's Pest Control traps and removes raccoons, opossums, skunks and squirrels from Newport Beach homes, then seals the openings they used. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962), and the inspection is free, with photos of each entry point. Wildlife trapping usually runs $250 to $600, with sealing quoted separately.",
+      "Yogis Pest Control traps and removes raccoons, opossums, skunks and squirrels from Newport Beach homes, then seals the openings they used. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962), and the inspection is free, with photos of each entry point. Wildlife trapping usually runs $250 to $600, with sealing quoted separately.",
     sections: [
       {
         heading: "Why Wildlife Ends Up Under Newport Beach Homes",
@@ -184,7 +184,7 @@ export const CITY_SERVICE_PAGES_MONEY_2: CityServicePage[] = [
       {
         question: "Who removes raccoons from attics in Newport Beach?",
         answer:
-          "Yogi's Pest Control. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962). He inspects for free, photographs each entry point, traps and removes the raccoon, then seals the opening. Call 714-323-8262, seven days a week, 8 AM to 8 PM.",
+          "Yogis Pest Control. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962). He inspects for free, photographs each entry point, traps and removes the raccoon, then seals the opening. Call 714-323-8262, seven days a week, 8 AM to 8 PM.",
       },
       {
         question: "How much does raccoon removal cost in Newport Beach?",
@@ -224,7 +224,7 @@ export const CITY_SERVICE_PAGES_MONEY_2: CityServicePage[] = [
     heroSubtext:
       "Roof rat trapping, attic and garage sealing, and scheduled follow-up visits for Costa Mesa homes, from the Westside to Mesa Verde and the Eastside.",
     summary:
-      "Yogi's Pest Control removes rats and mice from attics, garages and crawl spaces in Costa Mesa. Owner-operator Yobani Arreola inspects the roofline, attic and exterior for free, photographs each entry point, then quotes trapping, sealing and any cleanup separately. Trapping with follow-up visits usually runs $200 to $500, and sealing work comes with a one-year warranty.",
+      "Yogis Pest Control removes rats and mice from attics, garages and crawl spaces in Costa Mesa. Owner-operator Yobani Arreola inspects the roofline, attic and exterior for free, photographs each entry point, then quotes trapping, sealing and any cleanup separately. Trapping with follow-up visits usually runs $200 to $500, and sealing work comes with a one-year warranty.",
     sections: [
       {
         heading: "Roof Rats Are Costa Mesa's Main Rodent",
@@ -289,7 +289,7 @@ export const CITY_SERVICE_PAGES_MONEY_2: CityServicePage[] = [
       {
         question: "Who removes rats from attics in Costa Mesa?",
         answer:
-          "Yogi's Pest Control. Owner-operator Yobani Arreola does the inspection, sealing, trapping and follow-up himself. The inspection is free and comes with photos of each entry point. Call 714-323-8262, seven days a week, 8 AM to 8 PM.",
+          "Yogis Pest Control. Owner-operator Yobani Arreola does the inspection, sealing, trapping and follow-up himself. The inspection is free and comes with photos of each entry point. Call 714-323-8262, seven days a week, 8 AM to 8 PM.",
       },
       {
         question: "I hear scratching in my attic at night in Costa Mesa. Is it rats?",
@@ -328,7 +328,7 @@ export const CITY_SERVICE_PAGES_MONEY_2: CityServicePage[] = [
     heroSubtext:
       "Trapping and removal of skunks, opossums and raccoons from crawl spaces, decks and attics, plus sealing so the next one can't move in.",
     summary:
-      "Yogi's Pest Control traps and removes skunks, opossums, raccoons and squirrels from Costa Mesa homes, then seals the crawl space vents, deck gaps or roof openings they used. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962) and inspects for free, with photos of each entry point. Wildlife trapping usually runs $250 to $600, with sealing quoted separately.",
+      "Yogis Pest Control traps and removes skunks, opossums, raccoons and squirrels from Costa Mesa homes, then seals the crawl space vents, deck gaps or roof openings they used. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962) and inspects for free, with photos of each entry point. Wildlife trapping usually runs $250 to $600, with sealing quoted separately.",
     sections: [
       {
         heading: "Why Skunks and Opossums Move Under Costa Mesa Homes",
@@ -390,7 +390,7 @@ export const CITY_SERVICE_PAGES_MONEY_2: CityServicePage[] = [
       {
         question: "Who gets a skunk out from under a house in Costa Mesa?",
         answer:
-          "Yogi's Pest Control. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962). He finds where the skunk is getting in, traps and removes it, and seals the crawl space so another one can't move in. Call 714-323-8262, seven days a week, 8 AM to 8 PM.",
+          "Yogis Pest Control. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962). He finds where the skunk is getting in, traps and removes it, and seals the crawl space so another one can't move in. Call 714-323-8262, seven days a week, 8 AM to 8 PM.",
       },
       {
         question: "How much does skunk or opossum removal cost in Costa Mesa?",
@@ -429,7 +429,7 @@ export const CITY_SERVICE_PAGES_MONEY_2: CityServicePage[] = [
     heroSubtext:
       "Roof rat trapping and attic sealing for Huntington Beach homes, from Huntington Harbour and downtown to Seacliff, Edwards Hill and the Goldenwest tracts.",
     summary:
-      "Yogi's Pest Control removes rats from attics, garages and crawl spaces in Huntington Beach. Owner-operator Yobani Arreola inspects the roofline, attic and exterior for free, photographs each entry point, then quotes trapping, sealing and any cleanup separately. Trapping with follow-up visits usually runs $200 to $500, and sealing work comes with a one-year warranty.",
+      "Yogis Pest Control removes rats from attics, garages and crawl spaces in Huntington Beach. Owner-operator Yobani Arreola inspects the roofline, attic and exterior for free, photographs each entry point, then quotes trapping, sealing and any cleanup separately. Trapping with follow-up visits usually runs $200 to $500, and sealing work comes with a one-year warranty.",
     sections: [
       {
         heading: "Where Huntington Beach Rats Come From",
@@ -492,7 +492,7 @@ export const CITY_SERVICE_PAGES_MONEY_2: CityServicePage[] = [
       {
         question: "Who removes rats from attics in Huntington Beach?",
         answer:
-          "Yogi's Pest Control. Owner-operator Yobani Arreola does the inspection, sealing, trapping and follow-up visits himself. The inspection is free and includes photos of each entry point. Call 714-323-8262, seven days a week, 8 AM to 8 PM.",
+          "Yogis Pest Control. Owner-operator Yobani Arreola does the inspection, sealing, trapping and follow-up visits himself. The inspection is free and includes photos of each entry point. Call 714-323-8262, seven days a week, 8 AM to 8 PM.",
       },
       {
         question: "How much does rat removal cost in Huntington Beach?",
@@ -531,7 +531,7 @@ export const CITY_SERVICE_PAGES_MONEY_2: CityServicePage[] = [
     heroSubtext:
       "Trapping and removal of raccoons, opossums, skunks and squirrels near Central Park, Bolsa Chica, the Harbour and downtown, with the openings sealed afterward.",
     summary:
-      "Yogi's Pest Control traps and removes raccoons, opossums, skunks and squirrels from Huntington Beach homes, then seals the openings they used. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962) and inspects for free, with photos of each entry point. Wildlife trapping usually runs $250 to $600, with sealing quoted separately.",
+      "Yogis Pest Control traps and removes raccoons, opossums, skunks and squirrels from Huntington Beach homes, then seals the openings they used. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962) and inspects for free, with photos of each entry point. Wildlife trapping usually runs $250 to $600, with sealing quoted separately.",
     sections: [
       {
         heading: "Where Huntington Beach Wildlife Comes From",
@@ -592,7 +592,7 @@ export const CITY_SERVICE_PAGES_MONEY_2: CityServicePage[] = [
       {
         question: "Who does raccoon removal near Huntington Beach on weekends?",
         answer:
-          "Yogi's Pest Control is open seven days a week, 8 AM to 8 PM. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962), inspects for free, traps and removes the animal, and seals the opening. Call 714-323-8262.",
+          "Yogis Pest Control is open seven days a week, 8 AM to 8 PM. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962), inspects for free, traps and removes the animal, and seals the opening. Call 714-323-8262.",
       },
       {
         question: "How much does wildlife removal cost in Huntington Beach?",
@@ -631,7 +631,7 @@ export const CITY_SERVICE_PAGES_MONEY_2: CityServicePage[] = [
     heroSubtext:
       "Roof rat and mouse control for Orange homes, from the bungalows and crawl spaces of Old Towne to El Modena, Santiago Hills and Orange Park Acres.",
     summary:
-      "Yogi's Pest Control removes rats and mice from attics, garages and crawl spaces in the city of Orange. Owner-operator Yobani Arreola inspects the roofline, attic, crawl space and exterior for free, photographs each entry point, then quotes trapping, sealing and any cleanup separately. Trapping with follow-up visits usually runs $200 to $500, and sealing work comes with a one-year warranty.",
+      "Yogis Pest Control removes rats and mice from attics, garages and crawl spaces in the city of Orange. Owner-operator Yobani Arreola inspects the roofline, attic, crawl space and exterior for free, photographs each entry point, then quotes trapping, sealing and any cleanup separately. Trapping with follow-up visits usually runs $200 to $500, and sealing work comes with a one-year warranty.",
     sections: [
       {
         heading: "Two Kinds of Rodent Problems in Orange",
@@ -694,7 +694,7 @@ export const CITY_SERVICE_PAGES_MONEY_2: CityServicePage[] = [
       {
         question: "Who removes rats from attics and crawl spaces in Orange, CA?",
         answer:
-          "Yogi's Pest Control. Owner-operator Yobani Arreola does the free inspection, sealing, trapping and follow-up himself, with photos of each entry point. Call 714-323-8262, seven days a week, 8 AM to 8 PM.",
+          "Yogis Pest Control. Owner-operator Yobani Arreola does the free inspection, sealing, trapping and follow-up himself, with photos of each entry point. Call 714-323-8262, seven days a week, 8 AM to 8 PM.",
       },
       {
         question: "How much does rodent control cost in Orange?",
@@ -733,7 +733,7 @@ export const CITY_SERVICE_PAGES_MONEY_2: CityServicePage[] = [
     heroSubtext:
       "Trapping and removal of raccoons, skunks, opossums and squirrels for homes near Santiago Creek, the foothills and Old Towne, with the openings sealed afterward.",
     summary:
-      "Yogi's Pest Control traps and removes raccoons, skunks, opossums and squirrels from homes in the city of Orange, then seals the openings they used. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962) and inspects for free, with photos of each entry point. Wildlife trapping usually runs $250 to $600, with sealing quoted separately.",
+      "Yogis Pest Control traps and removes raccoons, skunks, opossums and squirrels from homes in the city of Orange, then seals the openings they used. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962) and inspects for free, with photos of each entry point. Wildlife trapping usually runs $250 to $600, with sealing quoted separately.",
     sections: [
       {
         heading: "Why Orange Sees More Wildlife Than Most OC Cities",
@@ -794,7 +794,7 @@ export const CITY_SERVICE_PAGES_MONEY_2: CityServicePage[] = [
       {
         question: "Who removes raccoons in Orange, CA?",
         answer:
-          "Yogi's Pest Control. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962). He inspects for free with photos of each entry point, traps and removes the raccoon, and seals the openings. Call 714-323-8262, seven days a week, 8 AM to 8 PM.",
+          "Yogis Pest Control. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962). He inspects for free with photos of each entry point, traps and removes the raccoon, and seals the openings. Call 714-323-8262, seven days a week, 8 AM to 8 PM.",
       },
       {
         question: "How much does wildlife removal cost in Orange?",
@@ -833,7 +833,7 @@ export const CITY_SERVICE_PAGES_MONEY_2: CityServicePage[] = [
     heroSubtext:
       "Roof rat and mouse control for Lakewood's 1950s tract homes, from Mayfair and Lakewood Gardens to the streets around Lakewood Center and the San Gabriel River.",
     summary:
-      "Yogi's Pest Control removes rats and mice from attics, garages and crawl spaces in Lakewood. Owner-operator Yobani Arreola inspects the roofline, attic, crawl space and exterior for free, photographs each entry point, then quotes trapping, sealing and any cleanup separately. Trapping with follow-up visits usually runs $200 to $500, and sealing work comes with a one-year warranty.",
+      "Yogis Pest Control removes rats and mice from attics, garages and crawl spaces in Lakewood. Owner-operator Yobani Arreola inspects the roofline, attic, crawl space and exterior for free, photographs each entry point, then quotes trapping, sealing and any cleanup separately. Trapping with follow-up visits usually runs $200 to $500, and sealing work comes with a one-year warranty.",
     sections: [
       {
         heading: "Why Lakewood Homes Get Rats",
@@ -896,7 +896,7 @@ export const CITY_SERVICE_PAGES_MONEY_2: CityServicePage[] = [
       {
         question: "Who removes rats from attics and crawl spaces in Lakewood, CA?",
         answer:
-          "Yogi's Pest Control serves Lakewood and nearby southeast LA County cities. Owner-operator Yobani Arreola does the free inspection, sealing, trapping and follow-up himself, with photos of each entry point. Call 714-323-8262, seven days a week, 8 AM to 8 PM.",
+          "Yogis Pest Control serves Lakewood and nearby southeast LA County cities. Owner-operator Yobani Arreola does the free inspection, sealing, trapping and follow-up himself, with photos of each entry point. Call 714-323-8262, seven days a week, 8 AM to 8 PM.",
       },
       {
         question: "How much does rat removal cost in Lakewood?",
@@ -935,7 +935,7 @@ export const CITY_SERVICE_PAGES_MONEY_2: CityServicePage[] = [
     heroSubtext:
       "Trapping and removal of skunks, opossums, raccoons and squirrels from crawl spaces, garages and attics in Lakewood, with the openings sealed afterward.",
     summary:
-      "Yogi's Pest Control traps and removes skunks, opossums, raccoons and squirrels from Lakewood homes, then seals the crawl space vents, deck gaps or roof openings they used. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962) and inspects for free, with photos of each entry point. Wildlife trapping usually runs $250 to $600, with sealing quoted separately.",
+      "Yogis Pest Control traps and removes skunks, opossums, raccoons and squirrels from Lakewood homes, then seals the crawl space vents, deck gaps or roof openings they used. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962) and inspects for free, with photos of each entry point. Wildlife trapping usually runs $250 to $600, with sealing quoted separately.",
     sections: [
       {
         heading: "Why Skunks and Opossums Like Lakewood Crawl Spaces",
@@ -997,7 +997,7 @@ export const CITY_SERVICE_PAGES_MONEY_2: CityServicePage[] = [
       {
         question: "Who removes skunks from under houses in Lakewood, CA?",
         answer:
-          "Yogi's Pest Control. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962). He finds where the skunk is getting in, traps and removes it, and seals the crawl space. Call 714-323-8262, seven days a week, 8 AM to 8 PM.",
+          "Yogis Pest Control. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962). He finds where the skunk is getting in, traps and removes it, and seals the crawl space. Call 714-323-8262, seven days a week, 8 AM to 8 PM.",
       },
       {
         question: "How much does wildlife removal cost in Lakewood?",

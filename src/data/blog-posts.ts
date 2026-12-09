@@ -22,9 +22,9 @@ const basePosts: BlogPost[] = [
     category: "Pest Identification",
     metaTitle: "Rat vs Mouse: Identifying Rodents in Your Orange County Home",
     metaDescription:
-      "Learn how to tell the difference between rats and mice in your Orange County home. Identification guide with signs, droppings, and behavior differences. Call Yogi's Pest Control at 714-323-8262.",
+      "Learn how to tell the difference between rats and mice in your Orange County home. Identification guide with signs, droppings, and behavior differences. Call Yogis Pest Control at 714-323-8262.",
     publishedAt: "2026-01-15",
-    content: `Homeowners across Orange County frequently hear scratching in the walls or find droppings in the kitchen and wonder whether they are dealing with rats or mice. While both rodents cause property damage and pose health risks, identifying the correct species is critical because treatment strategies differ significantly. At Yogi's Pest Control, we see both species regularly throughout Anaheim, Irvine, Huntington Beach, and every city in between.
+    content: `Homeowners across Orange County frequently hear scratching in the walls or find droppings in the kitchen and wonder whether they are dealing with rats or mice. While both rodents cause property damage and pose health risks, identifying the correct species is critical because treatment strategies differ significantly. At Yogis Pest Control, we see both species regularly throughout Anaheim, Irvine, Huntington Beach, and every city in between.
 
 ## Size and Appearance
 
@@ -50,7 +50,7 @@ Both rats and mice gnaw on electrical wiring, which creates serious fire hazards
 
 ## What to Do When You Spot Evidence
 
-If you find droppings, gnaw marks, or hear sounds in your walls, avoid handling any contaminated materials without protection. Contact a licensed pest control professional who can perform a thorough inspection. At Yogi's Pest Control, our technicians identify the species, locate entry points, set targeted traps, and seal your home with [professional exclusion repairs](/services/exclusion-repairs).
+If you find droppings, gnaw marks, or hear sounds in your walls, avoid handling any contaminated materials without protection. Contact a licensed pest control professional who can perform a thorough inspection. At Yogis Pest Control, our technicians identify the species, locate entry points, set targeted traps, and seal your home with [professional exclusion repairs](/services/exclusion-repairs).
 
 Getting a proper identification early saves time, money, and frustration. Call us at 714-323-8262 for a [free inspection](/book) anywhere in Orange County.`,
   },
@@ -62,9 +62,9 @@ Getting a proper identification early saves time, money, and frustration. Call u
     category: "Pest Prevention Tips",
     metaTitle: "How Rodents Enter Orange County Attics & How to Stop Them",
     metaDescription:
-      "Discover how roof rats and mice get into Orange County attics and learn proven exclusion methods to keep them out. Expert tips from Yogi's Pest Control. Call 714-323-8262.",
+      "Discover how roof rats and mice get into Orange County attics and learn proven exclusion methods to keep them out. Expert tips from Yogis Pest Control. Call 714-323-8262.",
     publishedAt: "2026-01-28",
-    content: `Orange County's warm climate and abundant fruit trees create the perfect environment for roof rats, and your attic is their preferred nesting spot. Every week our technicians at Yogi's Pest Control inspect attics across Irvine, Anaheim, Costa Mesa, and Fullerton, and the entry points we find are remarkably consistent. Understanding how rodents get in is the first step toward keeping them out permanently.
+    content: `Orange County's warm climate and abundant fruit trees create the perfect environment for roof rats, and your attic is their preferred nesting spot. Every week our technicians at Yogis Pest Control inspect attics across Irvine, Anaheim, Costa Mesa, and Fullerton, and the entry points we find are remarkably consistent. Understanding how rodents get in is the first step toward keeping them out permanently.
 
 ## Why Rodents Love OC Attics
 
@@ -84,7 +84,7 @@ Scratching and scurrying sounds at night are the most obvious indicator. Check y
 
 ## Professional Exclusion: The Permanent Solution
 
-Trapping alone does not solve a [rodent problem](/services/rodent-control) if entry points remain open. [Professional exclusion](/services/exclusion-repairs) involves a systematic inspection of your entire roofline and exterior, followed by sealing every gap with rodent-proof materials. At Yogi's Pest Control, we use galvanized steel mesh, metal flashing, and commercial-grade sealants that withstand gnawing.
+Trapping alone does not solve a [rodent problem](/services/rodent-control) if entry points remain open. [Professional exclusion](/services/exclusion-repairs) involves a systematic inspection of your entire roofline and exterior, followed by sealing every gap with rodent-proof materials. At Yogis Pest Control, we use galvanized steel mesh, metal flashing, and commercial-grade sealants that withstand gnawing.
 
 Our exclusion process begins with a complete exterior inspection using ladders and, when necessary, drones for hard-to-reach areas. We document every gap, crack, and vulnerable point. After trapping and removing the existing population, we seal all entry points and reinforce weak areas. We also recommend trimming trees back at least four feet from the roofline and removing ivy or dense vegetation that grows against exterior walls.
 
@@ -92,7 +92,7 @@ Our exclusion process begins with a complete exterior inspection using ladders a
 
 After exclusion, schedule an annual inspection to check for new gaps caused by settling, weather, or wear. Keep fruit trees harvested and fallen fruit cleaned up promptly. Store pet food indoors and secure trash bins. These habits, combined with professional exclusion, keep Orange County attics rodent-free.
 
-Call Yogi's Pest Control at 714-323-8262 for a [free attic inspection](/book) and exclusion estimate.`,
+Call Yogis Pest Control at 714-323-8262 for a [free attic inspection](/book) and exclusion estimate.`,
   },
   {
     slug: "argentine-ants-orange-county-why-they-keep-coming-back",
@@ -102,9 +102,9 @@ Call Yogi's Pest Control at 714-323-8262 for a [free attic inspection](/book) an
     category: "Pest Identification",
     metaTitle: "Argentine Ants in Orange County: Why They Keep Coming Back",
     metaDescription:
-      "Argentine ants form super-colonies across Orange County neighborhoods. Learn why they keep returning and how professional treatment eliminates them. Call Yogi's Pest Control at 714-323-8262.",
+      "Argentine ants form super-colonies across Orange County neighborhoods. Learn why they keep returning and how professional treatment eliminates them. Call Yogis Pest Control at 714-323-8262.",
     publishedAt: "2026-02-05",
-    content: `If you live in Orange County, you have almost certainly dealt with tiny brown ants trailing through your kitchen, bathroom, or along your home's foundation. These are [Argentine ants](/pests/argentine-ants), and they are by far the most common and frustrating ant species in Southern California. At Yogi's Pest Control, ant calls account for a significant portion of our service requests in cities like [Irvine](/areas-we-serve/irvine), [Huntington Beach](/areas-we-serve/huntington-beach), Newport Beach, and throughout the county.
+    content: `If you live in Orange County, you have almost certainly dealt with tiny brown ants trailing through your kitchen, bathroom, or along your home's foundation. These are [Argentine ants](/pests/argentine-ants), and they are by far the most common and frustrating ant species in Southern California. At Yogis Pest Control, ant calls account for a significant portion of our service requests in cities like [Irvine](/areas-we-serve/irvine), [Huntington Beach](/areas-we-serve/huntington-beach), Newport Beach, and throughout the county.
 
 ## What Makes Argentine Ants Different
 
@@ -128,13 +128,13 @@ This year-round pressure is why many Orange County homeowners feel like ants nev
 
 Effective [Argentine ant control](/services/ant-control) requires a targeted baiting strategy rather than barrier sprays. Professional-grade gel and granular baits are formulated to be carried back to the colony and shared among workers and queens through a process called trophallaxis. As the bait spreads through the colony, it reaches the queens and reproductive members that sustain the population.
 
-At Yogi's Pest Control, we combine strategic bait placement around the exterior perimeter with non-repellent liquid treatments that ants walk through without detecting. This dual approach allows foraging ants to carry the active ingredients deep into the colony. We also address the conditions attracting ants, including moisture issues, vegetation contact with your home, and accessible food sources.
+At Yogis Pest Control, we combine strategic bait placement around the exterior perimeter with non-repellent liquid treatments that ants walk through without detecting. This dual approach allows foraging ants to carry the active ingredients deep into the colony. We also address the conditions attracting ants, including moisture issues, vegetation contact with your home, and accessible food sources.
 
 ## Long-Term Ant Management
 
 Because Argentine ant super-colonies exist across entire neighborhoods, complete eradication from your property alone is not realistic. However, consistent quarterly treatments create a protective barrier that keeps ants from establishing trails into your home. We adjust our treatment protocols seasonally to match the ants' behavior patterns throughout the year.
 
-Contact Yogi's Pest Control at 714-323-8262 for effective ant control that actually lasts.`,
+Contact Yogis Pest Control at 714-323-8262 for effective ant control that actually lasts.`,
   },
   {
     slug: "spring-pest-prevention-guide-orange-county",
@@ -144,9 +144,9 @@ Contact Yogi's Pest Control at 714-323-8262 for effective ant control that actua
     category: "Seasonal Pest Guides",
     metaTitle: "Spring Pest Prevention Guide for Orange County Homes (2026)",
     metaDescription:
-      "Prepare your Orange County home for spring pests with this seasonal prevention guide. Tips for ants, rodents, spiders & more. Call Yogi's Pest Control at 714-323-8262.",
+      "Prepare your Orange County home for spring pests with this seasonal prevention guide. Tips for ants, rodents, spiders & more. Call Yogis Pest Control at 714-323-8262.",
     publishedAt: "2026-02-18",
-    content: `Spring is one of the busiest seasons for pest control in Orange County. As temperatures climb from the mild 60s into the 70s and 80s, insect populations explode, rodent breeding accelerates, and wildlife becomes more active. At Yogi's Pest Control, our spring service calls increase dramatically across Anaheim, Fullerton, Costa Mesa, Lake Forest, and every community in the county. Here is your complete guide to spring pest prevention.
+    content: `Spring is one of the busiest seasons for pest control in Orange County. As temperatures climb from the mild 60s into the 70s and 80s, insect populations explode, rodent breeding accelerates, and wildlife becomes more active. At Yogis Pest Control, our spring service calls increase dramatically across Anaheim, Fullerton, Costa Mesa, Lake Forest, and every community in the county. Here is your complete guide to spring pest prevention.
 
 ## Why Spring Is Peak Pest Season
 
@@ -178,7 +178,7 @@ Check your attic for signs of rodent activity including droppings, gnaw marks, a
 
 ## Professional Spring Treatment
 
-A professional spring treatment establishes a protective barrier before pest pressure peaks. At Yogi's Pest Control, our spring service includes a full exterior perimeter treatment, targeted ant baiting, web removal, entry point inspection, and rodent monitoring. Starting early gives treatments time to take full effect before summer arrives.
+A professional spring treatment establishes a protective barrier before pest pressure peaks. At Yogis Pest Control, our spring service includes a full exterior perimeter treatment, targeted ant baiting, web removal, entry point inspection, and rodent monitoring. Starting early gives treatments time to take full effect before summer arrives.
 
 Schedule your spring pest prevention service by calling 714-323-8262. We offer [free inspections](/book) throughout Orange County.`,
   },
@@ -190,9 +190,9 @@ Schedule your spring pest prevention service by calling 714-323-8262. We offer [
     category: "Seasonal Pest Guides",
     metaTitle: "Year-Round Pest Control Schedule for Orange County (2026)",
     metaDescription:
-      "Complete month-by-month pest control schedule for Orange County homeowners. Know which pests to expect each season and when to treat. Call Yogi's Pest Control at 714-323-8262.",
+      "Complete month-by-month pest control schedule for Orange County homeowners. Know which pests to expect each season and when to treat. Call Yogis Pest Control at 714-323-8262.",
     publishedAt: "2026-03-01",
-    content: `Unlike regions with harsh winters that naturally suppress pest populations, Orange County's mild Mediterranean climate allows pests to remain active throughout the entire year. This means homeowners need a year-round pest management approach rather than reactive treatments after problems develop. At Yogi's Pest Control, we follow a seasonal schedule built around how pest pressure shifts in communities from San Clemente to La Habra.
+    content: `Unlike regions with harsh winters that naturally suppress pest populations, Orange County's mild Mediterranean climate allows pests to remain active throughout the entire year. This means homeowners need a year-round pest management approach rather than reactive treatments after problems develop. At Yogis Pest Control, we follow a seasonal schedule built around how pest pressure shifts in communities from San Clemente to La Habra.
 
 ## Winter (December - February)
 
@@ -222,7 +222,7 @@ Fall priorities include a thorough exterior inspection and re-treatment, rodent 
 
 A quarterly pest control service aligns with these seasonal shifts. Each visit addresses the specific pests that are most active during that period while maintaining continuous protection. Quarterly service is more cost-effective than emergency treatments because it prevents infestations before they require intensive intervention.
 
-At Yogi's Pest Control, our quarterly plans include full exterior perimeter treatment, targeted interior treatment as needed, rodent monitoring and exclusion maintenance, web removal, and a detailed inspection report. Plans start at affordable monthly rates with no long-term contracts.
+At Yogis Pest Control, our quarterly plans include full exterior perimeter treatment, targeted interior treatment as needed, rodent monitoring and exclusion maintenance, web removal, and a detailed inspection report. Plans start at affordable monthly rates with no long-term contracts.
 
 ## Customized to Your Property
 
@@ -238,9 +238,9 @@ Call 714-323-8262 to start your year-round pest control plan with a free inspect
     category: "Commercial Pest Control",
     metaTitle: "Restaurant Pest Control Requirements in Orange County",
     metaDescription:
-      "Orange County restaurant pest control compliance guide. Health department requirements, inspection prep, and commercial pest management solutions. Call Yogi's Pest Control at 714-323-8262.",
+      "Orange County restaurant pest control compliance guide. Health department requirements, inspection prep, and commercial pest management solutions. Call Yogis Pest Control at 714-323-8262.",
     publishedAt: "2026-03-10",
-    content: `Operating a restaurant in Orange County means meeting rigorous pest control standards enforced by the Orange County Health Care Agency. A single health inspection failure related to pest activity can result in point deductions, mandatory re-inspection, temporary closure, and significant damage to your reputation. At Yogi's Pest Control, we work with restaurants and food service businesses throughout the county to maintain full compliance.
+    content: `Operating a restaurant in Orange County means meeting rigorous pest control standards enforced by the Orange County Health Care Agency. A single health inspection failure related to pest activity can result in point deductions, mandatory re-inspection, temporary closure, and significant damage to your reputation. At Yogis Pest Control, we work with restaurants and food service businesses throughout the county to maintain full compliance.
 
 ## Orange County Health Department Standards
 
@@ -262,7 +262,7 @@ Documentation is critical. Your pest control provider should supply detailed ser
 
 ## What a Commercial Pest Control Program Includes
 
-At Yogi's Pest Control, our [commercial kitchen programs](/services/commercial-pest-control) are designed around health department requirements and IPM principles. Each program includes scheduled service visits on a weekly, bi-weekly, or monthly basis depending on facility needs. During each visit, our licensed technicians inspect all critical areas, check and service monitoring devices, apply targeted treatments as needed, and document all findings.
+At Yogis Pest Control, our [commercial kitchen programs](/services/commercial-pest-control) are designed around health department requirements and IPM principles. Each program includes scheduled service visits on a weekly, bi-weekly, or monthly basis depending on facility needs. During each visit, our licensed technicians inspect all critical areas, check and service monitoring devices, apply targeted treatments as needed, and document all findings.
 
 We install monitoring stations in strategic locations to detect pest activity early. Glue boards, pheromone traps, and bait stations provide ongoing surveillance between service visits. When activity is detected, we respond with targeted treatment rather than blanket applications, reducing chemical use while maintaining control.
 
@@ -272,7 +272,7 @@ Consistent pest control service is the foundation of inspection readiness, but f
 
 ## Choosing a Commercial Pest Control Provider
 
-Select a provider licensed for commercial pest management in California with specific experience in food service facilities. Your provider should understand health department scoring criteria and be willing to coordinate with inspectors if issues arise. At Yogi's Pest Control, we are available 7 days a week from 8AM to 8PM and offer same-day response when available for commercial clients, because pest issues in restaurants cannot wait for the next scheduled visit.
+Select a provider licensed for commercial pest management in California with specific experience in food service facilities. Your provider should understand health department scoring criteria and be willing to coordinate with inspectors if issues arise. At Yogis Pest Control, we are available 7 days a week from 8AM to 8PM and offer same-day response when available for commercial clients, because pest issues in restaurants cannot wait for the next scheduled visit.
 
 Call 714-323-8262 to schedule a free commercial pest control consultation for your Orange County restaurant.`,
   },
@@ -284,9 +284,9 @@ Call 714-323-8262 to schedule a free commercial pest control consultation for yo
     category: "Pest Prevention Tips",
     metaTitle: "How Much Does Pest Control Cost in Orange County? (2026 Guide)",
     metaDescription:
-      "2026 pest control pricing guide for Orange County. Costs for rodent control, ant treatment, general pest service & more. Free inspections from Yogi's Pest Control. Call 714-323-8262.",
+      "2026 pest control pricing guide for Orange County. Costs for rodent control, ant treatment, general pest service & more. Free inspections from Yogis Pest Control. Call 714-323-8262.",
     publishedAt: "2026-03-15",
-    content: `One of the most common questions we hear at Yogi's Pest Control is how much pest control costs in Orange County. The honest answer is that pricing depends on several factors, but we believe in transparency so homeowners can budget appropriately and understand what they are paying for. Here is a comprehensive breakdown of [pest control costs](/pest-control-cost) in the Orange County market for 2026.
+    content: `One of the most common questions we hear at Yogis Pest Control is how much pest control costs in Orange County. The honest answer is that pricing depends on several factors, but we believe in transparency so homeowners can budget appropriately and understand what they are paying for. Here is a comprehensive breakdown of [pest control costs](/pest-control-cost) in the Orange County market for 2026.
 
 ## Factors That Affect Pricing
 
@@ -310,13 +310,13 @@ When comparing pest control quotes in Orange County, make sure each estimate inc
 
 ## Free Inspections Save Money
 
-The most cost-effective approach to pest control is prevention. A free inspection from a reputable company identifies potential problems before they become expensive infestations. At Yogi's Pest Control, every service begins with a free comprehensive inspection. We provide a detailed report of findings along with a transparent quote before any work begins.
+The most cost-effective approach to pest control is prevention. A free inspection from a reputable company identifies potential problems before they become expensive infestations. At Yogis Pest Control, every service begins with a free comprehensive inspection. We provide a detailed report of findings along with a transparent quote before any work begins.
 
 ## Quarterly Plans: The Best Value
 
 For most Orange County homeowners, a quarterly pest control plan provides the best balance of protection and value. Regular preventive service costs significantly less over time than reactive emergency treatments. Our quarterly plans cover general pests with the option to add rodent monitoring, and there are no long-term contracts.
 
-Call Yogi's Pest Control at 714-323-8262 for a free inspection and honest quote.`,
+Call Yogis Pest Control at 714-323-8262 for a free inspection and honest quote.`,
   },
   {
     slug: "diy-vs-professional-pest-control-when-to-call-expert",
@@ -326,9 +326,9 @@ Call Yogi's Pest Control at 714-323-8262 for a free inspection and honest quote.
     category: "Pest Prevention Tips",
     metaTitle: "DIY vs Professional Pest Control: When to Call an Expert",
     metaDescription:
-      "When should you DIY pest control vs call a professional in Orange County? Guide to making the right choice for your pest situation. Call Yogi's Pest Control at 714-323-8262.",
+      "When should you DIY pest control vs call a professional in Orange County? Guide to making the right choice for your pest situation. Call Yogis Pest Control at 714-323-8262.",
     publishedAt: "2026-03-18",
-    content: `The pest control aisle at your local Orange County hardware store is stocked with sprays, traps, baits, and gadgets promising to solve any pest problem. Some of these products work well for minor issues, but others create a false sense of security while infestations grow behind your walls. At Yogi's Pest Control, we believe in honest advice, and that means telling you when DIY is reasonable and when professional help is necessary.
+    content: `The pest control aisle at your local Orange County hardware store is stocked with sprays, traps, baits, and gadgets promising to solve any pest problem. Some of these products work well for minor issues, but others create a false sense of security while infestations grow behind your walls. At Yogis Pest Control, we believe in honest advice, and that means telling you when DIY is reasonable and when professional help is necessary.
 
 ## When DIY Can Work
 
@@ -358,7 +358,7 @@ Improper pesticide application also creates risks. Overusing sprays in kitchens 
 
 Licensed pest control technicians bring expertise in pest biology, behavior, and the most effective treatment methods. They have access to professional-grade products unavailable to consumers and the training to apply them safely and effectively. A professional inspection often reveals conditions and entry points that homeowners miss entirely.
 
-At Yogi's Pest Control, we start every service with a free inspection. If your situation is genuinely minor and DIY-manageable, we will tell you. If professional treatment is needed, we provide a clear plan and transparent pricing. Our goal is solving your pest problem, not overselling services.
+At Yogis Pest Control, we start every service with a free inspection. If your situation is genuinely minor and DIY-manageable, we will tell you. If professional treatment is needed, we provide a clear plan and transparent pricing. Our goal is solving your pest problem, not overselling services.
 
 Call 714-323-8262 for a free inspection and honest assessment.`,
   },
@@ -370,9 +370,9 @@ Call 714-323-8262 for a free inspection and honest assessment.`,
     category: "Pest Prevention Tips",
     metaTitle: "Eco-Friendly Pest Control Options in Orange County",
     metaDescription:
-      "Eco-friendly pest control options for Orange County homes: reduced-risk products, EPA-registered treatments applied per label, and IPM methods from Yogi's Pest Control. Call 714-323-8262.",
+      "Eco-friendly pest control options for Orange County homes: reduced-risk products, EPA-registered treatments applied per label, and IPM methods from Yogis Pest Control. Call 714-323-8262.",
     publishedAt: "2026-03-22",
-    content: `Environmental awareness runs deep in Orange County, from our coastal communities in Newport Beach and Laguna Beach to inland cities like Irvine and Mission Viejo. Homeowners want pest control that minimizes chemical use and limits impact on local wildlife, waterways, and the broader ecosystem. At Yogi's Pest Control, Integrated Pest Management with reduced-risk options is not an add-on service. It is our standard approach.
+    content: `Environmental awareness runs deep in Orange County, from our coastal communities in Newport Beach and Laguna Beach to inland cities like Irvine and Mission Viejo. Homeowners want pest control that minimizes chemical use and limits impact on local wildlife, waterways, and the broader ecosystem. At Yogis Pest Control, Integrated Pest Management with reduced-risk options is not an add-on service. It is our standard approach.
 
 ## What Eco-Friendly Pest Control Actually Means
 
@@ -396,7 +396,7 @@ Biological controls are available for certain situations. Bacillus thuringiensis
 
 ## Our Green Approach in Practice
 
-At Yogi's Pest Control, our standard service protocol aligns with IPM principles. Every service begins with inspection and identification rather than blanket treatment. We treat the exterior perimeter to create a barrier that keeps pests outside, reducing or eliminating the need for interior applications. When interior treatment is necessary, we use targeted applications in cracks, crevices, and wall voids rather than surface sprays.
+At Yogis Pest Control, our standard service protocol aligns with IPM principles. Every service begins with inspection and identification rather than blanket treatment. We treat the exterior perimeter to create a barrier that keeps pests outside, reducing or eliminating the need for interior applications. When interior treatment is necessary, we use targeted applications in cracks, crevices, and wall voids rather than surface sprays.
 
 We select products based on efficacy, environmental profile, and the specific pest involved. Our technicians are trained to use the minimum effective amount and to apply products precisely where they will be most effective. This targeted approach uses less material than conventional methods while delivering better results.
 
@@ -414,9 +414,9 @@ Call 714-323-8262 to learn more about our eco-friendly pest control services thr
     category: "Pest Prevention Tips",
     metaTitle: "What to Expect During a Pest Inspection in Orange County",
     metaDescription:
-      "Guide to professional pest inspections in Orange County. What inspectors check, how to prepare, and what happens after. Free inspections from Yogi's Pest Control. Call 714-323-8262.",
+      "Guide to professional pest inspections in Orange County. What inspectors check, how to prepare, and what happens after. Free inspections from Yogis Pest Control. Call 714-323-8262.",
     publishedAt: "2026-03-25",
-    content: `Whether you have spotted droppings in your attic, ants marching through your kitchen, or you simply want to stay ahead of potential problems, a professional pest inspection is the essential first step. Many Orange County homeowners feel uncertain about the process, so here is a detailed look at what happens during a pest inspection with Yogi's Pest Control.
+    content: `Whether you have spotted droppings in your attic, ants marching through your kitchen, or you simply want to stay ahead of potential problems, a professional pest inspection is the essential first step. Many Orange County homeowners feel uncertain about the process, so here is a detailed look at what happens during a pest inspection with Yogis Pest Control.
 
 ## Before the Inspection
 
@@ -450,7 +450,7 @@ Our technicians explain everything in clear, non-technical language. You will un
 
 A thorough inspection of an average Orange County single-family home takes 30 to 60 minutes. Larger properties, homes with extensive attic spaces, or properties with significant pest activity may take longer. We prioritize thoroughness over speed because missed entry points or undetected activity leads to recurring problems.
 
-## Free Inspections at Yogi's Pest Control
+## Free Inspections at Yogis Pest Control
 
 We offer [free pest inspections](/book) throughout Orange County because we believe every homeowner deserves to know the condition of their property. Call 714-323-8262 to schedule yours today.`,
   },
@@ -462,9 +462,9 @@ We offer [free pest inspections](/book) throughout Orange County because we beli
     category: "Pest Identification",
     metaTitle: "Health Risks of Rodent Infestations in Southern California",
     metaDescription:
-      "Discover the health risks rodents pose to Orange County families including hantavirus, salmonella, and more. Protect your home with Yogi's Pest Control. Call 714-323-8262.",
+      "Discover the health risks rodents pose to Orange County families including hantavirus, salmonella, and more. Protect your home with Yogis Pest Control. Call 714-323-8262.",
     publishedAt: "2025-03-10",
-    content: `Rodent infestations are one of the most common pest problems across Southern California, and Orange County is no exception. While most homeowners focus on the property damage rats and mice cause, the health risks they introduce are far more concerning. At Yogi's Pest Control, we respond to rodent calls throughout Anaheim, Irvine, Huntington Beach, and every corner of OC, and we always educate our clients on why swift action is critical.
+    content: `Rodent infestations are one of the most common pest problems across Southern California, and Orange County is no exception. While most homeowners focus on the property damage rats and mice cause, the health risks they introduce are far more concerning. At Yogis Pest Control, we respond to rodent calls throughout Anaheim, Irvine, Huntington Beach, and every corner of OC, and we always educate our clients on why swift action is critical.
 
 ## Diseases Carried by Rodents
 
@@ -486,11 +486,11 @@ Even without direct disease transmission, rodent infestations degrade indoor air
 
 Prevention starts with eliminating access. Seal all exterior gaps larger than a quarter inch. Keep food stored in airtight containers and clean up pet food nightly. Trim tree branches at least four feet from your roofline to cut off [roof rat highways](/pests/roof-rats). Address moisture issues around your foundation that attract Norway rats.
 
-If you suspect a rodent infestation, do not attempt to clean contaminated areas without proper protection. Our technicians at Yogi's Pest Control use appropriate personal protective equipment and follow CDC guidelines for safe cleanup. We [trap and remove the rodent population](/services/rodent-control), seal entry points with rodent-proof materials, and can coordinate [attic insulation replacement](/services/attic-cleanout) when contamination is severe.
+If you suspect a rodent infestation, do not attempt to clean contaminated areas without proper protection. Our technicians at Yogis Pest Control use appropriate personal protective equipment and follow CDC guidelines for safe cleanup. We [trap and remove the rodent population](/services/rodent-control), seal entry points with rodent-proof materials, and can coordinate [attic insulation replacement](/services/attic-cleanout) when contamination is severe.
 
 ## Act Quickly to Protect Your Family
 
-The longer a rodent infestation persists, the greater the health risks become. One breeding pair of mice can produce dozens of offspring in a single year, and the contamination compounds rapidly. Call Yogi's Pest Control at 714-323-8262 for a free inspection and protect your Orange County family today.`,
+The longer a rodent infestation persists, the greater the health risks become. One breeding pair of mice can produce dozens of offspring in a single year, and the contamination compounds rapidly. Call Yogis Pest Control at 714-323-8262 for a free inspection and protect your Orange County family today.`,
   },
   {
     slug: "fire-ant-prevention-tips-for-oc-homeowners",
@@ -500,9 +500,9 @@ The longer a rodent infestation persists, the greater the health risks become. O
     category: "Pest Prevention Tips",
     metaTitle: "Fire Ant Prevention Tips for Orange County Homeowners",
     metaDescription:
-      "Protect your Orange County yard from fire ants with expert prevention tips from Yogi's Pest Control. Learn how to identify and eliminate fire ant colonies. Call 714-323-8262.",
+      "Protect your Orange County yard from fire ants with expert prevention tips from Yogis Pest Control. Learn how to identify and eliminate fire ant colonies. Call 714-323-8262.",
     publishedAt: "2025-05-22",
-    content: `Fire ants have steadily expanded their presence across Southern California, and Orange County homeowners are encountering these aggressive pests more frequently than ever. Unlike the common harvester ants native to the region, fire ants deliver painful stings that cause burning welts and can trigger severe allergic reactions in sensitive individuals. At Yogi's Pest Control, we have seen a sharp increase in fire ant calls from neighborhoods in Irvine, [Lake Forest](/areas-we-serve/lake-forest), [Mission Viejo](/areas-we-serve/mission-viejo), and throughout south Orange County.
+    content: `Fire ants have steadily expanded their presence across Southern California, and Orange County homeowners are encountering these aggressive pests more frequently than ever. Unlike the common harvester ants native to the region, fire ants deliver painful stings that cause burning welts and can trigger severe allergic reactions in sensitive individuals. At Yogis Pest Control, we have seen a sharp increase in fire ant calls from neighborhoods in Irvine, [Lake Forest](/areas-we-serve/lake-forest), [Mission Viejo](/areas-we-serve/mission-viejo), and throughout south Orange County.
 
 ## Identifying Fire Ants in Orange County
 
@@ -526,7 +526,7 @@ Remove food attractants by cleaning up fallen fruit promptly, securing outdoor p
 
 ## Professional Treatment Approaches
 
-Over-the-counter fire ant products often scatter colonies rather than eliminating them, causing them to relocate and multiply across your yard. Professional treatment requires a systematic approach. At Yogi's Pest Control, we use targeted broadcast bait applications that worker ants carry back to every queen in the colony. This method eliminates the entire colony from within rather than just killing surface workers.
+Over-the-counter fire ant products often scatter colonies rather than eliminating them, causing them to relocate and multiply across your yard. Professional treatment requires a systematic approach. At Yogis Pest Control, we use targeted broadcast bait applications that worker ants carry back to every queen in the colony. This method eliminates the entire colony from within rather than just killing surface workers.
 
 For active mounds near play areas, patios, or pool decks, we apply direct mound treatments that deliver immediate knockdown. We then follow up with preventive bait applications to catch new colonies before they establish.
 
@@ -534,7 +534,7 @@ For active mounds near play areas, patios, or pool decks, we apply direct mound 
 
 Fire ant stings are especially dangerous for small children, pets, and anyone with known insect sting allergies. If you have young children who play in your yard or dogs that roam your property, proactive fire ant management is essential. Keep an epinephrine auto-injector accessible if any family member has a history of severe reactions to insect stings.
 
-Call Yogi's Pest Control at 714-323-8262 for [professional fire ant treatment](/services/ant-control) across Orange County.`,
+Call Yogis Pest Control at 714-323-8262 for [professional fire ant treatment](/services/ant-control) across Orange County.`,
   },
   {
     slug: "summer-pest-control-mosquitoes-ants-more-in-oc",
@@ -544,9 +544,9 @@ Call Yogi's Pest Control at 714-323-8262 for [professional fire ant treatment](/
     category: "Seasonal Pest Guides",
     metaTitle: "Summer Pest Control in Orange County: Mosquitoes, Ants & More",
     metaDescription:
-      "Beat summer pests in Orange County with expert tips for controlling mosquitoes, ants, spiders, and more. Seasonal guide from Yogi's Pest Control. Call 714-323-8262.",
+      "Beat summer pests in Orange County with expert tips for controlling mosquitoes, ants, spiders, and more. Seasonal guide from Yogis Pest Control. Call 714-323-8262.",
     publishedAt: "2025-06-15",
-    content: `Summer in Orange County means beach days, backyard barbecues, and unfortunately, peak pest season. The warm temperatures and dry conditions that make Southern California summers so enjoyable also drive insects and rodents into overdrive. At Yogi's Pest Control, our call volume doubles between June and September as homeowners across Anaheim, Newport Beach, Fullerton, and beyond deal with a surge in pest activity.
+    content: `Summer in Orange County means beach days, backyard barbecues, and unfortunately, peak pest season. The warm temperatures and dry conditions that make Southern California summers so enjoyable also drive insects and rodents into overdrive. At Yogis Pest Control, our call volume doubles between June and September as homeowners across Anaheim, Newport Beach, Fullerton, and beyond deal with a surge in pest activity.
 
 ## Mosquitoes: A Growing Orange County Concern
 
@@ -578,7 +578,7 @@ While many think of rodents as a winter problem, roof rats remain active year-ro
 
 Inspect and repair all window and door screens. Seal gaps around utility penetrations. Eliminate standing water sources. Trim vegetation away from your home. Store food properly and clean up after outdoor dining. Schedule professional perimeter treatments before pest pressure peaks.
 
-Contact Yogi's Pest Control at 714-323-8262 for comprehensive summer pest protection in Orange County.`,
+Contact Yogis Pest Control at 714-323-8262 for comprehensive summer pest protection in Orange County.`,
   },
   {
     slug: "fall-rodent-prevention-keep-mice-out-before-winter",
@@ -588,9 +588,9 @@ Contact Yogi's Pest Control at 714-323-8262 for comprehensive summer pest protec
     category: "Seasonal Pest Guides",
     metaTitle: "Fall Rodent Prevention: Keep Mice Out Before Winter in OC",
     metaDescription:
-      "Prevent rodents from entering your Orange County home this fall with expert tips from Yogi's Pest Control. Seal entry points before winter arrives. Call 714-323-8262.",
+      "Prevent rodents from entering your Orange County home this fall with expert tips from Yogis Pest Control. Seal entry points before winter arrives. Call 714-323-8262.",
     publishedAt: "2025-09-18",
-    content: `Even in Orange County where winters are mild compared to the rest of the country, the shorter days and cooler nights of fall trigger rodents to seek indoor shelter. September through November is the critical window for rodent prevention, and homeowners who act proactively save themselves significant headaches and expense. At Yogi's Pest Control, our rodent calls spike every October as mice and rats move into attics, garages, and wall voids across [Tustin](/areas-we-serve/tustin), Yorba Linda, Brea, and every OC community.
+    content: `Even in Orange County where winters are mild compared to the rest of the country, the shorter days and cooler nights of fall trigger rodents to seek indoor shelter. September through November is the critical window for rodent prevention, and homeowners who act proactively save themselves significant headaches and expense. At Yogis Pest Control, our rodent calls spike every October as mice and rats move into attics, garages, and wall voids across [Tustin](/areas-we-serve/tustin), Yorba Linda, Brea, and every OC community.
 
 ## Why Fall Is the Critical Season
 
@@ -616,9 +616,9 @@ Store pet food in sealed metal or heavy plastic containers rather than the origi
 
 ## When to Call a Professional
 
-If you are finding droppings, hearing scratching in walls or ceilings at night, or noticing gnaw marks on food packaging, rodents are already inside. At that point, [professional trapping and exclusion](/services/rodent-control) are the most effective approach. Our technicians at Yogi's Pest Control perform comprehensive inspections, set targeted trap placements, seal all entry points with rodent-proof materials, and verify elimination before closing your service.
+If you are finding droppings, hearing scratching in walls or ceilings at night, or noticing gnaw marks on food packaging, rodents are already inside. At that point, [professional trapping and exclusion](/services/rodent-control) are the most effective approach. Our technicians at Yogis Pest Control perform comprehensive inspections, set targeted trap placements, seal all entry points with rodent-proof materials, and verify elimination before closing your service.
 
-Do not wait until you hear scratching in your walls. Call Yogi's Pest Control at 714-323-8262 for a [free fall rodent inspection](/book) in Orange County.`,
+Do not wait until you hear scratching in your walls. Call Yogis Pest Control at 714-323-8262 for a [free fall rodent inspection](/book) in Orange County.`,
   },
   {
     slug: "commercial-pest-control-for-oc-property-managers",
@@ -628,7 +628,7 @@ Do not wait until you hear scratching in your walls. Call Yogi's Pest Control at
     category: "Commercial Pest Control",
     metaTitle: "Commercial Pest Control for Orange County Property Managers",
     metaDescription:
-      "Comprehensive commercial pest control for Orange County property managers. Protect multi-unit, office, and retail properties with Yogi's Pest Control. Call 714-323-8262.",
+      "Comprehensive commercial pest control for Orange County property managers. Protect multi-unit, office, and retail properties with Yogis Pest Control. Call 714-323-8262.",
     publishedAt: "2025-04-05",
     content: `Managing commercial properties in Orange County comes with a long list of responsibilities, and pest control often moves to the top of that list when tenants start complaining. Whether you oversee apartment complexes in Santa Ana, office parks in Irvine, retail centers in Costa Mesa, or mixed-use developments in Anaheim, a [proactive pest management program](/services/commercial-pest-control) is essential for tenant satisfaction, property value, and regulatory compliance.
 
@@ -640,7 +640,7 @@ Tenant turnover introduces additional challenges. Vacant units can develop pest 
 
 ## What Property Managers Need from a Pest Control Partner
 
-Reliability and communication top the list. At Yogi's Pest Control, we understand that property managers need a partner who shows up on schedule, communicates clearly about findings and treatments, and provides the documentation required for audits and tenant inquiries. Our commercial clients receive detailed service reports after every visit, including pest activity logs, treatment records, and recommendation summaries.
+Reliability and communication top the list. At Yogis Pest Control, we understand that property managers need a partner who shows up on schedule, communicates clearly about findings and treatments, and provides the documentation required for audits and tenant inquiries. Our commercial clients receive detailed service reports after every visit, including pest activity logs, treatment records, and recommendation summaries.
 
 Flexible scheduling matters for commercial properties. Treatment of occupied units requires coordination with tenants. Common areas need to be serviced during off-hours to minimize disruption. Fast response matters when a tenant discovers a rat in their unit or a wasp nest over a main entrance. We are available 7 days a week from 8AM to 8PM with same-day response when available, and we offer scheduling options that accommodate the operational realities of property management.
 
@@ -658,7 +658,7 @@ Cockroaches, particularly [German cockroaches](/pests/german-cockroaches), are t
 
 We structure commercial programs based on property type, size, and pest pressure to deliver cost-effective service. Monthly, bi-monthly, and quarterly service frequencies are available. Quotes are provided per property after an inspection, and recurring plans are available for managers who want consistent coverage across their portfolio.
 
-Protect your Orange County properties and keep your tenants satisfied. Call Yogi's Pest Control at 714-323-8262 for a [free commercial property assessment](/book).`,
+Protect your Orange County properties and keep your tenants satisfied. Call Yogis Pest Control at 714-323-8262 for a [free commercial property assessment](/book).`,
   },
   {
     slug: "how-to-choose-a-commercial-exterminator-in-orange-county",
@@ -668,9 +668,9 @@ Protect your Orange County properties and keep your tenants satisfied. Call Yogi
     category: "Commercial Pest Control",
     metaTitle: "How to Choose a Commercial Exterminator in Orange County",
     metaDescription:
-      "Guide to selecting the best commercial pest control company in Orange County. What to look for in licensing, experience, and IPM programs. Yogi's Pest Control: 714-323-8262.",
+      "Guide to selecting the best commercial pest control company in Orange County. What to look for in licensing, experience, and IPM programs. Yogis Pest Control: 714-323-8262.",
     publishedAt: "2025-07-08",
-    content: `Selecting a commercial pest control provider for your Orange County business is a decision that affects your operations, reputation, and bottom line. A poor choice leads to recurring pest problems, health code violations, and unhappy customers or employees. At Yogi's Pest Control, we encourage business owners to do their homework before committing to any provider, including us, because an informed decision benefits everyone.
+    content: `Selecting a commercial pest control provider for your Orange County business is a decision that affects your operations, reputation, and bottom line. A poor choice leads to recurring pest problems, health code violations, and unhappy customers or employees. At Yogis Pest Control, we encourage business owners to do their homework before committing to any provider, including us, because an informed decision benefits everyone.
 
 ## Verify Licensing and Insurance
 
@@ -692,7 +692,7 @@ Be cautious of companies that offer a price quote without inspecting your proper
 
 ## Compare Service Agreements Carefully
 
-Commercial pest control contracts vary significantly. Some companies lock you into long-term agreements with heavy cancellation penalties. Others, like [Yogi's Pest Control](/about), offer flexible terms that earn your business through performance rather than contractual obligation.
+Commercial pest control contracts vary significantly. Some companies lock you into long-term agreements with heavy cancellation penalties. Others, like [Yogis Pest Control](/about), offer flexible terms that earn your business through performance rather than contractual obligation.
 
 Review what is included in the base service and what costs extra. Emergency service, excluded pest types, and treatment of new infestations should be clearly spelled out. Ask about guarantee terms and what happens if pests return between scheduled visits. Understand the reporting and documentation you will receive and whether it meets your regulatory requirements.
 
@@ -704,7 +704,7 @@ When a pest emergency occurs at your business, response time matters. Ask about 
 
 We recommend getting proposals from at least three commercial pest control companies before making a decision. This gives you a clear picture of market pricing and service levels in Orange County. Be wary of quotes significantly below market rate, as they often indicate corners being cut on service quality or product selection.
 
-Contact Yogi's Pest Control at 714-323-8262 for a no-obligation [commercial pest control proposal](/services/commercial-pest-control) for your Orange County business.`,
+Contact Yogis Pest Control at 714-323-8262 for a no-obligation [commercial pest control proposal](/services/commercial-pest-control) for your Orange County business.`,
   },
   {
     slug: "signs-of-termite-damage-in-orange-county-homes",
@@ -714,7 +714,7 @@ Contact Yogi's Pest Control at 714-323-8262 for a no-obligation [commercial pest
     category: "Pest Identification",
     metaTitle: "Signs of Termite Damage in Orange County Homes",
     metaDescription:
-      "Learn to spot termite damage early in your Orange County home. Identify mud tubes, swarmers, and wood damage before costly repairs are needed. Yogi's Pest Control: 714-323-8262.",
+      "Learn to spot termite damage early in your Orange County home. Identify mud tubes, swarmers, and wood damage before costly repairs are needed. Yogis Pest Control: 714-323-8262.",
     publishedAt: "2025-08-12",
     content: `Termites cause more property damage in the United States each year than fires, floods, and windstorms combined, and Orange County's warm climate makes it a hotspot for termite activity. Both subterranean and drywood termite species thrive throughout OC, silently consuming the structural wood in your home. Because damage often goes unnoticed for years, knowing the warning signs is one of the best ways for homeowners from Seal Beach to San Clemente to catch a problem early.
 
@@ -752,7 +752,7 @@ Focus your inspections on the areas where termites are most frequently found in 
 
 Regular termite inspections are an investment that pays for itself by catching infestations early. A colony that has been active for several years can compromise structural members that cost thousands to repair or replace.
 
-If you suspect termites, have a licensed termite (Branch 3) inspector confirm it. For everything else, or if you are not sure what you are seeing, call Yogi's Pest Control at 714-323-8262.`,
+If you suspect termites, have a licensed termite (Branch 3) inspector confirm it. For everything else, or if you are not sure what you are seeing, call Yogis Pest Control at 714-323-8262.`,
   },
   {
     slug: "black-widow-spiders-in-orange-county",
@@ -764,7 +764,7 @@ If you suspect termites, have a licensed termite (Branch 3) inspector confirm it
     metaDescription:
       "How to spot a black widow, where they hide in Orange County garages, yards and meter boxes, what to do if bitten, and when to call for spider control.",
     publishedAt: "2025-10-20",
-    content: `Black widow spiders are among the most recognizable and feared arachnids in North America, and they are well-established throughout Orange County. These venomous spiders are not aggressive by nature, but their tendency to build webs in areas where humans reach, step, or sit makes encounters surprisingly common. At Yogi's Pest Control, we remove black widows from properties across all of OC, from coastal [Newport Beach](/areas-we-serve/newport-beach) to inland Yorba Linda, and want every homeowner to understand how to stay safe.
+    content: `Black widow spiders are among the most recognizable and feared arachnids in North America, and they are well-established throughout Orange County. These venomous spiders are not aggressive by nature, but their tendency to build webs in areas where humans reach, step, or sit makes encounters surprisingly common. At Yogis Pest Control, we remove black widows from properties across all of OC, from coastal [Newport Beach](/areas-we-serve/newport-beach) to inland Yorba Linda, and want every homeowner to understand how to stay safe.
 
 ## Identifying Black Widows
 
@@ -792,11 +792,11 @@ Keep vegetation trimmed away from your home's foundation and exterior walls. Cle
 
 ## Professional Spider Control
 
-Regular professional pest control treatments create a barrier around your home that reduces the insect prey population, making your property less attractive to black widows and other spiders. At Yogi's Pest Control, our perimeter treatments target the harborage areas where black widows build their webs. We also perform direct removal of webs and egg sacs during service visits.
+Regular professional pest control treatments create a barrier around your home that reduces the insect prey population, making your property less attractive to black widows and other spiders. At Yogis Pest Control, our perimeter treatments target the harborage areas where black widows build their webs. We also perform direct removal of webs and egg sacs during service visits.
 
 For properties with heavy black widow activity, we recommend targeted treatments of meter boxes, valve covers, block wall caps, and other high-risk harborage points. Our technicians are trained to inspect and treat these areas safely and thoroughly.
 
-Call Yogi's Pest Control at 714-323-8262 for [spider control](/services/spider-control) throughout Orange County.`,
+Call Yogis Pest Control at 714-323-8262 for [spider control](/services/spider-control) throughout Orange County.`,
   },
   {
     slug: "bed-bug-prevention-tips-for-orange-county-hotels-and-homes",
@@ -806,9 +806,9 @@ Call Yogi's Pest Control at 714-323-8262 for [spider control](/services/spider-c
     category: "Pest Prevention Tips",
     metaTitle: "Bed Bug Prevention Tips for Orange County Hotels & Homes",
     metaDescription:
-      "Prevent bed bugs in your Orange County hotel or home with expert tips. Learn detection and prevention strategies from Yogi's Pest Control. Call 714-323-8262.",
+      "Prevent bed bugs in your Orange County hotel or home with expert tips. Learn detection and prevention strategies from Yogis Pest Control. Call 714-323-8262.",
     publishedAt: "2025-11-05",
-    content: `Bed bugs have made a dramatic resurgence across the United States, and Orange County is no exception. These hitchhiking pests travel in luggage, clothing, and used furniture, showing up in luxury hotels and modest apartments alike. At Yogi's Pest Control, we treat bed bug infestations in homes, hotels, and rental properties from [Huntington Beach](/areas-we-serve/huntington-beach) to Rancho Santa Margarita, and prevention is always more cost-effective than treatment.
+    content: `Bed bugs have made a dramatic resurgence across the United States, and Orange County is no exception. These hitchhiking pests travel in luggage, clothing, and used furniture, showing up in luxury hotels and modest apartments alike. At Yogis Pest Control, we treat bed bug infestations in homes, hotels, and rental properties from [Huntington Beach](/areas-we-serve/huntington-beach) to Rancho Santa Margarita, and prevention is always more cost-effective than treatment.
 
 ## Understanding Bed Bug Behavior
 
@@ -840,11 +840,11 @@ Bites alone are not a reliable indicator because reactions vary dramatically bet
 
 ## Professional Treatment Options
 
-Bed bug treatment requires professional expertise. Over-the-counter products are largely ineffective and can scatter the population, making elimination more difficult. At Yogi's Pest Control, we offer [targeted chemical treatments](/services/bed-bug-treatment) using products specifically labeled for bed bugs, applied to cracks, crevices, and harborage areas with precision.
+Bed bug treatment requires professional expertise. Over-the-counter products are largely ineffective and can scatter the population, making elimination more difficult. At Yogis Pest Control, we offer [targeted chemical treatments](/services/bed-bug-treatment) using products specifically labeled for bed bugs, applied to cracks, crevices, and harborage areas with precision.
 
 For severe infestations or sensitive environments, heat treatments raise room temperatures to levels lethal to all life stages of bed bugs including eggs. Our technicians work with property owners to prepare spaces properly and ensure thorough elimination.
 
-Call Yogi's Pest Control at 714-323-8262 for bed bug inspection and treatment in Orange County.`,
+Call Yogis Pest Control at 714-323-8262 for bed bug inspection and treatment in Orange County.`,
   },
   {
     slug: "how-to-pest-proof-your-orange-county-home-this-winter",
@@ -854,9 +854,9 @@ Call Yogi's Pest Control at 714-323-8262 for bed bug inspection and treatment in
     category: "Seasonal Pest Guides",
     metaTitle: "How to Pest-Proof Your Orange County Home This Winter",
     metaDescription:
-      "Winter pest-proofing guide for Orange County homes. Keep rodents, spiders, and insects out during cooler months with tips from Yogi's Pest Control. Call 714-323-8262.",
+      "Winter pest-proofing guide for Orange County homes. Keep rodents, spiders, and insects out during cooler months with tips from Yogis Pest Control. Call 714-323-8262.",
     publishedAt: "2025-12-01",
-    content: `While Orange County winters are famously mild, the temperature drop from the 90s of summer to nighttime lows in the 40s and 50s is enough to send pests searching for warm shelter inside your home. Rodents, spiders, cockroaches, and even ants shift their behavior during cooler months, and your home becomes their primary target. At Yogi's Pest Control, we help homeowners across [Laguna Niguel](/areas-we-serve/laguna-niguel), San Juan Capistrano, [Dana Point](/areas-we-serve/dana-point), and every OC city prepare their homes before winter pest pressure peaks.
+    content: `While Orange County winters are famously mild, the temperature drop from the 90s of summer to nighttime lows in the 40s and 50s is enough to send pests searching for warm shelter inside your home. Rodents, spiders, cockroaches, and even ants shift their behavior during cooler months, and your home becomes their primary target. At Yogis Pest Control, we help homeowners across [Laguna Niguel](/areas-we-serve/laguna-niguel), San Juan Capistrano, [Dana Point](/areas-we-serve/dana-point), and every OC city prepare their homes before winter pest pressure peaks.
 
 ## Seal the Exterior Envelope
 
@@ -888,7 +888,7 @@ Bring pet food bowls inside at night. Store birdseed, pet food, and grass seed i
 
 The most effective winter pest-proofing combines your diligent maintenance with professional expertise. Our technicians spot vulnerabilities that homeowners typically miss, including gaps in rooflines only visible from ladders, entry points hidden behind landscaping, and conducive conditions in crawl spaces and substructures.
 
-Contact Yogi's Pest Control at 714-323-8262 for a [free winter pest-proofing inspection](/book) throughout Orange County.`,
+Contact Yogis Pest Control at 714-323-8262 for a [free winter pest-proofing inspection](/book) throughout Orange County.`,
   },
   {
     slug: "the-complete-guide-to-cockroach-control-in-orange-county",
@@ -898,9 +898,9 @@ Contact Yogi's Pest Control at 714-323-8262 for a [free winter pest-proofing ins
     category: "Pest Identification",
     metaTitle: "The Complete Guide to Cockroach Control in Orange County",
     metaDescription:
-      "Complete cockroach control guide for Orange County. Identify species, prevent infestations, and learn effective treatment options from Yogi's Pest Control. Call 714-323-8262.",
+      "Complete cockroach control guide for Orange County. Identify species, prevent infestations, and learn effective treatment options from Yogis Pest Control. Call 714-323-8262.",
     publishedAt: "2025-04-28",
-    content: `Cockroaches are among the most resilient and reviled pests found in Orange County homes and businesses. They contaminate food, trigger allergies and asthma, and reproduce at alarming rates. Understanding the species you are dealing with and implementing the right control strategy is essential for effective elimination. At Yogi's Pest Control, we treat cockroach infestations daily across [Santa Ana](/areas-we-serve/santa-ana), Westminster, Garden Grove, Anaheim, and communities throughout OC.
+    content: `Cockroaches are among the most resilient and reviled pests found in Orange County homes and businesses. They contaminate food, trigger allergies and asthma, and reproduce at alarming rates. Understanding the species you are dealing with and implementing the right control strategy is essential for effective elimination. At Yogis Pest Control, we treat cockroach infestations daily across [Santa Ana](/areas-we-serve/santa-ana), Westminster, Garden Grove, Anaheim, and communities throughout OC.
 
 ## Cockroach Species in Orange County
 
@@ -930,7 +930,7 @@ For American and Oriental cockroaches, exterior perimeter treatments combined wi
 
 Over-the-counter cockroach products rarely resolve established infestations. Bug bombs and foggers are particularly problematic because they scatter cockroaches deeper into walls and voids without delivering lethal doses. They also deposit pesticide residue on surfaces throughout the home. If you have been battling cockroaches for more than a few weeks without success, professional treatment will save time and deliver lasting results.
 
-At Yogi's Pest Control, our [cockroach elimination programs](/services/cockroach-control) are tailored to the species present and the severity of the infestation. We use professional-grade baits, growth regulators, and targeted applications to eliminate populations efficiently.
+At Yogis Pest Control, our [cockroach elimination programs](/services/cockroach-control) are tailored to the species present and the severity of the infestation. We use professional-grade baits, growth regulators, and targeted applications to eliminate populations efficiently.
 
 Call 714-323-8262 for cockroach control anywhere in Orange County.`,
   },
@@ -942,9 +942,9 @@ Call 714-323-8262 for cockroach control anywhere in Orange County.`,
     category: "Seasonal Pest Guides",
     metaTitle: "Why Wasps Are More Aggressive in Late Summer in Orange County",
     metaDescription:
-      "Learn why wasps become more aggressive in late summer in Orange County and how to stay safe. Expert tips from Yogi's Pest Control. Call 714-323-8262.",
+      "Learn why wasps become more aggressive in late summer in Orange County and how to stay safe. Expert tips from Yogis Pest Control. Call 714-323-8262.",
     publishedAt: "2025-08-25",
-    content: `Every August and September, Orange County residents notice that wasps and yellowjackets seem noticeably more aggressive around outdoor dining areas, pool decks, and backyard gatherings. This is not your imagination. Late summer triggers behavioral changes in wasp colonies that make them more defensive, more persistent around food, and more likely to sting. At Yogi's Pest Control, wasp-related emergency calls peak during this period across communities from Laguna Beach to [Brea](/areas-we-serve/brea).
+    content: `Every August and September, Orange County residents notice that wasps and yellowjackets seem noticeably more aggressive around outdoor dining areas, pool decks, and backyard gatherings. This is not your imagination. Late summer triggers behavioral changes in wasp colonies that make them more defensive, more persistent around food, and more likely to sting. At Yogis Pest Control, wasp-related emergency calls peak during this period across communities from Laguna Beach to [Brea](/areas-we-serve/brea).
 
 ## The Biology Behind Late Summer Aggression
 
@@ -972,11 +972,11 @@ If you discover a nest, do not attempt to remove it yourself. Store-bought wasp 
 
 ## Professional Wasp Removal
 
-At Yogi's Pest Control, our technicians are equipped with protective gear and professional-grade products to safely eliminate wasp nests of any size. We identify the species, locate the nest entrance, and apply targeted treatments that eliminate the colony. For nests in wall voids, we ensure the nest is fully treated to prevent secondary pest issues from dead wasps and nest material.
+At Yogis Pest Control, our technicians are equipped with protective gear and professional-grade products to safely eliminate wasp nests of any size. We identify the species, locate the nest entrance, and apply targeted treatments that eliminate the colony. For nests in wall voids, we ensure the nest is fully treated to prevent secondary pest issues from dead wasps and nest material.
 
 We also offer preventive treatments for homes with recurring wasp problems. Treating eaves, soffits, and other common nesting sites in early spring can deter queens from establishing colonies on your property.
 
-Call Yogi's Pest Control at 714-323-8262 for safe [wasp removal](/services/wasp-control) anywhere in Orange County.`,
+Call Yogis Pest Control at 714-323-8262 for safe [wasp removal](/services/wasp-control) anywhere in Orange County.`,
   },
   {
     slug: "raccoons-in-orange-county-prevention-and-removal",
@@ -986,9 +986,9 @@ Call Yogi's Pest Control at 714-323-8262 for safe [wasp removal](/services/wasp-
     category: "Pest Identification",
     metaTitle: "Raccoons in Orange County: Prevention and Removal Guide",
     metaDescription:
-      "Deal with raccoons in your Orange County property. Prevention tips and professional removal services from Yogi's Pest Control. Call 714-323-8262.",
+      "Deal with raccoons in your Orange County property. Prevention tips and professional removal services from Yogis Pest Control. Call 714-323-8262.",
     publishedAt: "2026-01-05",
-    content: `[Raccoons](/pests/raccoons) have become an increasingly visible presence in Orange County neighborhoods over the past decade. These intelligent, adaptable mammals thrive in suburban environments where food, water, and shelter are readily available. While they may look cute from a distance, raccoons cause significant property damage, carry diseases, and can be aggressive when cornered. At Yogi's Pest Control, we help homeowners across [Tustin](/areas-we-serve/tustin), Orange, Lake Forest, and throughout OC deal with raccoon conflicts safely and humanely.
+    content: `[Raccoons](/pests/raccoons) have become an increasingly visible presence in Orange County neighborhoods over the past decade. These intelligent, adaptable mammals thrive in suburban environments where food, water, and shelter are readily available. While they may look cute from a distance, raccoons cause significant property damage, carry diseases, and can be aggressive when cornered. At Yogis Pest Control, we help homeowners across [Tustin](/areas-we-serve/tustin), Orange, Lake Forest, and throughout OC deal with raccoon conflicts safely and humanely.
 
 ## Why Raccoons Love Orange County Suburbs
 
@@ -1014,7 +1014,7 @@ Install motion-activated lights and sprinklers around vulnerable areas. While ra
 
 If raccoons have already taken up residence in your attic or crawl space, do not attempt to trap or remove them yourself. California wildlife regulations govern raccoon management, and improper handling can result in bites, scratches, or legal issues. During spring and early summer, female raccoons may have dependent young in the den, complicating removal.
 
-[Professional wildlife management](/services/wildlife-trapping) involves a careful assessment of the situation, humane exclusion techniques, and proper cleanup of contaminated areas. At Yogi's Pest Control, we work within California Department of Fish and Wildlife guidelines to resolve raccoon conflicts.
+[Professional wildlife management](/services/wildlife-trapping) involves a careful assessment of the situation, humane exclusion techniques, and proper cleanup of contaminated areas. At Yogis Pest Control, we work within California Department of Fish and Wildlife guidelines to resolve raccoon conflicts.
 
 Our process typically includes identifying and securing all entry points except the primary opening, installing a one-way exclusion device that allows raccoons to leave but prevents re-entry, monitoring to confirm departure, sealing the final entry point, and [cleaning and decontaminating affected areas](/services/attic-cleanout).
 
@@ -1022,7 +1022,7 @@ Our process typically includes identifying and securing all entry points except 
 
 Once raccoons are excluded, maintaining the prevention measures described above is essential to avoid new conflicts. Regular inspection of your roof, vents, and exterior helps catch new vulnerabilities before raccoons exploit them. Neighborhood-wide cooperation on trash management and food source elimination significantly reduces raccoon activity in Orange County communities.
 
-Contact Yogi's Pest Control at 714-323-8262 for raccoon prevention and removal services in Orange County.`,
+Contact Yogis Pest Control at 714-323-8262 for raccoon prevention and removal services in Orange County.`,
   },
   {
     slug: "how-to-keep-spiders-out-of-your-garage",
@@ -1032,9 +1032,9 @@ Contact Yogi's Pest Control at 714-323-8262 for raccoon prevention and removal s
     category: "Pest Prevention Tips",
     metaTitle: "How to Keep Spiders Out of Your Garage in Orange County",
     metaDescription:
-      "Reduce spiders in your Orange County garage with proven prevention tips. Expert advice from Yogi's Pest Control for a safer garage space. Call 714-323-8262.",
+      "Reduce spiders in your Orange County garage with proven prevention tips. Expert advice from Yogis Pest Control for a safer garage space. Call 714-323-8262.",
     publishedAt: "2025-07-30",
-    content: `If there is one room in your Orange County home where spiders consistently thrive, it is the garage. The combination of darkness, clutter, insects, and minimal disturbance makes garages the ideal habitat for spiders ranging from harmless cellar spiders to venomous [black widows](/pests/black-widows) and brown widows. At Yogi's Pest Control, our technicians routinely find heavy spider activity in garages throughout [Cypress](/areas-we-serve/cypress), [La Palma](/areas-we-serve/la-palma), Stanton, and every OC neighborhood, and we want homeowners to know how to reduce the problem.
+    content: `If there is one room in your Orange County home where spiders consistently thrive, it is the garage. The combination of darkness, clutter, insects, and minimal disturbance makes garages the ideal habitat for spiders ranging from harmless cellar spiders to venomous [black widows](/pests/black-widows) and brown widows. At Yogis Pest Control, our technicians routinely find heavy spider activity in garages throughout [Cypress](/areas-we-serve/cypress), [La Palma](/areas-we-serve/la-palma), Stanton, and every OC neighborhood, and we want homeowners to know how to reduce the problem.
 
 ## Why Spiders Love Your Garage
 
@@ -1066,11 +1066,11 @@ Avoid storing firewood inside the garage, as it is a common spider harborage. St
 
 ## Professional Perimeter Treatment
 
-For persistent spider problems, professional pest control adds a critical layer of protection. At Yogi's Pest Control, we apply targeted treatments to garage perimeters, corners, ceiling lines, and common harborage points. We also treat the exterior foundation and garage door frame to intercept spiders before they enter. Regular service visits include web removal and monitoring for dangerous species like black widows and brown widows.
+For persistent spider problems, professional pest control adds a critical layer of protection. At Yogis Pest Control, we apply targeted treatments to garage perimeters, corners, ceiling lines, and common harborage points. We also treat the exterior foundation and garage door frame to intercept spiders before they enter. Regular service visits include web removal and monitoring for dangerous species like black widows and brown widows.
 
 Our technicians inspect for and address the specific spider species present, because effective control strategies vary. Cellar spiders respond to different approaches than black widows, and knowing what you are dealing with determines the best plan.
 
-Call Yogi's Pest Control at 714-323-8262 for [spider control](/services/spider-control) in your Orange County garage and home.`,
+Call Yogis Pest Control at 714-323-8262 for [spider control](/services/spider-control) in your Orange County garage and home.`,
   },
   {
     slug: "understanding-flea-and-tick-season-in-southern-california",
@@ -1082,7 +1082,7 @@ Call Yogi's Pest Control at 714-323-8262 for [spider control](/services/spider-c
     metaDescription:
       "Fleas and ticks stay active year-round in Orange County. See the 2026 peak months, where pets pick them up, and how to stop an infestation before it grows.",
     publishedAt: "2025-05-08",
-    content: `Unlike much of the country where harsh winters kill off flea and tick populations, Southern California's mild climate allows these parasites to remain active year-round. Orange County residents with pets face a constant battle, and even homes without pets can experience flea infestations from wildlife. At Yogi's Pest Control, we treat [flea and tick problems](/services/tick-flea-treatment) across all OC cities and educate pet owners about the unique seasonal patterns in our region.
+    content: `Unlike much of the country where harsh winters kill off flea and tick populations, Southern California's mild climate allows these parasites to remain active year-round. Orange County residents with pets face a constant battle, and even homes without pets can experience flea infestations from wildlife. At Yogis Pest Control, we treat [flea and tick problems](/services/tick-flea-treatment) across all OC cities and educate pet owners about the unique seasonal patterns in our region.
 
 ## Flea Season in Orange County
 
@@ -1112,9 +1112,9 @@ In your yard, keep grass mowed short and remove leaf litter and debris where fle
 
 ## Professional Flea and Tick Treatment
 
-When an infestation takes hold, professional treatment targets all stages of the flea life cycle. At Yogi's Pest Control, we treat interior carpets and hard floors, pet resting areas, and exterior yards with products that kill adult fleas and include growth regulators that prevent immature stages from developing. Follow-up treatments are typically needed because flea pupae are resistant to all insecticides and will continue to emerge for two to four weeks after initial treatment.
+When an infestation takes hold, professional treatment targets all stages of the flea life cycle. At Yogis Pest Control, we treat interior carpets and hard floors, pet resting areas, and exterior yards with products that kill adult fleas and include growth regulators that prevent immature stages from developing. Follow-up treatments are typically needed because flea pupae are resistant to all insecticides and will continue to emerge for two to four weeks after initial treatment.
 
-Call Yogi's Pest Control at 714-323-8262 for flea and tick treatment throughout Orange County.`,
+Call Yogis Pest Control at 714-323-8262 for flea and tick treatment throughout Orange County.`,
   },
   {
     slug: "top-5-pest-entry-points-in-orange-county-homes",
@@ -1124,9 +1124,9 @@ Call Yogi's Pest Control at 714-323-8262 for flea and tick treatment throughout 
     category: "Pest Prevention Tips",
     metaTitle: "Top 5 Pest Entry Points in Orange County Homes",
     metaDescription:
-      "Discover the top 5 pest entry points in Orange County homes and learn how to seal them. Prevention guide from Yogi's Pest Control. Call 714-323-8262.",
+      "Discover the top 5 pest entry points in Orange County homes and learn how to seal them. Prevention guide from Yogis Pest Control. Call 714-323-8262.",
     publishedAt: "2026-02-10",
-    content: `Pests gain access to Orange County homes in clear, predictable patterns, and at Yogi's Pest Control these are the first places we check on every inspection. Whether you live in a newer development in [Irvine](/areas-we-serve/irvine) or a 1960s ranch in [Anaheim](/areas-we-serve/anaheim), the same five entry points account for the vast majority of pest intrusions. Sealing these weak spots is the most cost-effective pest prevention investment you can make.
+    content: `Pests gain access to Orange County homes in clear, predictable patterns, and at Yogis Pest Control these are the first places we check on every inspection. Whether you live in a newer development in [Irvine](/areas-we-serve/irvine) or a 1960s ranch in [Anaheim](/areas-we-serve/anaheim), the same five entry points account for the vast majority of pest intrusions. Sealing these weak spots is the most cost-effective pest prevention investment you can make.
 
 ## Entry Point 1: The Garage Door
 
@@ -1162,7 +1162,7 @@ Replace weather stripping that no longer creates a tight seal. Install door swee
 
 Rather than reacting to individual pest problems, invest an afternoon in systematically inspecting and sealing all five entry point categories. This one-time effort, maintained with annual inspections, prevents the majority of pest intrusions in Orange County homes.
 
-For a [professional entry point assessment](/services/exclusion-repairs), call Yogi's Pest Control at 714-323-8262 for a free inspection.`,
+For a [professional entry point assessment](/services/exclusion-repairs), call Yogis Pest Control at 714-323-8262 for a free inspection.`,
   },
   {
     slug: "is-that-a-termite-or-a-flying-ant",
@@ -1172,7 +1172,7 @@ For a [professional entry point assessment](/services/exclusion-repairs), call Y
     category: "Pest Identification",
     metaTitle: "Termite or Flying Ant? How to Tell the Difference in OC",
     metaDescription:
-      "Learn to tell termites from flying ants in your Orange County home. Key identification differences and what to do next from Yogi's Pest Control. Call 714-323-8262.",
+      "Learn to tell termites from flying ants in your Orange County home. Key identification differences and what to do next from Yogis Pest Control. Call 714-323-8262.",
     publishedAt: "2025-10-02",
     content: `Every fall in Orange County, homeowners find swarms of winged insects near windows, light fixtures, and sliding glass doors and face an urgent question: are these termites or flying ants? The answer matters enormously because termite swarmers indicate an active colony consuming the wood in your home, while flying ants are a nuisance but pose no structural threat. Homeowners throughout Huntington Beach, Fountain Valley, Westminster, and all of OC run into this question every year, and the distinction is one every homeowner should understand.
 
@@ -1214,7 +1214,7 @@ If the swarmers are flying ants, the situation is far less serious. Argentine an
 
 If you cannot determine what you are seeing, collect specimens or take clear photos before they are gone. Catching termites early saves thousands in repair costs.
 
-If you suspect termites, have a licensed termite (Branch 3) inspector confirm it. If it turns out to be ants, or if you are not sure what you are seeing, call Yogi's Pest Control at 714-323-8262.`,
+If you suspect termites, have a licensed termite (Branch 3) inspector confirm it. If it turns out to be ants, or if you are not sure what you are seeing, call Yogis Pest Control at 714-323-8262.`,
   },
   {
     slug: "pet-safe-pest-control-methods-for-orange-county-families",
@@ -1224,9 +1224,9 @@ If you suspect termites, have a licensed termite (Branch 3) inspector confirm it
     category: "Pest Prevention Tips",
     metaTitle: "Pest Control Methods for Orange County Pet Owners",
     metaDescription:
-      "Pest control for Orange County homes with pets: reduced-risk options, EPA-registered products applied per label, re-entry guidance and IPM from Yogi's Pest Control. Call 714-323-8262.",
+      "Pest control for Orange County homes with pets: reduced-risk options, EPA-registered products applied per label, re-entry guidance and IPM from Yogis Pest Control. Call 714-323-8262.",
     publishedAt: "2026-02-25",
-    content: `Orange County is one of the most pet-friendly regions in California, and many of the homes we visit at Yogi's Pest Control have dogs, cats, or both. Reducing pet exposure is part of every treatment plan we design, and we want every OC pet owner to understand their options. Whether you are in pet-friendly neighborhoods in Laguna Beach, the dog parks of Irvine, or anywhere in between, effective pest control and a careful, pet-conscious approach can go together.
+    content: `Orange County is one of the most pet-friendly regions in California, and many of the homes we visit at Yogis Pest Control have dogs, cats, or both. Reducing pet exposure is part of every treatment plan we design, and we want every OC pet owner to understand their options. Whether you are in pet-friendly neighborhoods in Laguna Beach, the dog parks of Irvine, or anywhere in between, effective pest control and a careful, pet-conscious approach can go together.
 
 ## Understanding the Risks
 
@@ -1248,7 +1248,7 @@ Exterior perimeter treatments create a barrier around your home that controls pe
 
 ## Products and Methods to Avoid Around Pets
 
-Rodent poison baits pose serious risk to dogs and cats, both through direct consumption and secondary poisoning from eating a poisoned rodent. At Yogi's Pest Control, we prioritize snap traps in tamper-resistant stations for rodent control in homes with pets. When monitoring stations are used, they are placed in locations inaccessible to pets and checked regularly.
+Rodent poison baits pose serious risk to dogs and cats, both through direct consumption and secondary poisoning from eating a poisoned rodent. At Yogis Pest Control, we prioritize snap traps in tamper-resistant stations for rodent control in homes with pets. When monitoring stations are used, they are placed in locations inaccessible to pets and checked regularly.
 
 Avoid over-the-counter foggers and bug bombs entirely if you have pets. These products contaminate every surface in the treated area and leave residue that pets contact through walking and grooming. They are also among the least effective pest control methods available.
 
@@ -1258,9 +1258,9 @@ Mothballs contain naphthalene or paradichlorobenzene, both toxic to pets. Never 
 
 When you schedule pest control service, always inform your provider about all pets in the household, including species and any known sensitivities. Let them know where pets spend time indoors and outdoors. A responsible pest control company will tailor their treatment plan based on this information.
 
-At Yogi's Pest Control, we discuss pet safety during every service consultation and adjust our approach accordingly. We follow Integrated Pest Management principles, choose reduced-risk options where they will work, and apply every product per its label.
+At Yogis Pest Control, we discuss pet safety during every service consultation and adjust our approach accordingly. We follow Integrated Pest Management principles, choose reduced-risk options where they will work, and apply every product per its label.
 
-Contact Yogi's Pest Control at 714-323-8262 for pet-conscious pest control throughout Orange County.`,
+Contact Yogis Pest Control at 714-323-8262 for pet-conscious pest control throughout Orange County.`,
   },
   {
     slug: "the-hidden-dangers-of-diy-pest-control-products",
@@ -1270,9 +1270,9 @@ Contact Yogi's Pest Control at 714-323-8262 for pet-conscious pest control throu
     category: "Pest Prevention Tips",
     metaTitle: "The Hidden Dangers of DIY Pest Control Products in OC",
     metaDescription:
-      "Learn why DIY pest control products often fail and can be dangerous for your Orange County home. Expert insights from Yogi's Pest Control. Call 714-323-8262.",
+      "Learn why DIY pest control products often fail and can be dangerous for your Orange County home. Expert insights from Yogis Pest Control. Call 714-323-8262.",
     publishedAt: "2026-03-05",
-    content: `The pest control aisle at your local Orange County hardware store is stocked with sprays, baits, foggers, and gadgets promising quick solutions to any pest problem. While some of these products have legitimate uses when applied correctly, many DIY pest control attempts create bigger problems than they solve. At Yogi's Pest Control, we regularly respond to homes in Costa Mesa, [Fullerton](/areas-we-serve/fullerton), Santa Ana, and throughout OC where DIY treatments have made pest situations significantly worse.
+    content: `The pest control aisle at your local Orange County hardware store is stocked with sprays, baits, foggers, and gadgets promising quick solutions to any pest problem. While some of these products have legitimate uses when applied correctly, many DIY pest control attempts create bigger problems than they solve. At Yogis Pest Control, we regularly respond to homes in Costa Mesa, [Fullerton](/areas-we-serve/fullerton), Santa Ana, and throughout OC where DIY treatments have made pest situations significantly worse.
 
 ## Foggers and Bug Bombs: The Worst Offenders
 
@@ -1306,7 +1306,7 @@ However, when you are dealing with an established infestation, structural pests 
 
 ## The Professional Advantage
 
-Licensed pest control companies in California are regulated by the Structural Pest Control Board and must follow strict guidelines for product use and application. At Yogi's Pest Control, our technicians are trained, licensed, and use commercial-grade products applied with professional equipment and techniques unavailable to consumers.
+Licensed pest control companies in California are regulated by the Structural Pest Control Board and must follow strict guidelines for product use and application. At Yogis Pest Control, our technicians are trained, licensed, and use commercial-grade products applied with professional equipment and techniques unavailable to consumers.
 
 Call 714-323-8262 for effective pest control applied per label throughout Orange County.`,
   },
@@ -1320,7 +1320,7 @@ Call 714-323-8262 for effective pest control applied per label throughout Orange
     metaDescription:
       "The pests OC homes see most in summer 2026: Argentine ants, daytime-biting mosquitoes, roof rats, roaches and wasps, plus what to do about each one now.",
     publishedAt: "2026-03-20",
-    content: `As Orange County heads into another warm summer, homeowners should prepare for the pest pressures that peak during the hottest months of the year. Based on seasonal patterns and current conditions, here is Yogi's Pest Control's updated guide to the most common summer pests across OC for 2026.
+    content: `As Orange County heads into another warm summer, homeowners should prepare for the pest pressures that peak during the hottest months of the year. Based on seasonal patterns and current conditions, here is Yogis Pest Control's updated guide to the most common summer pests across OC for 2026.
 
 ## Argentine Ants Remain Number One
 
@@ -1360,7 +1360,7 @@ Paper wasp and yellowjacket colonies reach peak size by late summer, and nest re
 
 The most effective approach to summer pest control is proactive preparation rather than reactive treatment. Schedule a professional inspection to identify vulnerabilities, seal entry points before pest pressure peaks, and establish regular service to maintain barriers throughout the season.
 
-Contact Yogi's Pest Control at 714-323-8262 for summer pest prevention throughout Orange County.`,
+Contact Yogis Pest Control at 714-323-8262 for summer pest prevention throughout Orange County.`,
   },
   {
     slug: "mosquito-control-cost-orange-county-2026",
@@ -1378,7 +1378,7 @@ Those numbers are the same ranges we publish on our [Orange County pest control 
 
 ## Mosquito Control Prices at a Glance (2026)
 
-Free inspection: Most reputable local companies, including Yogi's Pest Control, inspect the yard and quote at no charge. Be cautious about a company that wants to spray before anyone has looked for breeding sites.
+Free inspection: Most reputable local companies, including Yogis Pest Control, inspect the yard and quote at no charge. Be cautious about a company that wants to spray before anyone has looked for breeding sites.
 
 One-time yard treatment, $150 to $300: A single visit that includes a breeding-site survey, dumping and scrubbing containers, larvicide in water that can't be removed, and a barrier spray on shaded resting areas. Good for an event or a first knockdown.
 
@@ -1440,7 +1440,7 @@ If your mosquito problem is mild or limited to a short stretch of summer, start 
 
 ## Get a Free Mosquito Quote
 
-Yogi's Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866), and based in Santa Ana. We serve all of Orange County 7 days a week from 8 AM to 8 PM. For our full price list across all services, see the pest control cost page, or read about how our [mosquito control service](/services/mosquito-control) works. Call 714-323-8262 to schedule a free inspection.`,
+Yogis Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866), and based in Santa Ana. We serve all of Orange County 7 days a week from 8 AM to 8 PM. For our full price list across all services, see the pest control cost page, or read about how our [mosquito control service](/services/mosquito-control) works. Call 714-323-8262 to schedule a free inspection.`,
   },
   {
     slug: "why-mosquitoes-bite-during-the-day-orange-county-aedes",
@@ -1544,7 +1544,7 @@ Report neglected pools and request free mosquitofish for ponds through the Orang
 
 If you have done the weekly container routine and are still getting bitten, the source may be hidden in your yard or coming from nearby properties. A [professional mosquito treatment](/services/mosquito-control) includes a full breeding-site survey, larvicide for water that can't be removed, and an EPA-registered barrier spray applied to shaded resting areas according to the label. During the May through October season, [monthly visits typically cost $100 to $175 per month](/blog/mosquito-control-cost-orange-county-2026), and a one-time treatment runs $150 to $300.
 
-Yogi's Pest Control is licensed by the California Structural Pest Control Board (OPR 14866) and serves all of Orange County 7 days a week. Call 714-323-8262 for a free mosquito inspection.`,
+Yogis Pest Control is licensed by the California Structural Pest Control Board (OPR 14866) and serves all of Orange County 7 days a week. Call 714-323-8262 for a free mosquito inspection.`,
   },
   {
     slug: "roof-rats-costa-mesa-coastal-orange-county",
@@ -1674,7 +1674,7 @@ Rats can carry and spread diseases through droppings, urine and parasites, and t
 
 Our [Costa Mesa rodent control page](/areas-we-serve/costa-mesa/rodent-control) goes into the specific neighborhoods and housing types we work in, and our [rodent control service page](/services/rodent-control) explains the full process. We also have a [roof rat identification guide](/pests/roof-rats) in our pest library.
 
-Yogi's Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866), and based in Santa Ana. We serve Costa Mesa and all of Orange County 7 days a week from 8 AM to 8 PM. Call 714-323-8262 for a free rodent inspection.`,
+Yogis Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866), and based in Santa Ana. We serve Costa Mesa and all of Orange County 7 days a week from 8 AM to 8 PM. Call 714-323-8262 for a free rodent inspection.`,
   },
   {
     slug: "bee-swarm-season-anaheim-what-to-do",
@@ -1780,7 +1780,7 @@ After a hive is removed, make sure the entry point is sealed, since the scent of
 
 ## Call for Bee Removal in Anaheim
 
-Our [Anaheim bee removal page](/areas-we-serve/anaheim/bee-removal) covers local hive locations and pricing in more detail, and our [bee removal service page](/services/bee-removal) explains the full process. Yogi's Pest Control is owner-operated, licensed by the California Structural Pest Control Board (OPR 14866), and serves Anaheim and all of Orange County 7 days a week from 8 AM to 8 PM. Call 714-323-8262.`,
+Our [Anaheim bee removal page](/areas-we-serve/anaheim/bee-removal) covers local hive locations and pricing in more detail, and our [bee removal service page](/services/bee-removal) explains the full process. Yogis Pest Control is owner-operated, licensed by the California Structural Pest Control Board (OPR 14866), and serves Anaheim and all of Orange County 7 days a week from 8 AM to 8 PM. Call 714-323-8262.`,
   },
 ];
 

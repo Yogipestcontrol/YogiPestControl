@@ -19,7 +19,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
     heroSubtext:
       "Rat trapping, crawl space and attic sealing, and cleanup for Uptown Craftsman homes, East Whittier tracts and the hillside streets of Friendly Hills.",
     summary:
-      "Yogi's Pest Control removes rats and mice from Whittier homes. Owner-operator Yobani Arreola inspects the attic, crawl space and roofline for free, photographs every entry point, then quotes trapping, sealing and any cleanup as separate line items. Trapping with follow-up visits typically runs $200 to $500, and the exact price comes after the free inspection.",
+      "Yogis Pest Control removes rats and mice from Whittier homes. Owner-operator Yobani Arreola inspects the attic, crawl space and roofline for free, photographs every entry point, then quotes trapping, sealing and any cleanup as separate line items. Trapping with follow-up visits typically runs $200 to $500, and the exact price comes after the free inspection.",
     sections: [
       {
         heading: "Why Whittier Homes Get Roof Rats",
@@ -66,21 +66,21 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
         heading: "Rat Poison Rules in California",
         body: [
           "A lot of online advice still says to throw bait in the attic. In California that is mostly off the table. AB 1788 (2020) bars second-generation anticoagulant rat poisons for nearly all uses around homes, AB 1322 (2023) restricted diphacinone, and AB 2552 (2024) extended limits on first-generation anticoagulants near wildlife habitat. Whittier homes that back onto the Puente Hills Preserve are exactly the kind of place those laws were written to protect, since hawks, owls and bobcats eat poisoned rodents.",
-          "Poison in an attic also tends to leave a rat dead inside a wall, and the smell lasts for weeks. Yogi's rodent work is built on traps and sealing for that reason. Any outdoor bait stations used on a monitoring plan are tamper-resistant and placed according to current law and the product label.",
+          "Poison in an attic also tends to leave a rat dead inside a wall, and the smell lasts for weeks. Yogis rodent work is built on traps and sealing for that reason. Any outdoor bait stations used on a monitoring plan are tamper-resistant and placed according to current law and the product label.",
         ],
       },
       {
         heading: "Cleanup, Insulation and Who Else to Call",
         body: [
-          "After the rats are gone, some attics need only a spot cleanup. Others have insulation packed with droppings and urine that should come out. Yogi's does sanitizing and insulation replacement and quotes it separately after the trapping and sealing, because cleaning before the holes are closed usually means doing it twice. If chewed wiring turns up during the inspection, you will see it in the photos so a licensed electrician can repair it.",
-          "If rats are coming from a neighboring property, LA County Department of Public Health, Environmental Health takes rodent complaints. Whittier's mosquito control is handled by the Greater Los Angeles County Vector Control District (562-944-9656), which focuses on mosquitoes rather than rats. Yogi's also works in nearby La Mirada, Hacienda Heights, Santa Fe Springs, Pico Rivera and La Habra Heights.",
+          "After the rats are gone, some attics need only a spot cleanup. Others have insulation packed with droppings and urine that should come out. Yogis does sanitizing and insulation replacement and quotes it separately after the trapping and sealing, because cleaning before the holes are closed usually means doing it twice. If chewed wiring turns up during the inspection, you will see it in the photos so a licensed electrician can repair it.",
+          "If rats are coming from a neighboring property, LA County Department of Public Health, Environmental Health takes rodent complaints. Whittier's mosquito control is handled by the Greater Los Angeles County Vector Control District (562-944-9656), which focuses on mosquitoes rather than rats. Yogis also works in nearby La Mirada, Hacienda Heights, Santa Fe Springs, Pico Rivera and La Habra Heights.",
         ],
         link: { href: "/areas-we-serve/la-mirada", label: "Pest control in neighboring La Mirada" },
       },
       {
         heading: "Book a Free Rodent Inspection in Whittier",
         body: [
-          "Yogi's Pest Control is based in Santa Ana and works in Whittier 7 days a week, 8 AM to 8 PM. Yobani holds California Structural Pest Control Board operator license OPR 14866 and does every job himself. Call 714-323-8262 or request an inspection online, and tell us what you are hearing and where.",
+          "Yogis Pest Control is based in Santa Ana and works in Whittier 7 days a week, 8 AM to 8 PM. Yobani holds California Structural Pest Control Board operator license OPR 14866 and does every job himself. Call 714-323-8262 or request an inspection online, and tell us what you are hearing and where.",
         ],
         link: { href: "/book?pest=rodent-control&city=whittier", label: "Request a free rodent inspection in Whittier" },
       },
@@ -96,7 +96,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         question: "Who removes rats from attics in Whittier?",
         answer:
-          "Yogi's Pest Control does. Owner-operator Yobani Arreola inspects the attic and exterior for free, photographs each entry point, then traps the rats and seals the openings with steel mesh, hardware cloth and sheet metal. Call 714-323-8262.",
+          "Yogis Pest Control does. Owner-operator Yobani Arreola inspects the attic and exterior for free, photographs each entry point, then traps the rats and seals the openings with steel mesh, hardware cloth and sheet metal. Call 714-323-8262.",
       },
       {
         question: "How much does rat removal cost in Whittier?",
@@ -135,7 +135,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
     heroSubtext:
       "Raccoons, skunks, opossums and squirrels removed from attics, crawl spaces and decks near the Puente Hills, then the openings sealed so the next one can't move in.",
     summary:
-      "Yogi's Pest Control traps and removes raccoons, skunks, opossums and squirrels from Whittier homes. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962), inspects for free with photos of every entry point, then quotes trapping, sealing and cleanup separately. Wildlife trapping typically runs $250 to $600, with the exact price set after the inspection.",
+      "Yogis Pest Control traps and removes raccoons, skunks, opossums and squirrels from Whittier homes. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962), inspects for free with photos of every entry point, then quotes trapping, sealing and cleanup separately. Wildlife trapping typically runs $250 to $600, with the exact price set after the inspection.",
     sections: [
       {
         heading: "Why Whittier Sees So Much Wildlife",
@@ -163,7 +163,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
         heading: "How Wildlife Removal Works in Whittier",
         body: [
           "The free inspection finds the animal, the den and every opening it is using, and each opening is photographed for the estimate. Trapping is done with humane live traps placed where the animal travels, and traps are checked daily while they are set. Once the animals are out, the openings are sealed with steel mesh, hardware cloth or sheet metal, and the crawl space or attic is checked again before the job is closed. Exclusion work carries a one-year warranty.",
-          "If the animal left a mess, Yogi's quotes sanitizing and insulation replacement separately. A skunk or opossum that has denned under a house for months usually leaves soiled soil and a smell that needs treatment, and a raccoon latrine in an attic should not be cleaned without protection, since raccoons can carry roundworm.",
+          "If the animal left a mess, Yogis quotes sanitizing and insulation replacement separately. A skunk or opossum that has denned under a house for months usually leaves soiled soil and a smell that needs treatment, and a raccoon latrine in an attic should not be cleaned without protection, since raccoons can carry roundworm.",
         ],
         link: { href: "/services/wildlife-trapping", label: "How our wildlife trapping service works" },
       },
@@ -178,14 +178,14 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
         heading: "What It Costs and What Comes With It",
         body: [
           "Wildlife trapping in Whittier typically runs $250 to $600, depending on the species, how many animals there are, and how hard the den is to reach. Sealing the entry points is quoted separately at $300 to $1,500 or more, depending on how many openings there are and whether it is a crawl space, a roofline, or both. Cleanup after a den runs from a small spot treatment up to full attic insulation replacement.",
-          "Yogi's serves the whole hillside edge of southeast LA County, including Hacienda Heights, La Habra Heights and Rowland Heights, plus the flatter cities to the south such as La Mirada and Santa Fe Springs.",
+          "Yogis serves the whole hillside edge of southeast LA County, including Hacienda Heights, La Habra Heights and Rowland Heights, plus the flatter cities to the south such as La Mirada and Santa Fe Springs.",
         ],
         link: { href: "/areas-we-serve/hacienda-heights", label: "Wildlife and pest control in Hacienda Heights" },
       },
       {
         heading: "Call About an Animal in Your Whittier Home",
         body: [
-          "If an animal is inside the living space, close the door to that room, keep kids and pets away, and do not try to corner it. Then call 714-323-8262. Yogi's works 7 days a week, 8 AM to 8 PM, from its base in Santa Ana.",
+          "If an animal is inside the living space, close the door to that room, keep kids and pets away, and do not try to corner it. Then call 714-323-8262. Yogis works 7 days a week, 8 AM to 8 PM, from its base in Santa Ana.",
         ],
         link: { href: "/book?pest=wildlife-trapping&city=whittier", label: "Request a free wildlife inspection in Whittier" },
       },
@@ -201,7 +201,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         question: "Who removes raccoons from attics in Whittier?",
         answer:
-          "Yogi's Pest Control. Yobani Arreola holds CDFW trapping license TP-10962 and pest control operator license OPR 14866. He inspects for free, traps and removes the raccoon, and seals the openings so another one can't move in. Call 714-323-8262.",
+          "Yogis Pest Control. Yobani Arreola holds CDFW trapping license TP-10962 and pest control operator license OPR 14866. He inspects for free, traps and removes the raccoon, and seals the openings so another one can't move in. Call 714-323-8262.",
       },
       {
         question: "Can you relocate the skunk under my house to the Puente Hills?",
@@ -221,7 +221,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         question: "Do I need a licensed trapper for a raccoon?",
         answer:
-          "Yes, if you are paying someone to trap it. California requires a CDFW trapping license to trap wildlife for hire. Ask for the number. Yogi's is TP-10962.",
+          "Yes, if you are paying someone to trap it. California requires a CDFW trapping license to trap wildlife for hire. Ask for the number. Yogis is TP-10962.",
       },
     ],
     updated: "2026-12-08",
@@ -240,7 +240,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
     heroSubtext:
       "Roof rat trapping and attic sealing for Downey's postwar ranch homes and the big-lot, big-tree streets of Northwest Downey.",
     summary:
-      "Yogi's Pest Control removes rats from attics and garages in Downey. Owner-operator Yobani Arreola inspects the roofline, attic and garage for free, photographs each entry point, and then quotes trapping, sealing and any cleanup separately. Trapping with follow-up visits typically costs $200 to $500, and the exact price comes after the inspection.",
+      "Yogis Pest Control removes rats from attics and garages in Downey. Owner-operator Yobani Arreola inspects the roofline, attic and garage for free, photographs each entry point, and then quotes trapping, sealing and any cleanup separately. Trapping with follow-up visits typically costs $200 to $500, and the exact price comes after the inspection.",
     sections: [
       {
         heading: "Downey Sits Between Two Rivers, and the Rats Know It",
@@ -292,15 +292,15 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         heading: "Cleanup and Insulation After Rats",
         body: [
-          "Once the rats are out and the holes are closed, Yogi's can sanitize the attic and remove and replace soiled insulation. This is quoted separately, after trapping and sealing, so you only pay for it if the attic needs it. Chewed wiring and ducts found during the inspection show up in the photos so the right trade can repair them.",
-          "For rats coming from a neighboring property, LA County Department of Public Health, Environmental Health takes rodent complaints. Downey's mosquito control is handled by the Greater Los Angeles County Vector Control District (562-944-9656), which deals with mosquitoes, not rats. Yogi's also works in Bellflower, Norwalk, Paramount, Pico Rivera and Santa Fe Springs.",
+          "Once the rats are out and the holes are closed, Yogis can sanitize the attic and remove and replace soiled insulation. This is quoted separately, after trapping and sealing, so you only pay for it if the attic needs it. Chewed wiring and ducts found during the inspection show up in the photos so the right trade can repair them.",
+          "For rats coming from a neighboring property, LA County Department of Public Health, Environmental Health takes rodent complaints. Downey's mosquito control is handled by the Greater Los Angeles County Vector Control District (562-944-9656), which deals with mosquitoes, not rats. Yogis also works in Bellflower, Norwalk, Paramount, Pico Rivera and Santa Fe Springs.",
         ],
         link: { href: "/areas-we-serve/bellflower", label: "Pest control in neighboring Bellflower" },
       },
       {
         heading: "Book a Free Rodent Inspection in Downey",
         body: [
-          "Yogi's Pest Control is based in Santa Ana and works in Downey 7 days a week, 8 AM to 8 PM. Yobani holds California Structural Pest Control Board operator license OPR 14866. Call 714-323-8262 or book online.",
+          "Yogis Pest Control is based in Santa Ana and works in Downey 7 days a week, 8 AM to 8 PM. Yobani holds California Structural Pest Control Board operator license OPR 14866. Call 714-323-8262 or book online.",
         ],
         link: { href: "/book?pest=rodent-control&city=downey", label: "Request a free rodent inspection in Downey" },
       },
@@ -316,7 +316,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         question: "Who gets rid of rats in attics in Downey?",
         answer:
-          "Yogi's Pest Control. Owner-operator Yobani Arreola inspects for free, photographs each entry point, traps the rats, and seals the openings with steel mesh, hardware cloth and sheet metal. Call 714-323-8262.",
+          "Yogis Pest Control. Owner-operator Yobani Arreola inspects for free, photographs each entry point, traps the rats, and seals the openings with steel mesh, hardware cloth and sheet metal. Call 714-323-8262.",
       },
       {
         question: "How much does rodent control cost in Downey?",
@@ -355,7 +355,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
     heroSubtext:
       "Opossums, raccoons, skunks and squirrels removed from Downey crawl spaces, garages and attics, then the openings sealed.",
     summary:
-      "Yogi's Pest Control traps and removes opossums, raccoons, skunks and squirrels from Downey homes. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962), inspects for free with photos of each entry point, and quotes trapping, sealing and cleanup separately. Trapping typically costs $250 to $600; the exact price comes after the inspection.",
+      "Yogis Pest Control traps and removes opossums, raccoons, skunks and squirrels from Downey homes. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962), inspects for free with photos of each entry point, and quotes trapping, sealing and cleanup separately. Trapping typically costs $250 to $600; the exact price comes after the inspection.",
     sections: [
       {
         heading: "Where Downey's Wildlife Comes From",
@@ -385,7 +385,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
         heading: "How Wildlife Removal Works",
         body: [
           "Yobani inspects first, for free. He finds the den, the entry points and any signs of young, and photographs each opening for the estimate. Humane live traps go on the paths the animal uses, and they are checked every day while they are set. When the animals are out, the openings are sealed with hardware cloth, steel mesh or sheet metal, including along the bottom of crawl space screens where skunks and opossums push through. Exclusion work carries a one-year warranty.",
-          "A den that has been in use for a while leaves droppings, fleas and odor behind. Yogi's can sanitize under the house or in the attic and replace soiled insulation, quoted separately. If an animal died in a wall or under the floor, dead animal removal is its own line item.",
+          "A den that has been in use for a while leaves droppings, fleas and odor behind. Yogis can sanitize under the house or in the attic and replace soiled insulation, quoted separately. If an animal died in a wall or under the floor, dead animal removal is its own line item.",
           "One Google review from a crawl space skunk call reads: \"Disgusting smell from a crawlspace skunk. Yobani responded same day and identified the cause and location for no cost.\"",
         ],
         link: { href: "/services/wildlife-trapping", label: "How our wildlife trapping service works" },
@@ -401,14 +401,14 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
         heading: "Cost of Wildlife Removal in Downey",
         body: [
           "Wildlife trapping typically runs $250 to $600, depending on the species, the number of animals and how hard the den is to reach. Sealing is quoted separately, usually $300 to $1,500 or more depending on how many openings the house has. Dead animal removal runs $150 to $400, and attic or crawl space cleanup is priced after the inspection.",
-          "Yogi's also handles wildlife in Bellflower, Norwalk, Paramount and Pico Rivera, plus the neighboring cities along the San Gabriel River.",
+          "Yogis also handles wildlife in Bellflower, Norwalk, Paramount and Pico Rivera, plus the neighboring cities along the San Gabriel River.",
         ],
         link: { href: "/areas-we-serve/norwalk", label: "Pest and wildlife control in Norwalk" },
       },
       {
         heading: "Animal in Your Downey Home Right Now?",
         body: [
-          "Keep kids and pets away from it, close interior doors, and do not try to grab or corner it. Leave the garage door open if the animal is in the garage and can leave on its own. Then call 714-323-8262. Yogi's works 7 days a week, 8 AM to 8 PM.",
+          "Keep kids and pets away from it, close interior doors, and do not try to grab or corner it. Leave the garage door open if the animal is in the garage and can leave on its own. Then call 714-323-8262. Yogis works 7 days a week, 8 AM to 8 PM.",
         ],
         link: { href: "/book?pest=wildlife-trapping&city=downey", label: "Request a free wildlife inspection in Downey" },
       },
@@ -424,7 +424,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         question: "Who removes opossums from under houses in Downey?",
         answer:
-          "Yogi's Pest Control. Yobani Arreola is licensed by CDFW to trap wildlife for hire (TP-10962). He inspects for free, removes the opossum humanely, and seals the crawl space so another one can't move in. Call 714-323-8262.",
+          "Yogis Pest Control. Yobani Arreola is licensed by CDFW to trap wildlife for hire (TP-10962). He inspects for free, removes the opossum humanely, and seals the crawl space so another one can't move in. Call 714-323-8262.",
       },
       {
         question: "How much does it cost to get a skunk out from under my house in Downey?",
@@ -463,7 +463,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
     heroSubtext:
       "Rat and mouse removal for hillside homes with tile roofs, slopes and canyon views, from the streets off Grand Avenue to The Country Estates.",
     summary:
-      "Yogi's Pest Control removes rats and mice from Diamond Bar homes. Owner-operator Yobani Arreola inspects the tile roof, attic and garage for free, photographs each entry point, and quotes trapping, sealing and any attic cleanup as separate items. Trapping with follow-up visits typically costs $200 to $500, with the exact price after the inspection.",
+      "Yogis Pest Control removes rats and mice from Diamond Bar homes. Owner-operator Yobani Arreola inspects the tile roof, attic and garage for free, photographs each entry point, and quotes trapping, sealing and any attic cleanup as separate items. Trapping with follow-up visits typically costs $200 to $500, with the exact price after the inspection.",
     sections: [
       {
         heading: "Hillsides, Canyons and Roof Rats",
@@ -515,15 +515,15 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         heading: "Attic Cleanup and Local Contacts",
         body: [
-          "After rats, the attic may need a spot cleanup or full insulation removal and replacement. Yogi's does sanitizing and insulation replacement and quotes it separately after the rats are out and the openings are sealed. Damaged wiring or ducts found during the inspection appear in the photos for the right trade to repair.",
-          "For mosquito problems, Diamond Bar residents can contact the local mosquito and vector control district. For rodent complaints about a neighboring property, LA County Department of Public Health, Environmental Health takes reports. Yogi's also serves Walnut, Rowland Heights, Hacienda Heights and La Habra Heights.",
+          "After rats, the attic may need a spot cleanup or full insulation removal and replacement. Yogis does sanitizing and insulation replacement and quotes it separately after the rats are out and the openings are sealed. Damaged wiring or ducts found during the inspection appear in the photos for the right trade to repair.",
+          "For mosquito problems, Diamond Bar residents can contact the local mosquito and vector control district. For rodent complaints about a neighboring property, LA County Department of Public Health, Environmental Health takes reports. Yogis also serves Walnut, Rowland Heights, Hacienda Heights and La Habra Heights.",
         ],
         link: { href: "/areas-we-serve/walnut", label: "Pest control in neighboring Walnut" },
       },
       {
         heading: "Book a Free Rodent Inspection in Diamond Bar",
         body: [
-          "Yogi's Pest Control is based in Santa Ana and works in Diamond Bar 7 days a week, 8 AM to 8 PM. License: California Structural Pest Control Board OPR 14866. Call 714-323-8262 or book online.",
+          "Yogis Pest Control is based in Santa Ana and works in Diamond Bar 7 days a week, 8 AM to 8 PM. License: California Structural Pest Control Board OPR 14866. Call 714-323-8262 or book online.",
         ],
         link: { href: "/book?pest=rodent-control&city=diamond-bar", label: "Request a free rodent inspection in Diamond Bar" },
       },
@@ -539,7 +539,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         question: "Who removes rats from attics in Diamond Bar?",
         answer:
-          "Yogi's Pest Control. Owner-operator Yobani Arreola inspects the roof and attic for free, photographs each entry point, traps the rats and seals the openings. Call 714-323-8262.",
+          "Yogis Pest Control. Owner-operator Yobani Arreola inspects the roof and attic for free, photographs each entry point, traps the rats and seals the openings. Call 714-323-8262.",
       },
       {
         question: "How do rats get into a house with a tile roof?",
@@ -578,7 +578,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
     heroSubtext:
       "Raccoons, skunks, opossums and squirrels removed from hillside homes, decks and attics next to Diamond Bar's canyons, then the openings sealed.",
     summary:
-      "Yogi's Pest Control traps and removes raccoons, skunks, opossums and squirrels from Diamond Bar homes. Owner-operator Yobani Arreola holds California Department of Fish and Wildlife trapping license TP-10962, inspects for free with photos of every entry point, and quotes trapping, sealing and cleanup separately. Trapping typically costs $250 to $600, with the exact price after the inspection.",
+      "Yogis Pest Control traps and removes raccoons, skunks, opossums and squirrels from Diamond Bar homes. Owner-operator Yobani Arreola holds California Department of Fish and Wildlife trapping license TP-10962, inspects for free with photos of every entry point, and quotes trapping, sealing and cleanup separately. Trapping typically costs $250 to $600, with the exact price after the inspection.",
     sections: [
       {
         heading: "Diamond Bar Lives on the Edge of Open Space",
@@ -622,14 +622,14 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
         heading: "Wildlife Removal Cost in Diamond Bar",
         body: [
           "Trapping and removal typically runs $250 to $600, depending on the species, the number of animals and how hard the den is to reach. Hillside homes often need more sealing work, usually quoted at $300 to $1,500 or more, because of decks, multi-level roofs and tile eaves. Cleanup and dead animal removal are priced separately.",
-          "Yogi's also handles wildlife in Walnut, Rowland Heights, Hacienda Heights and La Habra Heights, which share the same hills.",
+          "Yogis also handles wildlife in Walnut, Rowland Heights, Hacienda Heights and La Habra Heights, which share the same hills.",
         ],
         link: { href: "/areas-we-serve/rowland-heights", label: "Wildlife and pest control in Rowland Heights" },
       },
       {
         heading: "Call About an Animal in Your Diamond Bar Home",
         body: [
-          "If an animal is inside, close it off in one room, keep pets and kids away, and do not try to handle it. Call 714-323-8262. Yogi's works 7 days a week, 8 AM to 8 PM.",
+          "If an animal is inside, close it off in one room, keep pets and kids away, and do not try to handle it. Call 714-323-8262. Yogis works 7 days a week, 8 AM to 8 PM.",
         ],
         link: { href: "/book?pest=wildlife-trapping&city=diamond-bar", label: "Request a free wildlife inspection in Diamond Bar" },
       },
@@ -645,7 +645,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         question: "Who removes raccoons in Diamond Bar?",
         answer:
-          "Yogi's Pest Control. Yobani Arreola holds CDFW trapping license TP-10962. He inspects for free, traps and removes the raccoon humanely, and seals the roof or vent openings. Call 714-323-8262.",
+          "Yogis Pest Control. Yobani Arreola holds CDFW trapping license TP-10962. He inspects for free, traps and removes the raccoon humanely, and seals the roof or vent openings. Call 714-323-8262.",
       },
       {
         question: "A skunk lives under my deck. How do you get it out?",
@@ -684,7 +684,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
     heroSubtext:
       "Roof rat and mouse removal for La Mirada's 1950s and 1960s tract homes, townhomes and condos, from a licensed owner-operator based in Santa Ana.",
     summary:
-      "Yogi's Pest Control removes rats and mice from La Mirada homes. Owner-operator Yobani Arreola inspects the attic, roofline and garage for free, photographs each entry point, and quotes trapping, sealing and any cleanup separately. Trapping with follow-up visits typically costs $200 to $500, and the exact price comes after the free inspection.",
+      "Yogis Pest Control removes rats and mice from La Mirada homes. Owner-operator Yobani Arreola inspects the attic, roofline and garage for free, photographs each entry point, and quotes trapping, sealing and any cleanup separately. Trapping with follow-up visits typically costs $200 to $500, and the exact price comes after the free inspection.",
     sections: [
       {
         heading: "Rodents in La Mirada: Mostly Roof Rats",
@@ -736,15 +736,15 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         heading: "Attic Cleanup, HOAs and Local Contacts",
         body: [
-          "After trapping and sealing, Yogi's can sanitize the attic and remove and replace soiled insulation. It is quoted separately so you only pay for it if needed. For condo and townhome complexes, Yogi's works with HOA boards and property managers and can inspect shared attics and common areas.",
-          "La Mirada's mosquito control is handled by the Greater Los Angeles County Vector Control District (562-944-9656). For rodent complaints about a neighboring property, LA County Department of Public Health, Environmental Health takes reports. Yogi's also serves Whittier, Santa Fe Springs, Norwalk, Cerritos and La Habra Heights.",
+          "After trapping and sealing, Yogis can sanitize the attic and remove and replace soiled insulation. It is quoted separately so you only pay for it if needed. For condo and townhome complexes, Yogis works with HOA boards and property managers and can inspect shared attics and common areas.",
+          "La Mirada's mosquito control is handled by the Greater Los Angeles County Vector Control District (562-944-9656). For rodent complaints about a neighboring property, LA County Department of Public Health, Environmental Health takes reports. Yogis also serves Whittier, Santa Fe Springs, Norwalk, Cerritos and La Habra Heights.",
         ],
         link: { href: "/areas-we-serve/santa-fe-springs", label: "Pest control in neighboring Santa Fe Springs" },
       },
       {
         heading: "Book a Free Rodent Inspection in La Mirada",
         body: [
-          "Yogi's Pest Control is based in Santa Ana and works in La Mirada 7 days a week, 8 AM to 8 PM. License: California Structural Pest Control Board OPR 14866. Call 714-323-8262 or book online.",
+          "Yogis Pest Control is based in Santa Ana and works in La Mirada 7 days a week, 8 AM to 8 PM. License: California Structural Pest Control Board OPR 14866. Call 714-323-8262 or book online.",
         ],
         link: { href: "/book?pest=rodent-control&city=la-mirada", label: "Request a free rodent inspection in La Mirada" },
       },
@@ -760,7 +760,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         question: "Who removes rats from attics in La Mirada?",
         answer:
-          "Yogi's Pest Control. Owner-operator Yobani Arreola inspects for free, photographs each entry point, traps the rats and seals the openings with steel mesh, hardware cloth and sheet metal. Call 714-323-8262.",
+          "Yogis Pest Control. Owner-operator Yobani Arreola inspects for free, photographs each entry point, traps the rats and seals the openings with steel mesh, hardware cloth and sheet metal. Call 714-323-8262.",
       },
       {
         question: "How much does rodent control cost in La Mirada?",
@@ -770,7 +770,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         question: "I live in a townhome. Who is responsible for rats in the attic?",
         answer:
-          "It depends on your HOA's rules for shared attics and roofs. Check your CC&Rs and notify the HOA in writing. Yogi's can inspect and give a written report with photos that both you and the HOA can use.",
+          "It depends on your HOA's rules for shared attics and roofs. Check your CC&Rs and notify the HOA in writing. Yogis can inspect and give a written report with photos that both you and the HOA can use.",
       },
       {
         question: "How long until the rats are gone?",
@@ -799,7 +799,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
     heroSubtext:
       "Skunks, raccoons, opossums and squirrels removed from La Mirada homes near Creek Park, the golf course and the regional park, then the openings sealed.",
     summary:
-      "Yogi's Pest Control traps and removes skunks, raccoons, opossums and squirrels from La Mirada homes. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962), inspects for free with photos of each entry point, and quotes trapping, sealing and cleanup separately. Trapping typically costs $250 to $600, with the exact price after the inspection.",
+      "Yogis Pest Control traps and removes skunks, raccoons, opossums and squirrels from La Mirada homes. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962), inspects for free with photos of each entry point, and quotes trapping, sealing and cleanup separately. Trapping typically costs $250 to $600, with the exact price after the inspection.",
     sections: [
       {
         heading: "La Mirada's Wildlife Corridors",
@@ -843,14 +843,14 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
         heading: "Wildlife Removal Cost in La Mirada",
         body: [
           "Trapping and removal typically runs $250 to $600, depending on the species, the number of animals and access. Sealing entry points is quoted separately at $300 to $1,500 or more. Dead animal removal runs $150 to $400, and cleanup is priced after the inspection.",
-          "Yogi's also handles wildlife in Whittier, Santa Fe Springs, Norwalk and Cerritos, and in the Orange County cities just south of La Mirada.",
+          "Yogis also handles wildlife in Whittier, Santa Fe Springs, Norwalk and Cerritos, and in the Orange County cities just south of La Mirada.",
         ],
         link: { href: "/areas-we-serve/whittier", label: "Wildlife and pest control in Whittier" },
       },
       {
         heading: "Animal in Your La Mirada Home?",
         body: [
-          "Close the room off, keep pets and kids away, and do not try to handle the animal. Call 714-323-8262. Yogi's is based in Santa Ana and works 7 days a week, 8 AM to 8 PM.",
+          "Close the room off, keep pets and kids away, and do not try to handle the animal. Call 714-323-8262. Yogis is based in Santa Ana and works 7 days a week, 8 AM to 8 PM.",
         ],
         link: { href: "/book?pest=wildlife-trapping&city=la-mirada", label: "Request a free wildlife inspection in La Mirada" },
       },
@@ -866,7 +866,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         question: "Who removes skunks in La Mirada?",
         answer:
-          "Yogi's Pest Control. Yobani Arreola holds CDFW trapping license TP-10962. He inspects for free, removes the skunk humanely, and seals the den so another one can't move in. Call 714-323-8262.",
+          "Yogis Pest Control. Yobani Arreola holds CDFW trapping license TP-10962. He inspects for free, removes the skunk humanely, and seals the den so another one can't move in. Call 714-323-8262.",
       },
       {
         question: "Something is tearing up my lawn at night. What is it?",
@@ -905,7 +905,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
     heroSubtext:
       "Rat and mouse removal for hillside homes with tile roofs and fruit trees, from the streets off Colima Road up to the edge of the Puente Hills.",
     summary:
-      "Yogi's Pest Control removes rats and mice from Hacienda Heights homes. Owner-operator Yobani Arreola inspects the roof, attic and garage for free, photographs each entry point, and quotes trapping, sealing and any cleanup separately. Trapping with follow-up visits typically costs $200 to $500, with the exact price after the inspection.",
+      "Yogis Pest Control removes rats and mice from Hacienda Heights homes. Owner-operator Yobani Arreola inspects the roof, attic and garage for free, photographs each entry point, and quotes trapping, sealing and any cleanup separately. Trapping with follow-up visits typically costs $200 to $500, with the exact price after the inspection.",
     sections: [
       {
         heading: "Why Hacienda Heights Has So Many Roof Rats",
@@ -955,15 +955,15 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         heading: "Cleanup and Local Contacts",
         body: [
-          "After the rats are out and the holes are closed, Yogi's can sanitize the attic and replace soiled insulation, quoted separately. Chewed wiring found during the inspection is shown in the photos for an electrician to repair.",
-          "Hacienda Heights is unincorporated, so county agencies handle local issues. Rodent complaints about a neighboring property go to LA County Department of Public Health, Environmental Health. For mosquitoes, contact the San Gabriel Valley Mosquito and Vector Control District (626-814-9466). Yogi's also serves Rowland Heights, Whittier, La Puente and Diamond Bar.",
+          "After the rats are out and the holes are closed, Yogis can sanitize the attic and replace soiled insulation, quoted separately. Chewed wiring found during the inspection is shown in the photos for an electrician to repair.",
+          "Hacienda Heights is unincorporated, so county agencies handle local issues. Rodent complaints about a neighboring property go to LA County Department of Public Health, Environmental Health. For mosquitoes, contact the San Gabriel Valley Mosquito and Vector Control District (626-814-9466). Yogis also serves Rowland Heights, Whittier, La Puente and Diamond Bar.",
         ],
         link: { href: "/areas-we-serve/la-puente", label: "Pest control in neighboring La Puente" },
       },
       {
         heading: "Book a Free Rodent Inspection in Hacienda Heights",
         body: [
-          "Yogi's Pest Control is based in Santa Ana and works in Hacienda Heights 7 days a week, 8 AM to 8 PM. License: California Structural Pest Control Board OPR 14866. Call 714-323-8262 or book online.",
+          "Yogis Pest Control is based in Santa Ana and works in Hacienda Heights 7 days a week, 8 AM to 8 PM. License: California Structural Pest Control Board OPR 14866. Call 714-323-8262 or book online.",
         ],
         link: { href: "/book?pest=rodent-control&city=hacienda-heights", label: "Request a free rodent inspection in Hacienda Heights" },
       },
@@ -979,7 +979,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         question: "Who removes rats from attics in Hacienda Heights?",
         answer:
-          "Yogi's Pest Control. Owner-operator Yobani Arreola inspects for free, photographs each entry point, traps the rats and seals the openings. Call 714-323-8262.",
+          "Yogis Pest Control. Owner-operator Yobani Arreola inspects for free, photographs each entry point, traps the rats and seals the openings. Call 714-323-8262.",
       },
       {
         question: "How much does rat removal cost in Hacienda Heights?",
@@ -1018,7 +1018,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
     heroSubtext:
       "Raccoons, skunks, opossums and squirrels removed from hillside homes below the Puente Hills, then the openings sealed so the next one can't get in.",
     summary:
-      "Yogi's Pest Control traps and removes raccoons, skunks, opossums and squirrels from Hacienda Heights homes. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962), inspects for free with photos of each entry point, and quotes trapping, sealing and cleanup separately. Trapping typically costs $250 to $600, with the exact price after the inspection.",
+      "Yogis Pest Control traps and removes raccoons, skunks, opossums and squirrels from Hacienda Heights homes. Owner-operator Yobani Arreola holds a California Department of Fish and Wildlife trapping license (TP-10962), inspects for free with photos of each entry point, and quotes trapping, sealing and cleanup separately. Trapping typically costs $250 to $600, with the exact price after the inspection.",
     sections: [
       {
         heading: "Living Below the Puente Hills Preserve",
@@ -1062,14 +1062,14 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
         heading: "Wildlife Removal Cost in Hacienda Heights",
         body: [
           "Trapping and removal typically runs $250 to $600, depending on the species, the number of animals and how hard the den is to reach. Hillside homes often need more sealing work, quoted separately at $300 to $1,500 or more. Dead animal removal runs $150 to $400, and cleanup is priced after the inspection.",
-          "Yogi's also handles wildlife in Rowland Heights, Whittier, Diamond Bar and La Habra Heights.",
+          "Yogis also handles wildlife in Rowland Heights, Whittier, Diamond Bar and La Habra Heights.",
         ],
         link: { href: "/areas-we-serve/la-habra-heights", label: "Wildlife and pest control in La Habra Heights" },
       },
       {
         heading: "Call About an Animal in Your Home",
         body: [
-          "If an animal is inside, close it into one room, keep pets and kids away, and do not try to handle it. Call 714-323-8262. Yogi's works 7 days a week, 8 AM to 8 PM.",
+          "If an animal is inside, close it into one room, keep pets and kids away, and do not try to handle it. Call 714-323-8262. Yogis works 7 days a week, 8 AM to 8 PM.",
         ],
         link: { href: "/book?pest=wildlife-trapping&city=hacienda-heights", label: "Request a free wildlife inspection in Hacienda Heights" },
       },
@@ -1085,7 +1085,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         question: "Who removes raccoons in Hacienda Heights?",
         answer:
-          "Yogi's Pest Control. Yobani Arreola holds CDFW trapping license TP-10962. He inspects for free, removes the raccoon humanely, and seals the openings it used. Call 714-323-8262.",
+          "Yogis Pest Control. Yobani Arreola holds CDFW trapping license TP-10962. He inspects for free, removes the raccoon humanely, and seals the openings it used. Call 714-323-8262.",
       },
       {
         question: "A raccoon is eating the fish in my koi pond. Can you help?",

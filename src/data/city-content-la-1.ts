@@ -10,7 +10,7 @@ export const CITY_CONTENT_LA_1: CityContent[] = [
     metaDescription:
       "Long Beach rodent exclusion and wildlife removal by a licensed owner-operator. Photos of every entry point, 1-year sealing warranty. Call 714-323-8262.",
     heroSubtext:
-      "Yogi's Pest Control removes rats, raccoons, opossums and skunks from Long Beach homes and seals the gaps they used. Owner Yobani Arreola inspects for free, photographs each entry point, and quotes trapping, sealing and cleanup separately.",
+      "Yogis Pest Control removes rats, raccoons, opossums and skunks from Long Beach homes and seals the gaps they used. Owner Yobani Arreola inspects for free, photographs each entry point, and quotes trapping, sealing and cleanup separately.",
     sections: [
       {
         heading: "Roof Rats in Long Beach Attics",

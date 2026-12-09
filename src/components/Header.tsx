@@ -75,7 +75,7 @@ export function Header() {
           <Link href="/" className="flex min-h-11 items-center gap-2.5">
             <Image
               src="/images/logo-icon.png"
-              alt="Yogi's Pest Control"
+              alt="Yogis Pest Control"
               width={56}
               height={56}
               className="h-10 w-10 sm:h-12 sm:w-12 object-contain"

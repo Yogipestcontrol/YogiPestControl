@@ -262,7 +262,7 @@ export const SERVICE_CONTENT_MONEY: ServiceContent[] = [
       {
         heading: "Wildlife removal for raccoons, opossums, skunks and squirrels",
         body: [
-          "Yogi's Pest Control traps and removes raccoons, opossums, skunks and tree squirrels from attics, crawlspaces, garages and the space under decks and sheds in Orange County and selected southeast Los Angeles County cities. Owner Yobani Arreola does the inspection and the work himself. The inspection is free, trapping typically runs $250 to $600, and sealing or cleanup is quoted separately. The exact price comes after the inspection.",
+          "Yogis Pest Control traps and removes raccoons, opossums, skunks and tree squirrels from attics, crawlspaces, garages and the space under decks and sheds in Orange County and selected southeast Los Angeles County cities. Owner Yobani Arreola does the inspection and the work himself. The inspection is free, trapping typically runs $250 to $600, and sealing or cleanup is quoted separately. The exact price comes after the inspection.",
           "In California a structural pest control license only covers trapping rats, mice, voles, moles and gophers for hire. Trapping raccoons, skunks, opossums or squirrels for a customer also takes a trapping license from the California Department of Fish and Wildlife. Yobani holds both: Structural Pest Control Board operator license OPR 14866 and CDFW trapping license TP-10962. Ask any company you are considering for theirs.",
         ],
       },

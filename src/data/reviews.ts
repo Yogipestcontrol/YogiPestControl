@@ -1,4 +1,4 @@
-// Real customer reviews from Yogi's Pest Control's verified Google Business Profile.
+// Real customer reviews from Yogis Pest Control's verified Google Business Profile.
 // Copied verbatim (names shortened to first name + last initial). Update the summary
 // numbers whenever new reviews come in; never add reviews that aren't on the profile.
 
@@ -80,7 +80,7 @@ export const GOOGLE_REVIEWS: Review[] = [
     name: "Christina R.",
     date: "2026-08",
     rating: 5,
-    text: "Yogi’s was great! Very professional. They made it very simple to schedule and got rid of the fleas!",
+    text: "Yogis was great! Very professional. They made it very simple to schedule and got rid of the fleas!",
     service: "Flea treatment",
   },
   {
@@ -94,7 +94,7 @@ export const GOOGLE_REVIEWS: Review[] = [
     name: "Outdoors G.",
     date: "2026-08",
     rating: 5,
-    text: "I am a huge fan of Yogi's Pest Control. Yobani is a small business owner who does excellent work. I was with a larger pest control company for my home and felt like a number on their spreadsheet. Yobani and Yogi's Pest Control provided a unique plan for my home and sprays once a month. He even sprays for mosquitoes, which is great as we are in mosquito season. I love that my dollar feeds back into my community! I 100 percent recommend this business.",
+    text: "I am a huge fan of Yogis Pest Control. Yobani is a small business owner who does excellent work. I was with a larger pest control company for my home and felt like a number on their spreadsheet. Yobani and Yogis Pest Control provided a unique plan for my home and sprays once a month. He even sprays for mosquitoes, which is great as we are in mosquito season. I love that my dollar feeds back into my community! I 100 percent recommend this business.",
     service: "Monthly service",
   },
   {

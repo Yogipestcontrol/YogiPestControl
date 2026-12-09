@@ -80,13 +80,13 @@ Staff matter as much as the service visits. Train everyone who opens or closes t
 
 ## Service Timing That Works for Restaurants
 
-Most kitchens can't have a technician working around food prep during service. Yogi's Pest Control schedules commercial visits before opening, after closing or during slow afternoon hours, seven days a week from 8AM to 8PM. Products are applied according to the label, with any re-entry or food-contact precautions explained before we leave, and treatments are kept away from exposed food, utensils and food-contact surfaces.
+Most kitchens can't have a technician working around food prep during service. Yogis Pest Control schedules commercial visits before opening, after closing or during slow afternoon hours, seven days a week from 8AM to 8PM. Products are applied according to the label, with any re-entry or food-contact precautions explained before we leave, and treatments are kept away from exposed food, utensils and food-contact surfaces.
 
 ## Serving Restaurants Across Orange County
 
 Restaurant districts like Beach Boulevard and the Entertainment Corridor in Buena Park, and downtown, Bristol Street and the older commercial corridors of Santa Ana, deal with the same pressures: shared walls, alley trash areas, older plumbing and heavy foot traffic. If you run a kitchen in either city, see our pages on [pest control in Buena Park](/areas-we-serve/buena-park) and [pest control in Santa Ana](/areas-we-serve/santa-ana) for local details.
 
-Yogi's Pest Control is owned and operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866) and based in Santa Ana. We offer a free walkthrough of your kitchen, storage areas, exterior and trash enclosure, followed by a written plan and a quote. Call 714-323-8262 or [book a free inspection](/book) online.`,
+Yogis Pest Control is owned and operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866) and based in Santa Ana. We offer a free walkthrough of your kitchen, storage areas, exterior and trash enclosure, followed by a written plan and a quote. Call 714-323-8262 or [book a free inspection](/book) online.`,
   },
   {
     slug: "fleas-orange-county-homes-treating-pet-not-enough",
@@ -150,7 +150,7 @@ Have your pets treated by your vet's recommended product before or on the day of
 
 ## What a Professional Flea Treatment Includes
 
-A [tick and flea treatment](/services/tick-flea-treatment) from Yogi's Pest Control starts with an inspection to find where the activity is concentrated, usually where pets sleep and spend time. Indoors, we treat carpets, rugs, upholstered furniture and baseboards with EPA-registered products that include an insect growth regulator, which stops eggs and larvae from developing into biting adults. Outside, we focus on the shaded areas your pets use rather than blanketing the whole yard. Products are applied according to the label, and we explain re-entry times before we leave.
+A [tick and flea treatment](/services/tick-flea-treatment) from Yogis Pest Control starts with an inspection to find where the activity is concentrated, usually where pets sleep and spend time. Indoors, we treat carpets, rugs, upholstered furniture and baseboards with EPA-registered products that include an insect growth regulator, which stops eggs and larvae from developing into biting adults. Outside, we focus on the shaded areas your pets use rather than blanketing the whole yard. Products are applied according to the label, and we explain re-entry times before we leave.
 
 In Orange County, a one-time flea and tick treatment typically runs $200 to $400 depending on the size of the home and the yard. For homes with ongoing exposure, such as multiple pets, wildlife traffic or a history of fleas, recurring service runs $100 to $150 per month. Full pricing is on our [pest control cost guide](/pest-control-cost).
 
@@ -172,7 +172,7 @@ Keep every pet on a year-round flea product your vet recommends. Orange County's
 
 If someone in the household is getting bitten but no pet has fleas, mention it at the inspection. Other biting pests, including bed bugs and bird or rodent mites, can be mistaken for fleas, and the treatment is different.
 
-Yogi's Pest Control is licensed by the California Structural Pest Control Board (OPR 14866), based in Santa Ana and serving Orange County and southeast Los Angeles County seven days a week, 8AM to 8PM. Call 714-323-8262 for a free inspection.`,
+Yogis Pest Control is licensed by the California Structural Pest Control Board (OPR 14866), based in Santa Ana and serving Orange County and southeast Los Angeles County seven days a week, 8AM to 8PM. Call 714-323-8262 for a free inspection.`,
   },
   {
     slug: "hoa-pest-control-irvine-hoa-vs-homeowner",
@@ -252,7 +252,7 @@ If you manage an Irvine community, a recurring common-area program is usually mo
 
 ## Getting Help in Irvine
 
-Yogi's Pest Control is based in Santa Ana and works with Irvine homeowners and associations across the city. For local details, see our page on [pest control in Irvine](/areas-we-serve/irvine). We are licensed by the California Structural Pest Control Board (OPR 14866), offer free inspections, and are available seven days a week from 8AM to 8PM. Call 714-323-8262 to schedule.`,
+Yogis Pest Control is based in Santa Ana and works with Irvine homeowners and associations across the city. For local details, see our page on [pest control in Irvine](/areas-we-serve/irvine). We are licensed by the California Structural Pest Control Board (OPR 14866), offer free inspections, and are available seven days a week from 8AM to 8PM. Call 714-323-8262 to schedule.`,
   },
   {
     slug: "is-monthly-pest-control-worth-it-orange-county",
@@ -382,6 +382,6 @@ Do I get a written report after each visit?
 
 If you have dealt with ants, spiders or mosquitoes more than twice in the last year, a monthly plan will likely cost about the same or less than repeated one-time calls, and you get steady protection instead of waiting for the next problem. If your issue is isolated, a single treatment is fine, and we'll tell you so.
 
-Yogi's Pest Control is owned and operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866) and based in Santa Ana. We serve all of Orange County seven days a week, 8AM to 8PM, and every service starts with a free inspection. Call 714-323-8262 or [book online](/book).`,
+Yogis Pest Control is owned and operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866) and based in Santa Ana. We serve all of Orange County seven days a week, 8AM to 8PM, and every service starts with a free inspection. Call 714-323-8262 or [book online](/book).`,
   },
 ];

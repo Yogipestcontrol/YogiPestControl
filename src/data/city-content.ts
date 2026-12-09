@@ -702,7 +702,7 @@ export const CITY_CONTENT: CityContent[] = [
           "We work in Old Town, Tustin Meadows, Tustin Ranch and Tustin Legacy, 7 days a week from 8AM to 8PM. Yobani does the inspections himself, so the person who quotes your job is the one who does the work.",
           "Rodent work almost always takes a few return visits to check traps, and we schedule those with you at the first visit. If something new shows up between visits, like fresh droppings or a smell under the house, call and we'll come take a look. We know Tustin's older streets, newer tracts and canyon edges well.",
         ],
-        link: { href: "/about", label: "About Yogi's Pest Control" },
+        link: { href: "/about", label: "About Yogis Pest Control" },
       },
       {
         heading: "Roof Rats in Old Town Tustin and Tustin Ranch",
