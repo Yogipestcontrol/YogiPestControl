@@ -264,7 +264,7 @@ export const CITY_CONTENT: CityContent[] = [
       {
         question: "Can you get to my home in Orange the same day?",
         answer:
-          "Often, yes. Orange borders Santa Ana, where we're based, and we're open 7 days a week from 8AM to 8PM. Call 714-323-8262 and we'll give you the earliest time we can be there.",
+          "Sometimes. Orange borders Santa Ana, where we're based, and we're open 7 days a week from 8AM to 8PM. Call 714-323-8262 and we'll give you the earliest time we can be there.",
       },
     ],
     nearby: ["tustin", "santa-ana", "anaheim", "villa-park"],

@@ -204,7 +204,7 @@ const OC_CITY_DATA: CityData[] = [
       {
         question: "How quickly can you respond to pest emergencies in Orange?",
         answer:
-          "We offer same-day response for pest emergencies throughout the City of Orange. Whether you have a rodent in your attic near Old Towne or a wasp nest at your home in Orange Park Acres, our technicians can typically arrive within hours of your call.",
+          "Call 714-323-8262 and Yobani will tell you the soonest time he can come. He works 7 days a week, 8 AM to 8 PM, and fits urgent rodent, wildlife, bee and wasp calls in when the schedule allows.",
       },
     ],
     lat: 33.7879,
@@ -729,9 +729,9 @@ const OC_CITY_DATA: CityData[] = [
           "Signs include droppings in the attic or garage, gnaw marks on wood or wires, scratching sounds at night, greasy rub marks along walls, and disturbed insulation. If you notice any of these, contact us for a thorough inspection and targeted rodent control program.",
       },
       {
-        question: "Do you offer same-day pest control service in Cypress?",
+        question: "How soon can you come out in Cypress?",
         answer:
-          "Yes, we offer same-day response for pest emergencies in Cypress. Whether you have a rodent intrusion, a wasp nest near an entryway, or a sudden ant invasion, our technicians can typically arrive the same day you call to address urgent pest situations.",
+          "Call 714-323-8262 and Yobani will tell you the soonest time he can come. He works 7 days a week, 8 AM to 8 PM, and fits urgent rodent, wildlife, bee and wasp calls in when the schedule allows.",
       },
     ],
     lat: 33.8170,
@@ -946,9 +946,9 @@ const OC_CITY_DATA: CityData[] = [
           "Quarterly service works well for most Los Alamitos homes, providing year-round protection against ants, spiders, and cockroaches. If your home has mature trees, fruit trees, or is near the river channel, bi-monthly service may provide better protection against rodents and seasonal pest spikes.",
       },
       {
-        question: "Do you provide same-day pest service in Los Alamitos?",
+        question: "How soon can you come out in Los Alamitos?",
         answer:
-          "Yes, we offer same-day response for Los Alamitos pest emergencies. Our technicians are familiar with the city and can typically arrive within hours to address urgent issues like rodent intrusions, wasp nests, or severe ant invasions.",
+          "Call 714-323-8262 and Yobani will tell you the soonest time he can come. He works 7 days a week, 8 AM to 8 PM, and fits urgent rodent, wildlife, bee and wasp calls in when the schedule allows.",
       },
     ],
     lat: 33.8031,

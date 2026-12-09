@@ -318,7 +318,7 @@ export const servicesData: ServiceData[] = [
     name: "Bed Bug Treatment",
     shortDesc: "Complete bed bug eradication",
     metaTitle: "Bed Bug Treatment in Orange County, CA",
-    metaDescription: "Discreet, thorough bed bug treatment for Orange and LA County homes, apartments, and hotels. Complete eradication guaranteed. Call 714-323-8262.",
+    metaDescription: "Discreet, thorough bed bug treatment for Orange and LA County homes, apartments, and hotels. Inspection, treatment and a follow-up visit. Call 714-323-8262.",
     heroHeadline: "Bed Bug Treatment in Orange County",
     heroSubtext: "We offer discreet and thorough bed bug treatments for homes, apartments, and hotels, ensuring these pests are completely eradicated.",
     content: {

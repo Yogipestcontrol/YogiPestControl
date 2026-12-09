@@ -165,7 +165,7 @@ export const CITY_CONTENT_2: CityContent[] = [
       {
         question: "Do you remove bees from Mission Viejo homes the same day?",
         answer:
-          "Often, yes. We're open 7 days a week, 8AM to 8PM. Call 714-323-8262 and we'll let you know today's availability. Keep people and pets away from the bees until we arrive.",
+          "Sometimes. We're open 7 days a week, 8AM to 8PM. Call 714-323-8262 and we'll let you know the soonest opening. Keep people and pets away from the bees until we arrive.",
       },
       {
         question: "Can you service homes inside gated Mission Viejo communities?",
