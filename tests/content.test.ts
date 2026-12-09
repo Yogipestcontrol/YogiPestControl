@@ -73,3 +73,18 @@ describe("internal links in content data", () => {
     expect(broken).toEqual([]);
   });
 });
+
+import { existsSync } from "node:fs";
+import { getCityHeroImage } from "@/lib/images";
+
+describe("city hero images", () => {
+  it("every city hero path exists on disk", () => {
+    for (const c of CITY_DATA) {
+      const src = getCityHeroImage(c.slug);
+      expect(existsSync(new URL(`../public${src}`, import.meta.url)), `${c.slug}: ${src}`).toBe(true);
+    }
+  });
+  it("falls back for an unknown city", () => {
+    expect(getCityHeroImage("not-a-city")).toBe("/images/heroes/hero-areas.jpg");
+  });
+});
