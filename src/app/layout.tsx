@@ -8,8 +8,15 @@ import { Footer } from "@/components/Footer";
 import { EmergencyButton } from "@/components/EmergencyButton";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { SmoothScroll } from "@/components/SmoothScroll";
-import { SITE_CONFIG, OC_CITIES } from "@/lib/constants";
-import { DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { SITE_CONFIG, SERVICES, SERVICE_CITIES } from "@/lib/constants";
+import { BUSINESS_ID, DEFAULT_OG_IMAGE, SERVED_COUNTIES, serviceId } from "@/lib/seo";
+
+// Highest-value jobs first in the offer catalog.
+const SPECIALTY_SLUGS = ["rodent-control", "exclusion-repairs", "attic-cleanout", "wildlife-trapping"];
+const CATALOG = [
+  ...SPECIALTY_SLUGS.map((slug) => SERVICES.find((s) => s.slug === slug)!),
+  ...SERVICES.filter((s) => !SPECIALTY_SLUGS.includes(s.slug)),
+];
 
 const GA_ID = "G-NSXT0LW7GZ";
 
@@ -36,11 +43,11 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
   title: {
-    default: "Pest Control in Orange County, CA | Yogi's Pest Control",
+    default: "Pest Control in Orange County & LA County, CA | Yogi's Pest Control",
     template: "%s | Yogi's Pest Control",
   },
   description:
-    "Licensed, owner-operated pest control in Orange County, based in Tustin. Rodents, ants, roaches, bees, mosquitoes & wildlife. 5.0 on Google. Call 714-323-8262.",
+    "Owner-operated pest control in Orange County and southeast LA County, based in Anaheim. Rats, attic cleanouts, wildlife and more. 5.0 on Google. 714-323-8262.",
   icons: {
     icon: [
       { url: "/favicon-32.png", sizes: "32x32", type: "image/png" },
@@ -107,48 +114,67 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "PestControlService",
-              "@id": "https://yogispestcontrol.com/#business",
+              "@type": "HomeAndConstructionBusiness",
+              "@id": BUSINESS_ID,
               name: "Yogi's Pest Control",
-              url: "https://yogispestcontrol.com",
+              url: SITE_CONFIG.url,
               logo: "https://yogispestcontrol.com/images/logo-transparent.png",
               image: "https://yogispestcontrol.com/images/logo-full.jpg",
               telephone: "+1-714-323-8262",
               email: SITE_CONFIG.email,
               description:
-                "Family-run pest control based in Tustin, serving homes and businesses across Orange County, CA. Rodents, ants, cockroaches, bed bugs, wildlife removal & more. Licensed by the California Structural Pest Control Board (OPR 14866).",
+                "Owner-operated pest control based in Anaheim, serving homes and businesses across Orange County and southeast Los Angeles County, CA. Rodent control and exclusion, attic cleanout and insulation replacement, wildlife trapping, ants, cockroaches, bed bugs and more. Licensed by the California Structural Pest Control Board (OPR 14866) and the California Department of Fish and Wildlife for trapping (TP-10962).",
               address: {
                 "@type": "PostalAddress",
-                addressLocality: "Tustin",
-                addressRegion: "CA",
+                streetAddress: SITE_CONFIG.address.street,
+                addressLocality: SITE_CONFIG.address.city,
+                addressRegion: SITE_CONFIG.address.state,
+                postalCode: SITE_CONFIG.address.zip,
                 addressCountry: "US",
               },
               geo: {
                 "@type": "GeoCoordinates",
-                latitude: 33.7459,
-                longitude: -117.8261,
+                latitude: SITE_CONFIG.geo.lat,
+                longitude: SITE_CONFIG.geo.lng,
               },
-              areaServed: OC_CITIES.map((c) => ({
-                "@type": "City",
-                name: `${c.name}, CA`,
-              })),
+              areaServed: [
+                ...SERVED_COUNTIES,
+                ...SERVICE_CITIES.map((c) => ({
+                  "@type": "City",
+                  name: `${c.name}, CA`,
+                  containedInPlace: { "@type": "AdministrativeArea", name: `${c.county} County, CA` },
+                })),
+              ],
               foundingDate: SITE_CONFIG.founded,
               founder: {
                 "@type": "Person",
                 name: SITE_CONFIG.owner,
                 jobTitle: "Owner & Licensed Pest Control Operator",
               },
-              hasCredential: {
-                "@type": "EducationalOccupationalCredential",
-                credentialCategory: "license",
-                name: "Structural Pest Control Operator License",
-                identifier: SITE_CONFIG.license,
-                recognizedBy: {
-                  "@type": "GovernmentOrganization",
-                  name: "California Structural Pest Control Board",
-                  url: "https://www.pestboard.ca.gov",
+              hasCredential: [
+                {
+                  "@type": "EducationalOccupationalCredential",
+                  credentialCategory: "license",
+                  name: "Structural Pest Control Operator License",
+                  identifier: SITE_CONFIG.license,
+                  recognizedBy: {
+                    "@type": "GovernmentOrganization",
+                    name: "California Structural Pest Control Board",
+                    url: "https://www.pestboard.ca.gov",
+                  },
                 },
-              },
+                {
+                  "@type": "EducationalOccupationalCredential",
+                  credentialCategory: "license",
+                  name: "Trapping License",
+                  identifier: SITE_CONFIG.trappingLicense,
+                  recognizedBy: {
+                    "@type": "GovernmentOrganization",
+                    name: "California Department of Fish and Wildlife",
+                    url: "https://wildlife.ca.gov",
+                  },
+                },
+              ],
               openingHoursSpecification: {
                 "@type": "OpeningHoursSpecification",
                 dayOfWeek: [
@@ -168,18 +194,16 @@ export default function RootLayout({
               hasOfferCatalog: {
                 "@type": "OfferCatalog",
                 name: "Pest Control Services",
-                itemListElement: [
-                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "Rodent Control" } },
-                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "Cockroach Control" } },
-                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "Ant Control" } },
-                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "Wasp Control" } },
-                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "Bee Removal" } },
-                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "Mosquito Control" } },
-                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "Spider Control" } },
-                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "Bed Bug Treatment" } },
-                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "Wildlife Trapping" } },
-                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "Attic Cleanout" } },
-                ],
+                itemListElement: CATALOG.map((s) => ({
+                  "@type": "Offer",
+                  itemOffered: {
+                    "@type": "Service",
+                    "@id": serviceId(s.slug),
+                    name: s.name,
+                    serviceType: s.name,
+                    url: `${SITE_CONFIG.url}/services/${s.slug}`,
+                  },
+                })),
               },
             }),
           }}

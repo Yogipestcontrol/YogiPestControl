@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "Customer Reviews: 5.0 on Google",
   description:
-    "Real Google reviews from Orange County customers. Rated 5.0 on Google for roof rats, rodent exclusion, fleas, skunks and monthly service.",
+    "Real Google reviews from Orange County and LA County customers. Rated 5.0 on Google for roof rats, rodent exclusion, fleas, skunks and monthly service.",
   path: "/reviews",
 });
 
@@ -44,7 +44,7 @@ export default function ReviewsPage() {
             Customer Reviews
           </h1>
           <p className="mx-auto max-w-2xl text-lg text-white/70">
-            Real reviews from real Orange County customers, straight from our Google
+            Real reviews from real customers, straight from our Google
             Business Profile.
           </p>
         </div>

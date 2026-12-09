@@ -3,7 +3,13 @@
 import { useEffect, useState, type FormEvent } from "react";
 import Link from "next/link";
 import { ArrowRight, ArrowLeft, CheckCircle, Phone, Loader2 } from "lucide-react";
-import { SITE_CONFIG, SERVICES, OC_CITIES } from "@/lib/constants";
+import { SITE_CONFIG, SERVICES, SERVICE_CITIES, COUNTY_LABEL, type ServiceCounty } from "@/lib/constants";
+
+// City dropdown, grouped by county and sorted by name.
+const CITY_GROUPS = (["Orange", "Los Angeles"] as ServiceCounty[]).map((county) => ({
+  label: COUNTY_LABEL[county],
+  cities: SERVICE_CITIES.filter((c) => c.county === county).sort((a, b) => a.name.localeCompare(b.name)),
+}));
 import { trackBookingFormSubmit } from "@/lib/analytics";
 import { useFormGuard } from "@/components/FormGuard";
 
@@ -86,7 +92,7 @@ export default function BookPage() {
     const params = new URLSearchParams(window.location.search);
     const fromUrl: Partial<BookingForm> = {};
     const pest = params.get("pest") === "other" ? "other" : matchOption(SERVICES, params.get("pest"));
-    const city = matchOption(OC_CITIES, params.get("city"));
+    const city = matchOption(SERVICE_CITIES, params.get("city"));
     const zip = (params.get("zip") || "").replace(/\D/g, "").slice(0, 5);
     if (pest) fromUrl.pestType = pest;
     if (city) fromUrl.city = city;
@@ -158,8 +164,8 @@ export default function BookPage() {
             Book a Free Pest Inspection
           </h1>
           <p className="mx-auto max-w-2xl text-lg text-white/70">
-            Schedule your free inspection in just a few steps. Same-day appointments
-            available across all of Orange County.
+            Schedule your free inspection in a few steps. Serving Orange County and
+            southeast Los Angeles County. City not listed? Call {SITE_CONFIG.phone}.
           </p>
         </div>
       </section>
@@ -290,10 +296,14 @@ export default function BookPage() {
                       className="w-full rounded-lg border border-border bg-background px-4 py-3 text-sm text-foreground focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20"
                     >
                       <option value="" disabled>Select your city</option>
-                      {OC_CITIES.map((c) => (
-                        <option key={c.slug} value={c.slug}>
-                          {c.name}
-                        </option>
+                      {CITY_GROUPS.map((group) => (
+                        <optgroup key={group.label} label={group.label}>
+                          {group.cities.map((c) => (
+                            <option key={c.slug} value={c.slug}>
+                              {c.name}
+                            </option>
+                          ))}
+                        </optgroup>
                       ))}
                     </select>
                   </div>

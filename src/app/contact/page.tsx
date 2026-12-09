@@ -14,14 +14,14 @@ const contactInfo = [
     label: "Phone",
     value: SITE_CONFIG.phone,
     href: SITE_CONFIG.phoneTel,
-    detail: "Same-day response available",
+    detail: "Call or text, 7 days a week",
   },
   {
     icon: Mail,
     label: "Email",
     value: SITE_CONFIG.email,
     href: `mailto:${SITE_CONFIG.email}`,
-    detail: "We reply within 2 hours",
+    detail: "Yobani reads every message himself",
   },
   {
     icon: Clock,
@@ -32,10 +32,17 @@ const contactInfo = [
   },
   {
     icon: MapPin,
+    label: "Based In",
+    value: SITE_CONFIG.addressLine,
+    href: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(SITE_CONFIG.addressLine)}`,
+    detail: "We come to you. No storefront visits.",
+  },
+  {
+    icon: MapPin,
     label: "Service Area",
-    value: "Orange County, CA",
+    value: "Orange County and southeast Los Angeles County",
     href: "/areas-we-serve",
-    detail: "All 34 cities served",
+    detail: "Every Orange County city plus Long Beach to Diamond Bar",
   },
 ];
 
@@ -91,8 +98,8 @@ export default function ContactPage() {
             Contact Us
           </h1>
           <p className="mx-auto max-w-2xl text-lg text-white/70">
-            Have a pest problem? Get in touch and we&apos;ll get back to you fast.
-            Free quotes and same-day service available.
+            Have a pest problem? Get in touch and Yobani will get back to you.
+            Free inspections, 7 days a week.
           </p>
         </div>
       </section>
@@ -321,13 +328,13 @@ export default function ContactPage() {
               Our Service Area
             </h2>
             <p className="mx-auto max-w-2xl text-lg text-muted">
-              We serve all of Orange County, CA. Here&apos;s where you can find us.
+              Based in Anaheim, serving Orange County and southeast Los Angeles County.
             </p>
           </div>
           <div className="overflow-hidden rounded-2xl border border-border">
             <iframe
-              title="Yogi's Pest Control Service Area — Orange County, CA"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d213747.3732025991!2d-118.0019!3d33.7175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80dc925c54d5f7cf%3A0xdea6c3618ff0d607!2sOrange%20County%2C%20CA!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+              title={`Yogi's Pest Control, ${SITE_CONFIG.addressLine}`}
+              src={`https://www.google.com/maps?q=${encodeURIComponent(SITE_CONFIG.addressLine)}&z=10&output=embed`}
               width="100%"
               height="450"
               style={{ border: 0 }}

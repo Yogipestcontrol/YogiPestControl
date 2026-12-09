@@ -9,10 +9,10 @@ import { heroImages } from "@/lib/images";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "About Yogi's Pest Control | Owner Yobani Arreola, Tustin CA",
+  title: "About Yogi's Pest Control | Owner Yobani Arreola, Anaheim CA",
   absoluteTitle: true,
   description:
-    "Owner-operated by Yobani Arreola, a CA Structural Pest Control Board licensed operator (OPR 14866) based in Tustin, serving all of Orange County.",
+    "Owner-operated by Yobani Arreola (CA SPCB OPR 14866, CDFW trapping TP-10962), based in Anaheim, serving Orange County and southeast LA County.",
   path: "/about",
 });
 
@@ -39,19 +39,19 @@ const values = [
     icon: Award,
     title: "Excellence",
     description:
-      "Every job is handled under a California Structural Pest Control Board license (OPR 14866). No call centers, no hand-offs.",
+      "Every job is handled under a California Structural Pest Control Board license (OPR 14866), and wildlife trapping under a California Department of Fish and Wildlife trapping license (TP-10962). No call centers, no hand-offs.",
   },
   {
     icon: Users,
     title: "Community",
     description:
-      "As a locally owned business, we are invested in keeping Orange County homes and businesses pest-free.",
+      "As a locally owned business, we are invested in keeping Orange County and southeast LA County homes and businesses pest-free.",
   },
   {
     icon: MapPin,
     title: "Local Expertise",
     description:
-      "We know Orange County pests inside and out. Our local knowledge means faster, more effective treatments.",
+      "We know Orange County and southeast LA County pests inside and out. Our local knowledge means faster, more effective treatments.",
   },
 ];
 
@@ -73,7 +73,7 @@ export default function AboutPage() {
             About Yogi&apos;s Pest Control
           </h1>
           <p className="mx-auto max-w-2xl text-lg text-white/70">
-            Owner-operated pest control from Tustin. When you call Yogi&apos;s, you
+            Owner-operated pest control from Anaheim. When you call Yogi&apos;s, you
             get Yobani: the licensed operator who does the inspection and the work.
           </p>
         </div>
@@ -94,13 +94,16 @@ export default function AboutPage() {
                 <p>
                   Yogi&apos;s Pest Control is run by {SITE_CONFIG.owner}, a pest
                   control operator licensed by the California Structural Pest Control
-                  Board (license {SITE_CONFIG.license}). Established in {SITE_CONFIG.founded}, the business is based in
-                  Tustin and serves homes and businesses across Orange County.
+                  Board (license {SITE_CONFIG.license}) who also holds a California Department of Fish and
+                  Wildlife trapping license ({SITE_CONFIG.trappingLicense}), which the state requires to trap
+                  raccoons, skunks, opossums and other wildlife for hire. Established in {SITE_CONFIG.founded}, the
+                  business is based at {SITE_CONFIG.addressLine} and serves homes and businesses across Orange
+                  County and selected southeast Los Angeles County cities.
                 </p>
                 <p>
                   Customers deal with Yobani directly, from the first call through the
                   inspection, treatment and follow-up visits. That&apos;s why so many
-                  of our reviews mention him by name: same-day responses, honest
+                  of our reviews mention him by name: quick responses, honest
                   pricing, and work that holds up.
                 </p>
                 <p>
@@ -110,11 +113,12 @@ export default function AboutPage() {
                   problems like skunks under the house.
                 </p>
               </div>
-              <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
+              <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3">
                 {[
                   { stat: `${GOOGLE_PROFILE.rating.toFixed(1)}★`, label: `${GOOGLE_PROFILE.reviewCount} Google reviews` },
                   { stat: SITE_CONFIG.license, label: "CA SPCB license" },
-                  { stat: `Est. ${SITE_CONFIG.founded}`, label: "Based in Tustin" },
+                  { stat: SITE_CONFIG.trappingLicense, label: "CDFW trapping license" },
+                  { stat: `Est. ${SITE_CONFIG.founded}`, label: "Based in Anaheim" },
                   { stat: "7 days", label: "8AM – 8PM" },
                 ].map(({ stat, label }) => (
                   <div key={label} className="rounded-xl border border-border bg-surface p-4 text-center">
@@ -173,12 +177,12 @@ export default function AboutPage() {
             Service Area
           </div>
           <h2 className="mb-4 text-3xl font-bold text-foreground sm:text-4xl">
-            Proudly Serving All of Orange County
+            Serving Orange County and Southeast LA County
           </h2>
           <p className="mb-8 text-lg text-muted">
-            From Anaheim and Irvine to Huntington Beach and Mission Viejo, we provide
-            fast, reliable pest control to every city and community across Orange
-            County, CA. No matter where you are, we are just a call away.
+            From Irvine and Huntington Beach to Mission Viejo, every Orange County city is on
+            our list. In Los Angeles County we serve Long Beach, Lakewood, Cerritos, Downey,
+            Whittier and nearby cities east to Diamond Bar, at the same prices.
           </p>
           <Link
             href="/areas-we-serve"

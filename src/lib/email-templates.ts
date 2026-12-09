@@ -51,7 +51,7 @@ function emailWrapper(content: string) {
                 Yogi's Pest Control
               </p>
               <p style="margin: 0 0 4px; font-size: 12px; color: ${BRAND.muted};">
-                Licensed &amp; Insured &bull; Orange County, CA
+                CA License OPR 14866 &bull; Orange County &amp; LA County, CA
               </p>
               <p style="margin: 0 0 16px; font-size: 12px; color: ${BRAND.muted};">
                 <a href="tel:7143238262" style="color: ${BRAND.muted}; text-decoration: none;">(714) 323-8262</a>
@@ -224,7 +224,7 @@ export function contactConfirmationEmail(data: { name: string }) {
       <tr>
         <td style="padding: 32px;">
           <p style="font-size: 15px; line-height: 1.7; color: ${BRAND.textLight}; margin: 0 0 16px;">
-            A member of our team will get back to you within <strong style="color: ${BRAND.text};">30 minutes</strong> during business hours. We take every inquiry seriously and look forward to helping you.
+            Yobani reads every message himself and will get back to you during business hours, <strong style="color: ${BRAND.text};">7 days a week, 8 AM to 8 PM</strong>. For anything urgent, call (714) 323-8262.
           </p>
 
           <!-- What Happens Next -->
@@ -270,15 +270,15 @@ export function contactConfirmationEmail(data: { name: string }) {
               <tr>
                 <td width="33%" style="text-align: center; padding: 8px;">
                   <p style="margin: 0; font-size: 18px;">&#9989;</p>
-                  <p style="margin: 4px 0 0; font-size: 11px; color: ${BRAND.muted}; font-weight: 600;">Licensed<br/>& Insured</p>
+                  <p style="margin: 4px 0 0; font-size: 11px; color: ${BRAND.muted}; font-weight: 600;">CA License<br/>OPR 14866</p>
                 </td>
                 <td width="33%" style="text-align: center; padding: 8px;">
                   <p style="margin: 0; font-size: 18px;">&#9889;</p>
-                  <p style="margin: 4px 0 0; font-size: 11px; color: ${BRAND.muted}; font-weight: 600;">Same-Day<br/>Service</p>
+                  <p style="margin: 4px 0 0; font-size: 11px; color: ${BRAND.muted}; font-weight: 600;">Open 7 Days<br/>8 AM to 8 PM</p>
                 </td>
                 <td width="33%" style="text-align: center; padding: 8px;">
                   <p style="margin: 0; font-size: 18px;">&#127793;</p>
-                  <p style="margin: 4px 0 0; font-size: 11px; color: ${BRAND.muted}; font-weight: 600;">Eco-Friendly<br/>Options</p>
+                  <p style="margin: 4px 0 0; font-size: 11px; color: ${BRAND.muted}; font-weight: 600;">Owner-<br/>Operated</p>
                 </td>
               </tr>
             </table>
@@ -363,7 +363,7 @@ export function bookingConfirmationEmail(data: {
               <tr>
                 <td width="33%" style="text-align: center; padding: 8px;">
                   <p style="margin: 0; font-size: 18px;">&#9989;</p>
-                  <p style="margin: 4px 0 0; font-size: 11px; color: ${BRAND.muted}; font-weight: 600;">Licensed<br/>& Insured</p>
+                  <p style="margin: 4px 0 0; font-size: 11px; color: ${BRAND.muted}; font-weight: 600;">CA License<br/>OPR 14866</p>
                 </td>
                 <td width="33%" style="text-align: center; padding: 8px;">
                   <p style="margin: 0; font-size: 18px;">&#11088;</p>
@@ -371,7 +371,7 @@ export function bookingConfirmationEmail(data: {
                 </td>
                 <td width="33%" style="text-align: center; padding: 8px;">
                   <p style="margin: 0; font-size: 18px;">&#128170;</p>
-                  <p style="margin: 4px 0 0; font-size: 11px; color: ${BRAND.muted}; font-weight: 600;">Satisfaction<br/>Guaranteed</p>
+                  <p style="margin: 4px 0 0; font-size: 11px; color: ${BRAND.muted}; font-weight: 600;">Owner-<br/>Operated</p>
                 </td>
               </tr>
             </table>

@@ -83,7 +83,7 @@ export const CITY_CONTENT_3: CityContent[] = [
       {
         question: "Do you come to Fountain Valley on weekends?",
         answer:
-          "Yes. We're based in nearby Tustin and open 7 days a week from 8AM to 8PM. Call 714-323-8262 to get on the schedule.",
+          "Yes. We're based in nearby Anaheim and open 7 days a week from 8AM to 8PM. Call 714-323-8262 to get on the schedule.",
       },
     ],
     nearby: ["huntington-beach", "costa-mesa", "westminster", "santa-ana"],
@@ -512,7 +512,7 @@ export const CITY_CONTENT_3: CityContent[] = [
       {
         question: "How quickly can you get to Brea?",
         answer:
-          "We're based in Tustin and open 7 days a week, 8AM to 8PM. Same-day visits to Brea are often possible. Call 714-323-8262 to check availability.",
+          "We're based in nearby Anaheim and open 7 days a week, 8AM to 8PM. Same-day visits to Brea are often possible. Call 714-323-8262 to check availability.",
       },
     ],
     nearby: ["fullerton", "placentia", "la-habra", "yorba-linda"],

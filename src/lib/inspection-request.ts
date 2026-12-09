@@ -1,5 +1,5 @@
 import { bookingLeadEmail, bookingConfirmationEmail } from "@/lib/email-templates";
-import { SERVICES, OC_CITIES, SITE_CONFIG } from "@/lib/constants";
+import { SERVICES, SERVICE_CITIES, SITE_CONFIG } from "@/lib/constants";
 import {
   checkSpam,
   escapeFields,
@@ -33,7 +33,8 @@ export const OTHER_PEST_NAME = "Other / Not sure";
 
 /** Human-readable pest/service names accepted by the agent APIs (plus OTHER_PEST_NAME). */
 export const PEST_NAMES: string[] = [...SERVICES.map((s) => s.name), OTHER_PEST_NAME];
-export const CITY_NAMES: string[] = OC_CITIES.map((c) => c.name);
+/** Every city we serve (Orange County, then southeast Los Angeles County). */
+export const CITY_NAMES: string[] = SERVICE_CITIES.map((c) => c.name);
 
 export const MAX_LENGTHS = {
   name: 100,
@@ -128,8 +129,12 @@ const PEST_ALIASES: Record<string, string> = {
   "bed bug": "bed-bug-treatment", "bed bugs": "bed-bug-treatment", bedbugs: "bed-bug-treatment",
   gopher: "gopher-control", gophers: "gopher-control",
   skunk: "wildlife-trapping", skunks: "wildlife-trapping", raccoon: "wildlife-trapping", raccoons: "wildlife-trapping",
-  opossum: "wildlife-trapping", opossums: "wildlife-trapping", possum: "wildlife-trapping", squirrels: "wildlife-trapping",
-  wildlife: "wildlife-trapping", exclusion: "exclusion-repairs", "attic cleanout": "attic-cleanout",
+  opossum: "wildlife-trapping", opossums: "wildlife-trapping", possum: "wildlife-trapping", possums: "wildlife-trapping",
+  squirrel: "wildlife-trapping", squirrels: "wildlife-trapping", "wildlife removal": "wildlife-trapping",
+  wildlife: "wildlife-trapping", exclusion: "exclusion-repairs", "rodent exclusion": "exclusion-repairs",
+  "rodent proofing": "exclusion-repairs", "seal entry points": "exclusion-repairs", sealing: "exclusion-repairs",
+  "attic cleanout": "attic-cleanout", "attic cleanup": "attic-cleanout", "attic insulation": "attic-cleanout",
+  "insulation replacement": "attic-cleanout", insulation: "attic-cleanout",
   "dead animal": "dead-animal-removal", commercial: "commercial-pest-control",
 };
 
@@ -152,7 +157,7 @@ export function normalizeCity(value: unknown): { slug: string; name: string } | 
   const raw = str(value).replace(/,?\s*(ca|california)\.?$/i, "").trim();
   if (!raw) return null;
   const k = key(raw);
-  const match = OC_CITIES.find((c) => key(c.slug) === k || key(c.name) === k);
+  const match = SERVICE_CITIES.find((c) => key(c.slug) === k || key(c.name) === k);
   return match ? { slug: match.slug, name: match.name } : null;
 }
 
@@ -165,7 +170,7 @@ export function normalizeTimeSlot(value: unknown): string | null {
   return TIME_SLOTS.find((slot) => squash(slot) === k) ?? null;
 }
 
-/** Today's date in Orange County as YYYY-MM-DD. */
+/** Today's date in California (Pacific time) as YYYY-MM-DD. */
 export function todayPacific(now = new Date()): string {
   return now.toLocaleDateString("en-CA", { timeZone: "America/Los_Angeles" });
 }
@@ -268,14 +273,14 @@ export function validateInspection(
   if (!city && agent) {
     return {
       ok: false,
-      error: `city must be one of the Orange County cities we serve: ${CITY_NAMES.join(", ")}. If the customer is elsewhere in Orange County, ask them to call ${SITE_CONFIG.phone}.`,
+      error: `city must be one of the cities we serve in Orange County or southeast Los Angeles County: ${CITY_NAMES.join(", ")}. If the customer's city is not on this list, do not pick a nearby city: ask them to call ${SITE_CONFIG.phone} to check coverage.`,
     };
   }
 
   const date = normalizeDate(values.date);
   if (!date) return { ok: false, error: "date must be a calendar date in YYYY-MM-DD format, e.g. 2026-10-25." };
   const today = todayPacific(now);
-  if (date < today) return { ok: false, error: `date can't be in the past (today is ${today} in Orange County).` };
+  if (date < today) return { ok: false, error: `date can't be in the past (today is ${today} Pacific time).` };
   if (date > addDays(today, 365)) return { ok: false, error: "date must be within the next 12 months." };
 
   const time = normalizeTimeSlot(values.time);

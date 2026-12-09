@@ -10,9 +10,9 @@ import { blogImages } from "@/lib/blog-images";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Pest Control Blog: Tips & Guides for Orange County",
+  title: "Pest Control Blog: Tips & Guides for Orange County & LA County",
   description:
-    "Pest identification guides, seasonal advice and cost breakdowns for Orange County homeowners, from licensed operator Yobani Arreola.",
+    "Pest identification guides, seasonal advice and cost breakdowns for Orange County and LA County homeowners, from licensed operator Yobani Arreola.",
   path: "/blog",
 });
 
@@ -44,7 +44,7 @@ export default function BlogPage() {
           <AnimateIn delay={0.5}>
             <p className="mx-auto mt-6 max-w-2xl text-lg text-white/80">
               Expert tips, identification guides, and seasonal advice to keep your
-              Orange County home pest-free.
+              Orange County or LA County home pest-free.
             </p>
           </AnimateIn>
         </div>

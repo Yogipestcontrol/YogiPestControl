@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "Pest Control FAQ",
   description:
-    "Answers to common pest control questions: pricing, prep, safety around kids and pets, how treatments work, and what to expect. Serving Orange County.",
+    "Answers to common pest control questions: pricing, prep, safety around kids and pets, how treatments work, and what to expect. Serving Orange County and LA County.",
   path: "/faq",
 });
 
@@ -30,17 +30,17 @@ const faqCategories: FAQCategory[] = [
       {
         question: "What areas do you serve?",
         answer:
-          "We serve all 34 cities across Orange County, CA, including Anaheim, Irvine, Huntington Beach, Santa Ana, Costa Mesa, Fullerton, Orange, Garden Grove, Mission Viejo, Newport Beach, and more.",
+          "Every city in Orange County, plus selected southeast Los Angeles County cities: Long Beach, Lakewood, Cerritos, Whittier, Norwalk, Downey, La Mirada, Bellflower, Hawaiian Gardens, Signal Hill, Artesia, Paramount, Pico Rivera, Santa Fe Springs, La Puente, Hacienda Heights, Rowland Heights, Diamond Bar, Walnut and La Habra Heights. We're based in Anaheim. If your city isn't listed, call 714-323-8262 to check.",
       },
       {
-        question: "Are you licensed and insured?",
+        question: "Are you licensed?",
         answer:
-          "Yes, Yogi's Pest Control is fully licensed by the State of California and carries comprehensive liability insurance. All of our technicians are trained and certified pest management professionals.",
+          "Yes. Owner Yobani Arreola holds a California Structural Pest Control Board operator license (OPR 14866) and a California Department of Fish and Wildlife trapping license (TP-10962), which the state requires to trap raccoons, skunks, opossums and other wildlife for hire. He does every inspection and job himself. You can look up the operator license at pestboard.ca.gov.",
       },
       {
         question: "Do you offer emergency pest control services?",
         answer:
-          "Yes, we offer same-day and emergency services for urgent pest situations. Call us at 714-323-8262 and we will dispatch a technician as quickly as possible.",
+          "For urgent problems like an animal in the living space or a bee swarm, call 714-323-8262. We're open 7 days a week, 8 AM to 8 PM, and Yobani will tell you the soonest time he can be there.",
       },
       {
         question: "Are your treatments safe around kids and pets?",
@@ -70,7 +70,7 @@ const faqCategories: FAQCategory[] = [
       {
         question: "Do you handle commercial pest control?",
         answer:
-          "Yes, we provide commercial pest control services for restaurants, offices, warehouses, retail stores, and other businesses throughout Orange County.",
+          "Yes, we provide commercial pest control services for restaurants, offices, warehouses, retail stores, and other businesses throughout Orange County and our southeast Los Angeles County cities.",
       },
       {
         question: "Can you remove bee hives without killing the bees?",
@@ -100,7 +100,52 @@ const faqCategories: FAQCategory[] = [
       {
         question: "Do you offer any guarantees?",
         answer:
-          "Yes, we back all of our work with a 100% satisfaction guarantee. If pests return between scheduled treatments, we will come back and re-treat at no additional cost.",
+          "Exclusion work (sealing the openings rodents use to get in) carries a one-year warranty. If rodents get back in through an opening we sealed, call and we'll come back and look at it. For other treatments, Yobani explains at the inspection what to expect and when a follow-up visit makes sense.",
+      },
+      {
+        question: "Are prices the same in Los Angeles County?",
+        answer:
+          "Yes. The ranges on our pricing guide apply in Orange County and in the southeast Los Angeles County cities we serve. The exact price comes after the free inspection.",
+      },
+    ],
+  },
+  {
+    category: "Rodents & Wildlife",
+    faqs: [
+      {
+        question: "What's the noise in my attic at night?",
+        answer:
+          "Scratching and scurrying at night is most often roof rats. Heavy thumps at dusk or late at night point to a raccoon, and daytime running is more often squirrels. A free inspection confirms what it is and where it's getting in.",
+      },
+      {
+        question: "What is rodent exclusion and why do I need it if I'm trapping?",
+        answer:
+          "Trapping removes the rodents inside. Exclusion seals the gaps they use to get in, with steel mesh, hardware cloth or sheet metal, so new ones can't replace them. Without sealing, trapping usually has to be repeated. Exclusion work carries a one-year warranty.",
+      },
+      {
+        question: "Do you send photos of what you found?",
+        answer:
+          "Yes. For rodent, wildlife and attic work, the estimate includes a photo of each entry point or problem area, so you can see what you're paying to fix.",
+      },
+      {
+        question: "Do you use rat poison?",
+        answer:
+          "We rely on traps and sealing entry points. California has banned most uses of second-generation rat poisons and restricted others, and poison alone leaves rats dying in walls and attics. Where an exterior bait station makes sense, it's tamper-resistant.",
+      },
+      {
+        question: "Can you relocate a raccoon, skunk or opossum?",
+        answer:
+          "No. California law does not allow trapped raccoons, skunks or opossums to be relocated. Yobani holds a CDFW trapping license (TP-10962), removes the animal humanely, checks for young, and then seals the opening so another one can't move in.",
+      },
+      {
+        question: "Do you clean out attics and replace insulation after rats?",
+        answer:
+          "Yes. Attic cleanout covers removing droppings and nesting, sanitizing, and replacing contaminated insulation. Each part is quoted separately after the free inspection. Typical attic cleanouts run $500 to $3,000 or more depending on attic size and contamination.",
+      },
+      {
+        question: "Is it safe to clean up rodent droppings myself?",
+        answer:
+          "For a small spot, the CDC advises airing out the space, wearing gloves, soaking droppings with disinfectant or 1 part bleach to 9 parts water, and wiping them up with paper towels. Don't sweep or vacuum them. For a contaminated attic, have it professionally cleaned.",
       },
     ],
   },
@@ -221,7 +266,7 @@ export default function FAQPage() {
           </h2>
           <p className="mb-8 text-lg text-muted">
             Our team is happy to answer any questions you have about pest control
-            in Orange County. Reach out anytime.
+            in Orange County and southeast Los Angeles County. Reach out anytime.
           </p>
           <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
             <Link

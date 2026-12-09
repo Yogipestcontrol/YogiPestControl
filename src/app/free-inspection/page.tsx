@@ -2,23 +2,23 @@ import Image from "next/image";
 import { Phone, CheckCircle, Shield, Clock, Leaf, Star } from "lucide-react";
 import { GuaranteeBadges } from "@/components/GuaranteeBadges";
 import { FreeInspectionForm } from "@/components/FreeInspectionForm";
-import { SITE_CONFIG } from "@/lib/constants";
+import { SITE_CONFIG, SERVICE_CITIES } from "@/lib/constants";
 import { GOOGLE_PROFILE } from "@/data/reviews";
 import { heroImages } from "@/lib/images";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Free Pest Inspection in Orange County",
+  title: "Free Pest Inspection in Orange County & LA County",
   description:
-    "Get a free, no-obligation pest inspection and exact quote from a licensed Orange County operator. Same-day service often available. Call 714-323-8262.",
+    "Free, no-obligation pest inspection and exact quote from a licensed owner-operator serving Orange County and southeast LA County. Call 714-323-8262.",
   path: "/free-inspection",
 });
 
 const trustPoints = [
-  { icon: Clock, text: "Same-Day Service Available" },
+  { icon: Clock, text: "Open 7 Days, 8 AM to 8 PM" },
   { icon: Shield, text: `CA Licensed Operator (${SITE_CONFIG.license})` },
   { icon: Leaf, text: "EPA-Registered Products, Applied Per Label" },
-  { icon: CheckCircle, text: "100% Satisfaction Guarantee" },
+  { icon: CheckCircle, text: "1-Year Warranty on Sealing Work" },
   { icon: Star, text: `${GOOGLE_PROFILE.rating.toFixed(1)} Stars on Google (${GOOGLE_PROFILE.reviewCount} reviews)` },
 ];
 
@@ -48,9 +48,10 @@ export default function FreeInspectionPage() {
                 <span className="text-accent">100% Free</span> Pest Inspection
               </h1>
               <p className="mb-8 max-w-lg text-lg leading-relaxed text-white/70">
-                Owner-operated, licensed pest control based in Tustin. We&apos;ll
-                inspect your property, identify the problem, and give you an exact
-                quote — all at no cost and with no obligation.
+                Owner-operated, licensed pest control based in Anaheim, serving Orange
+                County and southeast Los Angeles County. We&apos;ll inspect your property,
+                identify the problem, and give you an exact quote, at no cost and with no
+                obligation.
               </p>
 
               {/* Trust Points */}
@@ -118,8 +119,8 @@ export default function FreeInspectionPage() {
             <div className="grid gap-6 sm:grid-cols-3">
               {[
                 { stat: SITE_CONFIG.license, label: "CA SPCB License" },
-                { stat: "34", label: "OC Cities Served" },
-                { stat: "Same Day", label: "Response Time" },
+                { stat: String(SERVICE_CITIES.length), label: "Cities in OC & LA County" },
+                { stat: "7 Days", label: "8 AM to 8 PM" },
               ].map(({ stat, label }) => (
                 <div key={label}>
                   <div className="text-2xl font-extrabold text-primary">{stat}</div>

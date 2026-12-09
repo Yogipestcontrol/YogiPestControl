@@ -145,12 +145,12 @@ export function bookHref(opts: { pest?: string | null; city?: string | null } = 
   return query ? `/book?${query}` : "/book";
 }
 
+// Only confirmed facts: no response-time promises, satisfaction guarantees or insurance claims.
 export const GUARANTEE_BADGES = [
-  { label: "Same-Day Response", icon: "clock" },
-  { label: "100% Satisfaction Guarantee", icon: "check-circle" },
-  { label: "EPA-Registered Products", icon: "leaf" },
-  { label: "CA Licensed OPR 14866", icon: "shield-check" },
-  { label: "CDFW Trapping License TP-10962", icon: "shield-check" },
   { label: "Owner-Operated", icon: "heart" },
   { label: "Free Inspections", icon: "search" },
+  { label: "1-Year Warranty on Sealing Work", icon: "check-circle" },
+  { label: "CA Licensed OPR 14866", icon: "shield-check" },
+  { label: "CDFW Trapping License TP-10962", icon: "shield-check" },
+  { label: "Open 7 Days, 8 AM to 8 PM", icon: "clock" },
 ] as const;

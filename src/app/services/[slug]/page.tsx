@@ -6,9 +6,9 @@ import { Phone, ArrowRight, CheckCircle, AlertTriangle, Wrench, ShieldCheck } fr
 import { servicesData } from "@/data/services";
 import { CTABanner } from "@/components/CTABanner";
 import { GuaranteeBadges } from "@/components/GuaranteeBadges";
-import { SITE_CONFIG, SERVICES } from "@/lib/constants";
+import { SITE_CONFIG, SERVICES, bookHref } from "@/lib/constants";
 import { serviceHeroImages } from "@/lib/images";
-import { pageMeta, breadcrumbJsonLd, BUSINESS_ID } from "@/lib/seo";
+import { pageMeta, breadcrumbJsonLd, BUSINESS_ID, SERVED_COUNTIES, serviceId } from "@/lib/seo";
 import { getServiceContent } from "@/data/service-content";
 import { cityServicePagesForService } from "@/data/city-services";
 import { ContentSections, FAQList, LinkGrid, PriceTable, faqJsonLd } from "@/components/ContentBlocks";
@@ -48,6 +48,7 @@ export default async function ServicePage({
 
   const relatedServices = SERVICES.filter((s) => s.slug !== service.slug).slice(0, 4);
   const extra = getServiceContent(slug);
+  const book = bookHref({ pest: service.slug });
   const allFaqs = [...service.faqs, ...(extra?.extraFaqs ?? [])];
   const cityGuides = cityServicePagesForService(slug).map((p) => ({
     href: `/areas-we-serve/${p.citySlug}/${p.serviceSlug}`,
@@ -65,7 +66,7 @@ export default async function ServicePage({
         {serviceHeroImages[service.slug] && (
           <Image
             src={serviceHeroImages[service.slug]}
-            alt={`${service.name} in Orange County`}
+            alt={`${service.name} in Orange and Los Angeles Counties`}
             fill
             className="object-cover opacity-40"
             priority
@@ -87,7 +88,7 @@ export default async function ServicePage({
           <p className="mb-8 max-w-2xl text-lg text-white/70">{service.heroSubtext}</p>
           <div className="flex flex-col gap-4 sm:flex-row">
             <Link
-              href="/book"
+              href={book}
               className="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-8 py-4 text-base font-semibold text-primary-dark transition-all hover:bg-accent-light hover:shadow-lg"
             >
               Book Free Inspection <ArrowRight className="h-5 w-5" />
@@ -117,7 +118,7 @@ export default async function ServicePage({
               </div>
 
               {extra && <ContentSections sections={extra.sections} />}
-              {extra && <PriceTable rows={extra.pricing} heading={`${service.name} Cost in Orange County`} />}
+              {extra && <PriceTable rows={extra.pricing} heading={`${service.name} Cost in Orange County and LA County`} />}
 
               {/* Signs */}
               <div className="mb-12">
@@ -194,10 +195,10 @@ export default async function ServicePage({
               <div className="sticky top-32 space-y-6">
                 <div className="rounded-xl border border-border bg-surface p-6">
                   <h3 className="mb-2 text-lg font-bold text-foreground">Get a Free Quote</h3>
-                  <p className="mb-4 text-sm text-muted">Same-day service available</p>
+                  <p className="mb-4 text-sm text-muted">Free inspection. Open 7 days, 8 AM to 8 PM.</p>
                   <div className="flex flex-col gap-3">
                     <Link
-                      href="/book"
+                      href={book}
                       className="rounded-lg bg-accent px-6 py-3 text-center text-sm font-semibold text-primary-dark transition-all hover:bg-accent-light"
                     >
                       Book Free Inspection
@@ -248,7 +249,8 @@ export default async function ServicePage({
 
       <CTABanner
         headline={`Need ${service.name}?`}
-        subtext="Schedule your free inspection today. We'll create a custom treatment plan for your property."
+        subtext="Schedule your free inspection. Serving Orange County and southeast Los Angeles County."
+        bookHref={book}
       />
 
       {/* JSON-LD Schema */}
@@ -262,14 +264,13 @@ export default async function ServicePage({
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Service",
+            "@id": serviceId(service.slug),
             name: service.name,
+            serviceType: service.name,
             description: service.metaDescription,
             url: `${SITE_CONFIG.url}/services/${service.slug}`,
             provider: { "@id": BUSINESS_ID },
-            areaServed: {
-              "@type": "County",
-              name: "Orange County, CA",
-            },
+            areaServed: SERVED_COUNTIES,
           }),
         }}
       />

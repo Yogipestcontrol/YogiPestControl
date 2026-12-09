@@ -8,9 +8,9 @@ import { servicePestImages } from "@/lib/pest-images";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Pest Control Services in Orange County, CA",
+  title: "Pest Control Services in Orange County & LA County, CA",
   description:
-    "Pest control services for Orange County homes and businesses: rodents, ants, roaches, bed bugs, bees, mosquitoes, wildlife and exclusion repairs.",
+    "Pest control for Orange County and southeast LA County homes and businesses: rodents, exclusion, attic cleanouts, wildlife, ants, roaches, bed bugs and more.",
   path: "/services",
 });
 
@@ -33,7 +33,7 @@ export default function ServicesPage() {
           </h1>
           <p className="mx-auto max-w-2xl text-lg text-white/70">
             From rodents to wildlife, we provide comprehensive pest management solutions
-            for homes and businesses throughout Orange County, CA.
+            for homes and businesses in Orange County and southeast Los Angeles County, CA.
           </p>
         </div>
       </section>

@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import { pestsData } from "@/data/pests";
 import { CTABanner } from "@/components/CTABanner";
-import { SITE_CONFIG, SERVICES } from "@/lib/constants";
+import { SITE_CONFIG, SERVICES, bookHref } from "@/lib/constants";
 import { heroImages } from "@/lib/images";
 import { pestImages } from "@/lib/pest-images";
 import { pageMeta, breadcrumbJsonLd, BUSINESS_ID, DEFAULT_OG_IMAGE } from "@/lib/seo";
@@ -94,7 +94,7 @@ export default async function PestPage({
           </p>
           <div className="flex flex-col gap-4 sm:flex-row">
             <Link
-              href="/book"
+              href={bookHref({ pest: pest.relatedServiceSlug })}
               className="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-8 py-4 text-base font-semibold text-primary-dark transition-all hover:bg-accent-light hover:shadow-lg"
             >
               Book Free Inspection <ArrowRight className="h-5 w-5" />
@@ -218,12 +218,12 @@ export default async function PestPage({
                     Get a Free Quote
                   </h3>
                   <p className="mb-4 text-sm text-muted">
-                    Same-day service available for {pest.commonName.toLowerCase()}{" "}
-                    removal.
+                    Free inspection for {pest.commonName.toLowerCase()}, 7 days a week,
+                    8 AM to 8 PM.
                   </p>
                   <div className="flex flex-col gap-3">
                     <Link
-                      href="/book"
+                      href={bookHref({ pest: pest.relatedServiceSlug })}
                       className="rounded-lg bg-accent px-6 py-3 text-center text-sm font-semibold text-primary-dark transition-all hover:bg-accent-light"
                     >
                       Book Free Inspection
@@ -306,6 +306,7 @@ export default async function PestPage({
       <CTABanner
         headline={`Need ${pest.commonName} Removed?`}
         subtext="Schedule your free inspection today. We'll create a custom treatment plan for your property."
+        bookHref={bookHref({ pest: pest.relatedServiceSlug })}
       />
 
       {/* JSON-LD Article Schema */}

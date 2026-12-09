@@ -172,7 +172,7 @@ export const CITY_CONTENT: CityContent[] = [
       {
         question: "How soon can you come out to Garden Grove?",
         answer:
-          "We're based in nearby Tustin and open 7 days a week, 8AM to 8PM. Same-day visits are often available in Garden Grove. Call 714-323-8262 to check today's schedule.",
+          "We're based in nearby Anaheim and open 7 days a week, 8AM to 8PM. Same-day visits are often available in Garden Grove. Call 714-323-8262 to check today's schedule.",
       },
       {
         question: "Do rats in my Garden Grove fruit trees mean they're in the attic too?",
@@ -264,7 +264,7 @@ export const CITY_CONTENT: CityContent[] = [
       {
         question: "Can you get to my home in Orange the same day?",
         answer:
-          "Often, yes. Orange is right next to our Tustin base, and we're open 7 days a week from 8AM to 8PM. Call 714-323-8262 and we'll give you the earliest time we can be there.",
+          "Often, yes. Orange borders Anaheim, where we're based, and we're open 7 days a week from 8AM to 8PM. Call 714-323-8262 and we'll give you the earliest time we can be there.",
       },
     ],
     nearby: ["tustin", "santa-ana", "anaheim", "villa-park"],
@@ -692,15 +692,15 @@ export const CITY_CONTENT: CityContent[] = [
     slug: "tustin",
     metaTitle: "Tustin Pest Control: Local Rodent & Ant Service",
     metaDescription:
-      "Tustin is home base for Yogi's Pest Control. Fast local service for roof rats, ants and skunks under houses in Old Town and Tustin Ranch. 714-323-8262.",
+      "Tustin pest control for roof rats, ants and skunks under houses in Old Town, Tustin Ranch and Tustin Legacy. Owner-operated, free inspection. 714-323-8262.",
     heroSubtext:
-      "Yogi's Pest Control is based right here in Tustin, so we're usually just minutes from your door. Owner Yobani Arreola handles rats, ants and wildlife across the city.",
+      "Owner Yobani Arreola handles rats, ants and wildlife across Tustin, from the citrus-era streets of Old Town to the newer tracts of Tustin Legacy.",
     sections: [
       {
-        heading: "Your Local Tustin Pest Control Company",
+        heading: "Owner-Operated Pest Control in Tustin",
         body: [
-          "Tustin is where we're based, which means shorter drive times and easier same-day appointments for neighbors in Old Town, Tustin Meadows, Tustin Ranch and Tustin Legacy. We're open 7 days a week from 8AM to 8PM. Yobani does the inspections himself, so the person who quotes your job is the one who does the work.",
-          "Being local also makes follow-up easy. Rodent work almost always takes a few return visits to check traps, and those are simple to schedule when we're only a few miles away. If something new shows up between visits, like fresh droppings or a smell under the house, call and we'll come take a look. We serve all of Orange County, but Tustin is our home base, and we know the area's older streets, newer tracts and canyon edges well.",
+          "We work in Old Town, Tustin Meadows, Tustin Ranch and Tustin Legacy, 7 days a week from 8AM to 8PM. Yobani does the inspections himself, so the person who quotes your job is the one who does the work.",
+          "Rodent work almost always takes a few return visits to check traps, and we schedule those with you at the first visit. If something new shows up between visits, like fresh droppings or a smell under the house, call and we'll come take a look. We know Tustin's older streets, newer tracts and canyon edges well.",
         ],
         link: { href: "/about", label: "About Yogi's Pest Control" },
       },
@@ -744,9 +744,9 @@ export const CITY_CONTENT: CityContent[] = [
     ],
     extraFaqs: [
       {
-        question: "How fast can you get to my home in Tustin?",
+        question: "When can you come out to Tustin?",
         answer:
-          "Tustin is our home base, so same-day visits are often possible. We're open 7 days a week, 8AM to 8PM. Call 714-323-8262 and we'll tell you the earliest time we can come.",
+          "We're based in Anaheim, a short drive away, and open 7 days a week, 8AM to 8PM. Call 714-323-8262 and we'll tell you the earliest time we can come.",
       },
       {
         question: "What should I do if I smell a skunk under my house?",

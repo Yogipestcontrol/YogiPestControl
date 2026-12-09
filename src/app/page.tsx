@@ -11,10 +11,10 @@ import { GOOGLE_PROFILE, GOOGLE_REVIEWS, HOMEADVISOR_PROFILE, TOTAL_REVIEWS } fr
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Pest Control in Orange County, CA | Yogi's Pest Control",
+  title: "Pest Control in Orange County & LA County, CA | Yogi's Pest Control",
   absoluteTitle: true,
   description:
-    "Licensed, owner-operated pest control in Orange County, based in Tustin. Rodents, ants, roaches, bees, mosquitoes & wildlife. 5.0 on Google. Call 714-323-8262.",
+    "Owner-operated pest control in Orange County and southeast LA County, based in Anaheim. Rats, attic cleanouts, wildlife, ants and more. 5.0 on Google.",
   path: "/",
   languages: { "en-US": "/", "es-US": "/es", "x-default": "/" },
 });
@@ -24,14 +24,14 @@ const wallReviews = GOOGLE_REVIEWS.filter((r) => r.text.length < 260);
 
 const FAQS = [
   {
-    question: "How much does pest control cost in Orange County?",
+    question: "How much does pest control cost in Orange County and LA County?",
     answer:
-      "A one-time treatment in Orange County typically runs $150 to $300 depending on the pest and the size of the property. Recurring plans typically run $100 to $200 per visit. Inspections are free, so you get an exact quote before any work starts.",
+      "A one-time treatment typically runs $150 to $300 depending on the pest and the size of the property, and the same ranges apply in Orange County and Los Angeles County. Rodent trapping usually runs $200 to $500 and sealing entry points $300 to $1,500 or more. Recurring plans typically run $100 to $200 per visit. Inspections are free, so you get an exact quote before any work starts.",
   },
   {
     question: "Do you offer same-day service?",
     answer:
-      "Often, yes. We're based in Tustin and work 7 days a week, 8 AM to 8 PM, so same-day visits are usually possible across Orange County. For rodents, bees or wasps, call (714) 323-8262 and we'll tell you the soonest time we can be there.",
+      "Sometimes. We're based in Anaheim and work 7 days a week, 8 AM to 8 PM, and Yobani fits urgent jobs in when the schedule allows. For rodents, wildlife, bees or wasps, call (714) 323-8262 and he'll tell you the soonest time he can be there.",
   },
   {
     question: "Are your treatments safe around kids and pets?",
@@ -41,7 +41,7 @@ const FAQS = [
   {
     question: "What areas do you serve?",
     answer:
-      "All 34 cities in Orange County, from our base in Tustin. We work most often in Irvine, Costa Mesa, Newport Beach, Santa Ana, Orange, Garden Grove, Anaheim, Fullerton, Buena Park, Stanton and Huntington Beach, for homes and businesses.",
+      "Every city in Orange County, plus selected southeast Los Angeles County cities: Long Beach, Lakewood, Cerritos, Whittier, Norwalk, Downey, La Mirada, Bellflower, Hawaiian Gardens, Signal Hill, Artesia, Paramount, Pico Rivera, Santa Fe Springs, La Puente, Hacienda Heights, Rowland Heights, Diamond Bar, Walnut and La Habra Heights. We're based in Anaheim. If your city isn't listed, call (714) 323-8262 to check.",
   },
   {
     question: "What pests do you handle?",
@@ -50,7 +50,7 @@ const FAQS = [
   },
   {
     question: "Is Yogi's Pest Control licensed?",
-    answer: `Yes. Owner Yobani Arreola is licensed by the California Structural Pest Control Board (operator license ${SITE_CONFIG.license}). You can verify any license at pestboard.ca.gov.`,
+    answer: `Yes. Owner Yobani Arreola is licensed by the California Structural Pest Control Board (operator license ${SITE_CONFIG.license}) and holds a California Department of Fish and Wildlife trapping license (${SITE_CONFIG.trappingLicense}), which the state requires to trap raccoons, skunks and opossums for hire. You can verify the operator license at pestboard.ca.gov.`,
   },
 ];
 

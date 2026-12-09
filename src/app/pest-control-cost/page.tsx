@@ -8,9 +8,9 @@ import { heroImages } from "@/lib/images";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "How Much Does Pest Control Cost in Orange County? (2026)",
+  title: "How Much Does Pest Control Cost in Orange County & LA County? (2026)",
   description:
-    "2026 pest control prices in Orange County: rodents, ants, roaches, bed bugs, bees, mosquitoes and more, one-time vs. recurring. Free inspections.",
+    "2026 pest control prices in Orange County and LA County: rodents, exclusion, attic cleanout, wildlife, ants, roaches and more. Free inspections.",
   path: "/pest-control-cost",
 });
 
@@ -68,7 +68,7 @@ const costFaqs = [
   {
     question: "Is a recurring pest control plan worth the cost?",
     answer:
-      "Yes, for most homeowners. Recurring plans are more cost-effective per visit and provide continuous protection. They are especially valuable in Orange County where year-round warm weather keeps pests active.",
+      "Yes, for most homeowners. Recurring plans are more cost-effective per visit and provide continuous protection. They are especially valuable in Orange County and Los Angeles County, where year-round warm weather keeps pests active.",
   },
   {
     question: "Why do bed bug treatments cost more than other services?",
@@ -120,7 +120,7 @@ export default function PestControlCostPage() {
         <div className="absolute inset-0 bg-gradient-to-r from-primary/80 via-primary/65 to-primary/50" />
         <div className="relative mx-auto max-w-7xl px-4 pb-24 pt-16 text-center sm:pb-32 sm:pt-20">
           <h1 className="mb-4 text-4xl font-extrabold text-white sm:text-5xl">
-            How Much Does Pest Control Cost in Orange County?
+            How Much Does Pest Control Cost in Orange County and LA County?
           </h1>
           <p className="mx-auto max-w-2xl text-lg text-white/70">
             Transparent pricing with no hidden fees. Get a clear picture of pest
@@ -177,8 +177,9 @@ export default function PestControlCostPage() {
             </table>
           </div>
           <p className="mt-4 text-center text-xs text-muted">
-            * Prices are estimates for Orange County, CA. Your exact cost depends
-            on a free on-site inspection. Prices subject to change.
+            * Prices are estimates for Orange County and the southeast Los Angeles County
+            cities we serve (same ranges in both counties). Your exact cost depends on a
+            free on-site inspection. Prices subject to change.
           </p>
         </div>
       </section>

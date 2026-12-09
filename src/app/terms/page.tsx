@@ -27,7 +27,7 @@ export default function TermsPage() {
       <h2>Prices and information</h2>
       <p>
         Prices on this site, including our <Link href="/pest-control-cost">pricing guide</Link>, are
-        general estimates for Orange County. Your actual price depends on the inspection, the pest,
+        general estimates for Orange County and the Los Angeles County cities we serve. Your actual price depends on the inspection, the pest,
         the size of the property and the treatment needed, and is confirmed before work begins.
         Articles and pest guides are general information, not a substitute for an on-site inspection.
       </p>

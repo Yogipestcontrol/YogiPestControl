@@ -6,10 +6,10 @@ import { SITE_CONFIG } from "@/lib/constants";
 import { heroImages } from "@/lib/images";
 
 export const metadata = pageMeta({
-  title: "Control de Plagas en Orange County, CA | Yogi's Pest Control",
+  title: "Control de Plagas en Orange County y Los Angeles County | Yogi's Pest Control",
   absoluteTitle: true,
   description:
-    "Control de plagas con licencia en Orange County, con base en Tustin. Ratas, hormigas, cucarachas, chinches, abejas y fauna silvestre. Llame al 714-323-8262.",
+    "Control de plagas con licencia en Orange County y el sureste de Los Angeles County, con base en Anaheim. Ratas, áticos, fauna silvestre y más. 714-323-8262.",
   path: "/es",
   locale: "es_US",
   languages: { "en-US": "/", "es-US": "/es", "x-default": "/" },
@@ -24,8 +24,9 @@ const services = [
   { name: "Control de Mosquitos", desc: "Tratamiento de jardín y exteriores", slug: "mosquito-control" },
   { name: "Control de Arañas", desc: "Arañas comunes y venenosas", slug: "spider-control" },
   { name: "Chinches de Cama", desc: "Tratamiento de chinches de cama", slug: "bed-bug-treatment" },
-  { name: "Trampeo de Vida Silvestre", desc: "Mapaches, zarigüeyas, ardillas", slug: "wildlife-trapping" },
-  { name: "Limpieza de Ático", desc: "Limpieza y desinfección de áticos", slug: "attic-cleanout" },
+  { name: "Trampeo de Vida Silvestre", desc: "Mapaches, zarigüeyas, zorrillos y ardillas", slug: "wildlife-trapping" },
+  { name: "Limpieza de Ático", desc: "Limpieza, desinfección y reemplazo de aislamiento", slug: "attic-cleanout" },
+  { name: "Sellado de Entradas", desc: "Sellamos por donde entran las ratas, con garantía de un año", slug: "exclusion-repairs" },
 ];
 
 export default function SpanishPage() {
@@ -44,15 +45,16 @@ export default function SpanishPage() {
         <div className="relative mx-auto max-w-7xl px-4 pb-24 pt-16 text-center sm:pb-32 sm:pt-24">
           <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-accent/20 px-4 py-1.5 text-sm font-semibold text-accent">
             <Shield className="h-4 w-4" />
-            Licenciado y Asegurado
+            Licencia de California {SITE_CONFIG.license}
           </div>
           <h1 className="mb-6 text-4xl font-extrabold text-white sm:text-5xl lg:text-6xl">
             Control de Plagas Profesional
-            <span className="block text-accent">en Orange County</span>
+            <span className="block text-accent">en Orange County y Los Angeles County</span>
           </h1>
           <p className="mx-auto mb-8 max-w-2xl text-lg text-white/70">
-            Eliminamos plagas de forma segura y efectiva. Servicio el mismo día disponible
-            en las 34 ciudades de Orange County. Inspección gratuita.
+            Servimos todas las ciudades de Orange County y ciudades del sureste de Los Angeles
+            County, desde Long Beach hasta Diamond Bar. Con base en Anaheim. Inspección gratuita,
+            abierto 7 días de 8 AM a 8 PM.
           </p>
           <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
             <a
@@ -64,6 +66,7 @@ export default function SpanishPage() {
             </a>
             <Link
               href="/book"
+              hrefLang="en"
               className="flex items-center gap-2 rounded-xl border-2 border-white/30 px-8 py-4 text-lg font-semibold text-white transition-all hover:border-white hover:bg-white/10"
             >
               Inspección Gratuita <ArrowRight className="h-5 w-5" />
@@ -80,14 +83,14 @@ export default function SpanishPage() {
               ¿Por Qué Elegir Yogi&apos;s Pest Control?
             </h2>
             <p className="mx-auto max-w-2xl text-lg text-muted">
-              Somos el equipo de control de plagas de confianza en Orange County.
+              El dueño, Yobani Arreola, hace cada inspección y cada trabajo él mismo.
             </p>
           </div>
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {[
-              { icon: Clock, title: "Servicio el Mismo Día", desc: "Respondemos rápidamente a emergencias de plagas. Disponible 7 días a la semana." },
-              { icon: Shield, title: "Licenciado y Asegurado", desc: "Operador con licencia de California (OPR 14866). Productos aplicados según las indicaciones de la etiqueta." },
-              { icon: CheckCircle, title: "Satisfacción Garantizada", desc: "Si las plagas regresan, nosotros también. Sin costo adicional." },
+              { icon: Clock, title: "Abierto 7 Días", desc: "De 8 AM a 8 PM, todos los días. Para una urgencia, llame y le decimos cuándo podemos llegar." },
+              { icon: Shield, title: "Con Licencia", desc: `Operador con licencia de California (${SITE_CONFIG.license}) y licencia de trampeo de Fish and Wildlife (${SITE_CONFIG.trappingLicense}). Productos aplicados según la etiqueta.` },
+              { icon: CheckCircle, title: "Fotos de Cada Entrada", desc: "El presupuesto incluye fotos de cada entrada que encontramos. El sellado tiene garantía de un año." },
             ].map(({ icon: Icon, title, desc }) => (
               <div key={title} className="rounded-xl border border-border bg-surface p-8 text-center transition-shadow hover:shadow-lg">
                 <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-primary/10">
@@ -169,9 +172,9 @@ export default function SpanishPage() {
             "@id": "https://yogispestcontrol.com/es",
             url: "https://yogispestcontrol.com/es",
             inLanguage: "es-US",
-            name: "Control de Plagas en Orange County, CA",
+            name: "Control de Plagas en Orange County y Los Angeles County, CA",
             description:
-              "Control de plagas con licencia en Orange County, con base en Tustin. Servicio el mismo día.",
+              "Control de plagas con licencia en Orange County y el sureste de Los Angeles County, con base en Anaheim. Inspección gratuita.",
             about: { "@id": BUSINESS_ID },
           }),
         }}

@@ -85,7 +85,7 @@ export function ThreatDeck() {
           What are you hearing?
         </h2>
         <p className="mt-4 max-w-xl text-lg text-white/70">
-          Start with what you&apos;re noticing. Here&apos;s what it usually turns out to be in Orange County homes.
+          Start with what you&apos;re noticing. Here&apos;s what it usually turns out to be in Orange County and LA County homes.
         </p>
       </div>
 

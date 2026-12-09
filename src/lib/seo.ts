@@ -5,6 +5,15 @@ import { SITE_CONFIG } from "@/lib/constants";
 export const CONTENT_UPDATED = "2026-12-08";
 
 export const BUSINESS_ID = `${SITE_CONFIG.url}/#business`;
+
+/** Stable @id for a service, shared by the offer catalog and each service page. */
+export const serviceId = (slug: string) => `${SITE_CONFIG.url}/services/${slug}#service`;
+
+/** The two counties served, as schema.org AdministrativeArea nodes. */
+export const SERVED_COUNTIES = [
+  { "@type": "AdministrativeArea", name: "Orange County, CA" },
+  { "@type": "AdministrativeArea", name: "Los Angeles County, CA" },
+] as const;
 export const DEFAULT_OG_IMAGE = {
   url: "/images/og-default.jpg",
   width: 1200,

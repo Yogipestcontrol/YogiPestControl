@@ -3,26 +3,30 @@ import Link from "next/link";
 import { ArrowRight, MapPin } from "lucide-react";
 import { CTABanner } from "@/components/CTABanner";
 import { citiesData } from "@/data/cities";
-import { OC_CITIES } from "@/lib/constants";
+import { SERVICE_CITIES, COUNTY_LABEL, SITE_CONFIG, type ServiceCounty } from "@/lib/constants";
 import { heroImages } from "@/lib/images";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Pest Control Service Areas in Orange County, CA",
+  title: "Pest Control Service Areas in Orange County & LA County",
   description:
-    "Yogi's Pest Control serves all 34 Orange County cities from our Tustin base: Irvine, Costa Mesa, Newport Beach, Santa Ana, Anaheim and more. 714-323-8262.",
+    "Yogi's Pest Control serves every Orange County city and southeast LA County from Long Beach to Diamond Bar, based in Anaheim. Free inspections. 714-323-8262.",
   path: "/areas-we-serve",
 });
 
-const priorityGroups = [
-  { label: "High Priority Service Areas", priority: "high" as const },
-  { label: "Mid-Size Cities", priority: "medium" as const },
-  { label: "Communities We Serve", priority: "low" as const },
+const COUNTIES: { county: ServiceCounty; intro: string }[] = [
+  {
+    county: "Orange",
+    intro: "Every city in Orange County, from La Habra and Brea down to San Clemente.",
+  },
+  {
+    county: "Los Angeles",
+    intro:
+      "Selected southeast Los Angeles County cities near our Anaheim base, from Long Beach and Signal Hill east to Diamond Bar and Walnut. Same prices as Orange County.",
+  },
 ];
 
-const cityPopMap = Object.fromEntries(
-  OC_CITIES.map((c) => [c.slug, c.population])
-);
+const cityMeta = Object.fromEntries(SERVICE_CITIES.map((c) => [c.slug, c]));
 
 export default function AreasWeServePage() {
   return (
@@ -38,24 +42,30 @@ export default function AreasWeServePage() {
         <div className="absolute inset-0 bg-gradient-to-r from-primary/80 via-primary/65 to-primary/50" />
         <div className="relative mx-auto max-w-7xl px-4 pb-24 pt-16 text-center sm:pb-32 sm:pt-20">
           <h1 className="mb-4 text-4xl font-extrabold text-white sm:text-5xl">
-            Areas We Serve in Orange County
+            Areas We Serve in Orange County and Los Angeles County
           </h1>
           <p className="mx-auto max-w-2xl text-lg text-white/70">
-            Professional pest control services for every city and community across Orange County, CA. Click your city to learn more about local pest issues.
+            Owner-operated pest control based in Anaheim, serving all of Orange County and nearby southeast Los Angeles
+            County. Click your city for local pest issues and prices. Don&apos;t see your city? Call {SITE_CONFIG.phone}.
           </p>
         </div>
       </section>
 
       <section className="bg-background py-16">
         <div className="mx-auto max-w-7xl px-4">
-          {priorityGroups.map(({ label, priority }) => {
-            const cities = citiesData.filter((c) => c.priority === priority);
+          {COUNTIES.map(({ county, intro }) => {
+            const cities = citiesData
+              .filter((c) => cityMeta[c.slug]?.county === county)
+              .sort((a, b) => (cityMeta[b.slug]?.population ?? 0) - (cityMeta[a.slug]?.population ?? 0));
             return (
-              <div key={priority} className="mb-12">
-                <h2 className="mb-6 text-2xl font-bold text-foreground">{label}</h2>
+              <div key={county} id={county === "Orange" ? "orange-county" : "los-angeles-county"} className="mb-14 scroll-mt-32">
+                <h2 className="mb-2 text-2xl font-bold text-foreground">
+                  {COUNTY_LABEL[county]} ({cities.length} cities)
+                </h2>
+                <p className="mb-6 max-w-3xl text-sm text-muted">{intro}</p>
                 <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
                   {cities.map((city) => {
-                    const pop = cityPopMap[city.slug];
+                    const pop = cityMeta[city.slug]?.population;
                     return (
                       <Link
                         key={city.slug}
@@ -84,7 +94,7 @@ export default function AreasWeServePage() {
 
       <CTABanner
         headline="Pest Problems in Your City?"
-        subtext="No matter where you are in Orange County, we've got you covered with same-day service."
+        subtext="Free inspections across Orange County and southeast Los Angeles County. Open 7 days, 8 AM to 8 PM."
       />
     </>
   );

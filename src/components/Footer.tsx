@@ -1,9 +1,12 @@
 import Link from "next/link";
 import { Phone, Mail, MapPin, Clock, ShieldCheck, Star } from "lucide-react";
-import { SITE_CONFIG, SERVICES, OC_CITIES } from "@/lib/constants";
+import { SITE_CONFIG, SERVICES, OC_CITIES, LA_CITIES } from "@/lib/constants";
 import { GOOGLE_PROFILE, TOTAL_REVIEWS } from "@/data/reviews";
 
-const highPriorityCities = OC_CITIES.filter((c) => c.priority === "high");
+const highPriorityCities = [
+  ...OC_CITIES.filter((c) => c.priority === "high"),
+  ...LA_CITIES.filter((c) => c.priority === "high"),
+];
 
 export function Footer() {
   return (
@@ -16,7 +19,7 @@ export function Footer() {
               Yogi&apos;s<span className="text-accent"> Pest Control</span>
             </h3>
             <p className="mb-6 text-sm leading-relaxed text-white/70">
-              Owner-operated pest control for homes and businesses throughout Orange County, CA.
+              Owner-operated pest control for homes and businesses in Orange County and southeast Los Angeles County, CA.
             </p>
             <div className="flex flex-col gap-3 text-sm">
               <a href={SITE_CONFIG.phoneTel} className="flex min-h-11 items-center gap-2 transition-colors hover:text-accent md:min-h-0">
@@ -29,11 +32,15 @@ export function Footer() {
               </a>
               <div className="flex items-center gap-2 text-white/70">
                 <MapPin className="h-4 w-4 shrink-0" />
-                Based in Tustin &middot; Serving all of Orange County
+                {SITE_CONFIG.addressLine}
               </div>
               <div className="flex items-center gap-2 text-white/70">
                 <ShieldCheck className="h-4 w-4 shrink-0" />
                 CA SPCB License {SITE_CONFIG.license}
+              </div>
+              <div className="flex items-center gap-2 text-white/70">
+                <ShieldCheck className="h-4 w-4 shrink-0" />
+                CDFW Trapping License {SITE_CONFIG.trappingLicense}
               </div>
               <a
                 href={GOOGLE_PROFILE.mapsUrl}
@@ -115,7 +122,7 @@ export function Footer() {
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-4 text-xs text-white/50 sm:flex-row">
           <p>
-            &copy; {new Date().getFullYear()} {SITE_CONFIG.name}. {SITE_CONFIG.licenseLabel}.
+            &copy; {new Date().getFullYear()} {SITE_CONFIG.name}. {SITE_CONFIG.licenseLabel}. {SITE_CONFIG.trappingLicenseLabel}.
           </p>
           <div className="flex gap-4">
             <Link href="/privacy" className="inline-flex min-h-11 items-center md:min-h-0 hover:text-white/70">Privacy</Link>

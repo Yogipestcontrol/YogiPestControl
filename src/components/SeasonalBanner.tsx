@@ -8,7 +8,7 @@ function getSeasonalAlert() {
 
   if (month >= 2 && month <= 4) {
     return {
-      headline: "Spring Alert: Ant Season Has Arrived in Orange County",
+      headline: "Spring Alert: Ant Season Has Arrived in Orange County and LA County",
       description: "Warmer weather means ant colonies are on the move. Protect your home before they settle in.",
       link: "/services/ant-control",
       linkText: "Learn About Ant Control",
@@ -17,7 +17,7 @@ function getSeasonalAlert() {
   if (month >= 5 && month <= 7) {
     return {
       headline: "Summer Warning: Mosquito & Wasp Activity at Peak Levels",
-      description: "Breeding season is active across OC. Keep your yard safe for your family.",
+      description: "Breeding season is active across Orange and LA Counties. Keep your yard safe for your family.",
       link: "/services/mosquito-control",
       linkText: "Mosquito Control Services",
     };

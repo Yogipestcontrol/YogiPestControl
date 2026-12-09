@@ -4,7 +4,35 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, Calendar, Tag, Phone } from "lucide-react";
 import { CTABanner } from "@/components/CTABanner";
-import { SITE_CONFIG } from "@/lib/constants";
+import { SITE_CONFIG, bookHref } from "@/lib/constants";
+
+// Prefill the booking form with the service a post is about (hub guides first).
+const POST_SERVICE: Record<string, string> = {
+  "rat-removal-cost-orange-county-la-county": "rodent-control",
+  "rats-in-attic-noises-at-night": "rodent-control",
+  "wildlife-removal-orange-county-la-county": "wildlife-trapping",
+  "attic-cleanout-insulation-replacement-after-rodents": "attic-cleanout",
+};
+const SLUG_HINTS: [RegExp, string][] = [
+  [/exclusion|seal/, "exclusion-repairs"],
+  [/attic-clean|insulation/, "attic-cleanout"],
+  [/raccoon|skunk|opossum|possum|squirrel|wildlife/, "wildlife-trapping"],
+  [/\brats?\b|rodent|\bmice\b|\bmouse\b/, "rodent-control"],
+  [/roach/, "cockroach-control"],
+  [/\bants?\b/, "ant-control"],
+  [/bed-bug/, "bed-bug-treatment"],
+  [/mosquito/, "mosquito-control"],
+  [/termite/, ""],
+  [/\bbees?\b|wasp|yellow-jacket/, "bee-removal"],
+  [/gopher/, "gopher-control"],
+  [/flea|tick/, "tick-flea-treatment"],
+  [/spider|widow/, "spider-control"],
+];
+function postService(slug: string): string | undefined {
+  if (POST_SERVICE[slug]) return POST_SERVICE[slug];
+  const hit = SLUG_HINTS.find(([re]) => re.test(slug));
+  return hit?.[1] || undefined;
+}
 import { blogPosts } from "@/data/blog-posts";
 import { blogCategories } from "@/data/blog-categories";
 import { heroImages } from "@/lib/images";
@@ -45,6 +73,7 @@ export default async function BlogPostPage({
 
   if (!post) notFound();
 
+  const book = bookHref({ pest: postService(post.slug) });
   const category = blogCategories.find((c) => c.name === post.category);
   const relatedPosts = blogPosts
     .filter((p) => p.category === post.category && p.slug !== post.slug)
@@ -144,11 +173,11 @@ export default async function BlogPostPage({
                     Need Pest Control Help?
                   </h3>
                   <p className="mb-4 text-sm text-muted">
-                    Schedule a free inspection with our Orange County experts.
+                    Schedule a free inspection in Orange County or southeast LA County.
                   </p>
                   <div className="flex flex-col gap-3">
                     <Link
-                      href="/book"
+                      href={book}
                       className="rounded-lg bg-accent px-6 py-3 text-center text-sm font-semibold text-primary-dark transition-all hover:bg-accent-light"
                     >
                       Book Free Inspection
@@ -209,7 +238,7 @@ export default async function BlogPostPage({
         </div>
       </section>
 
-      <CTABanner />
+      <CTABanner bookHref={book} />
 
       {/* JSON-LD Article Schema */}
       <script

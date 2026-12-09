@@ -20,33 +20,33 @@ import { getBusinessInfo } from "./business-info";
 
 const RATE_LIMIT = { bucket: "chatgpt-app", max: 20, windowMs: 10 * 60 * 1000 };
 
-const REQUEST_INSPECTION_DESCRIPTION = `Send a free pest inspection request to Yogi's Pest Control (licensed, owner-operated, serving all of Orange County, CA). The owner, Yobani, receives it by email and calls the customer to confirm the time.
+const REQUEST_INSPECTION_DESCRIPTION = `Send a free pest inspection request to Yogi's Pest Control (licensed, owner-operated, serving Orange County and selected southeast Los Angeles County cities, CA). Use when the user wants someone to come out, wants a quote, or describes an active rodent, attic or wildlife problem and agrees to share contact details. The owner, Yobani, receives it by email and calls the customer to confirm the time.
 
 Before calling this tool:
 1. Collect from the user: full name, phone number, email, street address, city, 5-digit ZIP, the pest problem, a preferred date and a preferred 2-hour time window. Ask for anything missing; never invent or guess values.
 2. Read all of the details back to the user in one short summary and ask whether to send the request.
 3. Call this tool only after the user explicitly says yes, and set customerConfirmed to true. Never submit without the user's explicit consent, and never submit the same request twice.
 
-If the user's city or pest isn't listed, use the closest match ("${PEST_NAMES[PEST_NAMES.length - 1]}" for pests) and put their own words in notes; if their location is outside Orange County, tell them to call ${SITE_CONFIG.phone}. Call get_business_info first if you need today's date, prices or the list of services.`;
+If the user's pest isn't listed, use "${PEST_NAMES[PEST_NAMES.length - 1]}" and put their own words in notes. If the user's city is not in the city list, do NOT pick the closest city: do not call this tool, and tell the customer to call ${SITE_CONFIG.phone} so Yobani can check whether he covers their area. Call get_business_info first if you need today's date, prices or the list of services and cities.`;
 
 const requestInspectionInput = {
   name: z.string().min(1).max(100).describe("Customer's full name."),
   phone: z.string().min(10).max(30).describe("Customer's 10-digit US phone number, e.g. 714-555-0123."),
   email: z.string().email().max(254).describe("Customer's email address; a confirmation is sent here."),
   address: z.string().min(5).max(200).describe("Street address including unit number, e.g. '123 Main St, Apt 4'. Do not include the city or ZIP here."),
-  city: z.enum(CITY_NAMES as [string, ...string[]]).describe("Orange County city where the property is."),
+  city: z.enum(CITY_NAMES as [string, ...string[]]).describe("City where the property is (Orange County or southeast Los Angeles County). Must be on this list; if not, tell the customer to call instead."),
   zip: z.string().regex(/^\d{5}$/).describe("5-digit ZIP code of the property."),
   pestType: z.enum(PEST_NAMES as [string, ...string[]]).describe("Service that best matches the problem."),
   date: z
     .string()
     .regex(/^\d{4}-\d{2}-\d{2}$/)
-    .describe("Preferred inspection date as YYYY-MM-DD (today or later, Orange County time)."),
+    .describe("Preferred inspection date as YYYY-MM-DD (today or later, Pacific time)."),
   time: z.enum(TIME_SLOTS).describe("Preferred 2-hour arrival window."),
   notes: z
     .string()
     .max(2000)
     .optional()
-    .describe("Optional: what the customer is seeing, in their words (where, how long, pets, gate codes)."),
+    .describe("Optional: what the customer is seeing, in their words (where, how long, pets). Do not include gate codes or alarm codes."),
   customerConfirmed: z
     .boolean()
     .describe("Must be true: the user reviewed the summary of these details and explicitly asked you to send it."),
@@ -97,7 +97,7 @@ function buildServer(request: Request) {
     {
       title: "Yogi's Pest Control business info",
       description:
-        "Read-only facts about Yogi's Pest Control: hours, phone, CA license OPR 14866, services, Orange County cities served, typical price ranges, inspection time windows, Google Business Profile link and today's date in Orange County. Use it to answer questions; quote prices as ranges and say the exact price comes after the free inspection.",
+        "Read-only facts about Yogi's Pest Control. Use when the user asks about rodent control, rodent exclusion, attic cleanout, insulation replacement or wildlife (raccoon, opossum, skunk, squirrel) service, prices, which Orange County and southeast LA County cities are served, hours, licenses (OPR 14866, CDFW TP-10962), or the free inspection. Returns specialties, guides, cities with county, price ranges, time windows and today's Pacific date. Quote prices as ranges; the exact price comes after the free inspection.",
       inputSchema: {},
       annotations: {
         title: "Yogi's Pest Control business info",
@@ -108,7 +108,7 @@ function buildServer(request: Request) {
       },
     },
     async () => {
-      const info = { ...getBusinessInfo(), todayInOrangeCounty: todayPacific() };
+      const info = { ...getBusinessInfo(), todayPacific: todayPacific() };
       return {
         content: [{ type: "text" as const, text: JSON.stringify(info, null, 2) }],
       };
