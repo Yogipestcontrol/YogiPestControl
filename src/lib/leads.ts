@@ -38,43 +38,104 @@ export function subjectSafe(value: unknown, max = 80): string {
 // Phrases that show up in vendor/solicitation messages, not in customers asking about
 // pests. Tuned against the pitches the contact form actually received (lead-gen
 // sellers, "ChatGPT visibility", ad audits, brokers, partnerships, product samples).
+// Each pattern needs pitch context: a bare "ChatGPT", "Google" or "search results" is
+// how real customers say where they found Yobani, so those words alone never count.
 const PITCH_PATTERNS = [
-  /\bseo\b/i,
-  /search engine|search results/i,
+  /\bseo\b|search engine (optimi[sz]ation|marketing|ranking)/i,
+  /\b(top|first page|higher|rank\w*) (of |in |on )?(the )?(google|search results|maps)\b/i,
   /backlink/i,
-  /rank(ing)? (your|on|higher)/i,
-  /first page of google/i,
-  /web ?(site)? ?(design|development|redesign)|hosting/i,
+  /\brank(ing)? (your|on|higher)\b/i,
+  /web ?(site)? ?(design|development|redesign)|web hosting|hosting (plan|provider|service)/i,
   /virtual assistant|outsourc/i,
   /lead[- ]?gen|generat(e|ing) (more |new )?(leads|customers|calls)|leads for your business/i,
   /appointment setting/i,
-  /chat ?gpt|\bai (search|visibility|overview)|generative engine|\bgeo\b/i,
+  /\b(ai|chat ?gpt|llm) (search |answer )?(visibility|optimi[sz]ation|ranking|seo)\b|\bai overviews?\b|generative engine|\bgeo\b/i,
+  /\b(show|appear|get (you|your business)) (up )?(in|on) (chat ?gpt|ai|perplexity|gemini)\b|recommended by (chat ?gpt|ai) (for|when)\b/i,
   /visibility gap|online (presence|visibility)/i,
-  /marketing|advertis|google ads|meta ads|facebook ads|\bppc\b/i,
+  /marketing (agency|services|campaign|strategy|team)|digital marketing|advertis|google ads|meta ads|facebook ads|\bppc\b/i,
   /\baudit\b|conversion (rate|optimization|tracking)|remarketing|analytics/i,
-  /business broker|sell(ing)? your (business|company)|valuation|acquir/i,
-  /\bpartner(ship|ing)?\b|collaborat/i,
-  /bulk (pricing|order)|wholesale|send (you )?a sample|free (sample|trial|demo|consultation)/i,
+  /business broker|sell(ing)? your (business|company)|valuation|acquir(e|ing) your/i,
+  /partnership|partner(ing)? with (you|your)|collaborat/i,
+  /bulk (pricing|order)|wholesale|send (you )?a sample|free (sample|trial|demo)\b/i,
   /cold email|contact[- ]form outreach|deliverability/i,
-  /(i|we) (recently )?(noticed|came across|visited) your (website|site|business|company)/i,
-  /(i am|i'm|we are|we're) reaching out|reaching out from/i,
-  /are you interested in|would (it|you) be (alright|open|interested)|no commitment/i,
-  /our (clients|agency|services|team can)|\$\d+ ?\/ ?mo/i,
+  /\b(i|we) (recently )?(noticed|came across|visited) your (website|site|business|company)\b/i,
+  /\b(i am|i'm|we are|we're) reaching out|reaching out from/i,
+  /are you interested in|would (it|you) be (alright|open to|interested)|no commitment/i,
+  /\bour (clients|agency|services|team can)\b|\$\d+ ?\/ ?mo\b/i,
   /\bcrypto\b|\bbitcoin\b|\bloan\b|\bfunding\b|merchant cash/i,
   /unsubscribe|opt[- ]out|reply stop/i,
 ];
 
+// How customers say where they found the business: "found you on ChatGPT", "ChatGPT
+// recommended you", "saw you in the search results", "Perplexity said to call you".
+// These are removed before pitch scoring so a referral is never read as a sales pitch.
+const SOURCE_WORDS = [
+  "chat ?gpt",
+  "openai",
+  "perplexity",
+  "gemini",
+  "claude",
+  "copilot",
+  "bing",
+  "google(?: maps| search)?",
+  "yelp",
+  "nextdoor",
+  "facebook",
+  "instagram",
+  "tiktok",
+  "reddit",
+  "angi",
+  "homeadvisor",
+  "thumbtack",
+  "(?:an? )?ai(?: assistant| chat(?:bot)?| search)?",
+  "the (?:internet|web)",
+  "online",
+  "search(?: results| engines?)?",
+].join("|");
+
+const REFERRAL_PATTERNS: RegExp[] = [
+  // "found you on ChatGPT", "I saw your company in the search results", "got your number from Google"
+  new RegExp(
+    String.raw`\b(?:found|find|saw|seen|see|heard (?:of|about)|came across|discovered|located|got|looked (?:you )?up|searched|asked|used|googled|was (?:told|referred))\b[^.!?\n]{0,60}?\b(?:on|in|from|through|via|by|with|using)\s+(?:the\s+)?(?:${SOURCE_WORDS})\b`,
+    "gi"
+  ),
+  // "ChatGPT recommended you", "Perplexity said you do attics", "the AI suggested your company"
+  new RegExp(
+    String.raw`\b(?:${SOURCE_WORDS})\s+(?:recommended|suggested|said|told|gave|listed|showed|pointed|referred|sent|brought)\b`,
+    "gi"
+  ),
+  // "according to ChatGPT", "ChatGPT search results", "the search results"
+  new RegExp(String.raw`\baccording to\s+(?:${SOURCE_WORDS})\b`, "gi"),
+  /\b(?:chat ?gpt|perplexity|google|bing) search(?: results)?\b/gi,
+  /\bsearch results\b/gi,
+];
+
+/** Remove "how I found you" phrases so they never count as sales-pitch signals. */
+export function stripReferralLanguage(text: string): string {
+  return REFERRAL_PATTERNS.reduce((out, re) => out.replace(re, " "), text);
+}
+
 // Words real customers use when they describe a problem.
 const PEST_WORDS =
-  /\b(rats?|mice|mouse|rodents?|ants?|roach(es)?|cockroach(es)?|bugs?|bees?|hive|wasps?|hornets?|yellow ?jackets?|termites?|spiders?|black widows?|fleas?|ticks?|mosquito(e?s)?|fl(y|ies)|raccoons?|skunks?|possums?|opossums?|squirrels?|gophers?|moles?|birds?|pigeons?|silverfish|earwigs?|scorpions?|attic|crawl ?space|garage|droppings|nest|infest\w*|smell|odor|scratching|noise|trap\w*|bait|spray\w*|bit(e|es|ten)|exterminat\w*|inspection)\b/i;
+  /\b(rats?|mice|mouse|rodents?|ants?|roach(es)?|cockroach(es)?|bugs?|bees?|hive|wasps?|hornets?|yellow ?jackets?|termites?|spiders?|black widows?|fleas?|ticks?|mosquito(e?s)?|fl(y|ies)|raccoons?|skunks?|possums?|opossums?|squirrels?|gophers?|moles?|birds?|pigeons?|silverfish|earwigs?|scorpions?|attic|crawl ?space|garage|droppings|nest|infest\w*|smell|odor|scratching|noise|trap\w*|bait|spray\w*|bit(e|es|ten)|exterminat\w*|inspection|insulation|wildlife|pests?)\b/i;
 
 export type SpamVerdict = "ok" | "suspect" | "drop";
+
+/** Number of sales-pitch signals in a message, after referral phrases are removed. */
+export function countPitchSignals(text: string): number {
+  const cleaned = stripReferralLanguage(text);
+  return PITCH_PATTERNS.filter((re) => re.test(cleaned)).length;
+}
 
 /**
  * - "drop": bot behaviour (honeypot, inhumanly fast, empty/number-only message) or a
  *   clear sales pitch. Pretend success, send nothing.
  * - "suspect": a pitch signal but it also talks about pests, so a human should glance at
  *   it. Forwarded to Yobani flagged, no confirmation email to the sender.
+ *
+ * Referral language ("found you on ChatGPT", "search results") never counts toward a
+ * pitch, and a message that describes a pest problem is only dropped when it carries
+ * three or more pitch signals: losing a real lead costs far more than reading a pitch.
  */
 export function checkSpam(input: {
   honeypot?: unknown;
@@ -93,13 +154,12 @@ export function checkSpam(input: {
   // A "message" that is only a phone number, digits or a link is a scraper.
   if (message && !/[a-z]{3,}/i.test(message.replace(/https?:\/\/\S+|www\.\S+/gi, ""))) return "drop";
 
-  const text = `${input.extra ?? ""} ${message}`;
-  const pitchHits = PITCH_PATTERNS.filter((re) => re.test(text)).length;
+  const pitchHits = countPitchSignals(`${input.extra ?? ""} ${message}`);
   const links = (message.match(/https?:\/\/|www\./gi) || []).length;
   const mentionsPests = PEST_WORDS.test(message);
 
-  if (pitchHits >= 2) return "drop";
-  if (pitchHits === 1 || links >= 2) return mentionsPests ? "suspect" : "drop";
+  if (pitchHits >= 3) return "drop";
+  if (pitchHits >= 1 || links >= 2) return mentionsPests ? "suspect" : "drop";
   return "ok";
 }
 // Best-effort, per-instance rate limit. Serverless instances don't share memory,
