@@ -4,7 +4,7 @@ import { CITY_DATA } from "@/data/cities";
 const W = 640;
 const H = 560;
 const PAD = 36;
-const HOME = "anaheim";
+const HOME = "santa-ana";
 const LA_COUNT = CITY_DATA.filter((c) => c.county === "Los Angeles County").length;
 const OC_COUNT = CITY_DATA.length - LA_COUNT;
 
@@ -37,10 +37,10 @@ export function CoverageMap() {
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-2">
         <div>
           <h2 className="font-[family-name:var(--font-condensed)] text-[clamp(2.25rem,5vw,4rem)] font-extrabold uppercase leading-[0.95] [font-stretch:75%]">
-            Based in Anaheim, working {CITY_DATA.length} cities in two counties
+            Based in Santa Ana, working {CITY_DATA.length} cities in two counties
           </h2>
           <p className="mt-4 max-w-lg text-lg text-[#10201A]/70">
-            West Anaheim sits where Orange County meets southeast Los Angeles County. Yobani covers all {OC_COUNT} Orange
+            Santa Ana sits in the middle of Orange County. Yobani covers all {OC_COUNT} Orange
             County cities on our list and {LA_COUNT} nearby LA County cities, from Long Beach to Diamond Bar.
           </p>
           <ul className="mt-8 grid grid-cols-2 gap-x-6 gap-y-2 sm:grid-cols-3">
@@ -67,7 +67,7 @@ export function CoverageMap() {
             role="img"
             aria-labelledby="coverage-title"
           >
-            <title id="coverage-title">{`Map of the ${CITY_DATA.length} Orange County and Los Angeles County cities Yogi's Pest Control serves, centered on Anaheim`}</title>
+            <title id="coverage-title">{`Map of the ${CITY_DATA.length} Orange County and Los Angeles County cities Yogi's Pest Control serves, with Santa Ana marked as home base`}</title>
             {/* drive-time rings around home base */}
             {[90, 180, 270].map((r) => (
               <circle key={r} cx={home.x} cy={home.y} r={r} fill="none" stroke="#1B4332" strokeOpacity={0.12} strokeDasharray="3 6" />
@@ -107,7 +107,7 @@ export function CoverageMap() {
             })}
           </svg>
           <figcaption className="mt-2 text-sm text-[#10201A]/60">
-            Gold: home base in Anaheim. Labeled: cities we work most often. Every dot links to its local page.
+            Gold: home base in Santa Ana. Labeled: cities we work most often. Every dot links to its local page.
           </figcaption>
         </figure>
       </div>

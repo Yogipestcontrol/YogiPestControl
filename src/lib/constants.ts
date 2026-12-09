@@ -7,14 +7,14 @@ export const SITE_CONFIG = {
   founded: "2025",
   // Business base. Service-area business: Yobani goes to the customer.
   address: {
-    street: "2626 W Ball Rd",
-    city: "Anaheim",
+    street: "1020 S Orange Ave",
+    city: "Santa Ana",
     state: "CA",
-    zip: "92804",
+    zip: "92701",
   },
-  addressLine: "2626 W Ball Rd, Anaheim, CA 92804",
-  // Approximate coordinates of the base address (for map embeds and LocalBusiness geo).
-  geo: { lat: 33.8178, lng: -117.9686 },
+  addressLine: "1020 S Orange Ave, Santa Ana, CA 92701",
+  // Coordinates of the base address from OpenStreetMap Nominatim, rounded to 4 decimals (LocalBusiness geo).
+  geo: { lat: 33.7351, lng: -117.8654 },
   serviceArea: "Orange and Los Angeles Counties, CA",
   serviceAreaShort: "Orange County and southeast Los Angeles County",
   // California Structural Pest Control Board operator license.

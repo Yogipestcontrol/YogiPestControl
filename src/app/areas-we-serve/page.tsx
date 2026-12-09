@@ -10,7 +10,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "Pest Control Service Areas in Orange County & LA County",
   description:
-    "Yogi's Pest Control serves every Orange County city and southeast LA County from Long Beach to Diamond Bar, based in Anaheim. Free inspections. 714-323-8262.",
+    "Yogi's Pest Control serves every Orange County city and southeast LA County from Long Beach to Diamond Bar, based in Santa Ana. Free inspections. 714-323-8262.",
   path: "/areas-we-serve",
 });
 
@@ -22,7 +22,7 @@ const COUNTIES: { county: ServiceCounty; intro: string }[] = [
   {
     county: "Los Angeles",
     intro:
-      "Selected southeast Los Angeles County cities near our Anaheim base, from Long Beach and Signal Hill east to Diamond Bar and Walnut. Same prices as Orange County.",
+      "Selected southeast Los Angeles County cities, from Long Beach and Signal Hill east to Diamond Bar and Walnut. Same prices as Orange County.",
   },
 ];
 
@@ -45,7 +45,7 @@ export default function AreasWeServePage() {
             Areas We Serve in Orange County and Los Angeles County
           </h1>
           <p className="mx-auto max-w-2xl text-lg text-white/70">
-            Owner-operated pest control based in Anaheim, serving all of Orange County and nearby southeast Los Angeles
+            Owner-operated pest control based in Santa Ana, serving all of Orange County and nearby southeast Los Angeles
             County. Click your city for local pest issues and prices. Don&apos;t see your city? Call {SITE_CONFIG.phone}.
           </p>
         </div>

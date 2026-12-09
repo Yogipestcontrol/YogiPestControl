@@ -22,7 +22,7 @@ export const servicesData: ServiceData[] = [
     name: "Rodent Control",
     shortDesc: "Rats, mice & rodent removal",
     metaTitle: "Rodent Control in Orange County, CA",
-    metaDescription: "Professional rodent control services in Orange County. Expert rat and mouse removal, trapping, and exclusion. Same-day service. Call 714-323-8262.",
+    metaDescription: "Rodent control in Orange and LA County. Rat and mouse removal, trapping and exclusion from a licensed owner-operator. Free inspection. Call 714-323-8262.",
     heroHeadline: "Professional Rodent Control in Orange County",
     heroSubtext: "Expert rat and mouse removal with thorough inspection, trapping, and exclusion services. We eliminate infestations and prevent future problems.",
     content: {
@@ -71,7 +71,7 @@ export const servicesData: ServiceData[] = [
     name: "Cockroach Control",
     shortDesc: "Complete roach elimination",
     metaTitle: "Cockroach Exterminator in Orange County, CA",
-    metaDescription: "Professional cockroach control in Orange County. German, American & Oriental roach elimination for homes and businesses. Same-day service. Call 714-323-8262.",
+    metaDescription: "Cockroach control in Orange and LA County. German, American and Oriental roach treatment for homes and businesses. Free inspection. Call 714-323-8262.",
     heroHeadline: "Expert Cockroach Control in Orange County",
     heroSubtext: "Targeted treatments to eliminate cockroach infestations quickly and safely. Our experts handle infestations in kitchens, offices, and commercial spaces.",
     content: {
@@ -117,7 +117,7 @@ export const servicesData: ServiceData[] = [
     name: "Ant Control",
     shortDesc: "All ant species treatment",
     metaTitle: "Ant Exterminator in Orange County, CA",
-    metaDescription: "Professional ant control in Orange County. Argentine ants, fire ants, carpenter ants — fast, effective treatment. Same-day service. Call 714-323-8262.",
+    metaDescription: "Ant control in Orange and LA County. Argentine ants, fire ants and carpenter ants treated at the source. Free inspection. Call 714-323-8262.",
     heroHeadline: "Effective Ant Control in Orange County",
     heroSubtext: "From sugar ants to fire ants, we provide fast, reliable, and effective ant extermination and prevention methods to keep your home completely pest-free.",
     content: {
@@ -163,7 +163,7 @@ export const servicesData: ServiceData[] = [
     name: "Wasp Control",
     shortDesc: "Safe wasp nest removal",
     metaTitle: "Wasp Removal in Orange County, CA",
-    metaDescription: "Safe wasp nest removal in Orange County. Professional-grade treatments for paper wasps, yellow jackets, and mud daubers. Call 714-323-8262.",
+    metaDescription: "Safe wasp nest removal in Orange and LA County. Professional-grade treatments for paper wasps, yellow jackets, and mud daubers. Call 714-323-8262.",
     heroHeadline: "Safe Wasp Control in Orange County",
     heroSubtext: "We safely locate and remove wasp nests around your property using professional-grade treatments that ensure long-term protection while keeping your family and pets safe.",
     content: {
@@ -183,7 +183,7 @@ export const servicesData: ServiceData[] = [
     name: "Bee Removal",
     shortDesc: "Humane bee relocation",
     metaTitle: "Bee Removal in Orange County, CA",
-    metaDescription: "Humane bee removal and relocation in Orange County. We protect your home and the local ecosystem. Licensed professionals. Call 714-323-8262.",
+    metaDescription: "Humane bee removal and relocation in Orange and LA County. We protect your home and the local ecosystem. Licensed professionals. Call 714-323-8262.",
     heroHeadline: "Humane Bee Removal in Orange County",
     heroSubtext: "Our humane bee removal service carefully relocates bee colonies without harm whenever possible, protecting both your home and the local ecosystem.",
     content: {
@@ -203,7 +203,7 @@ export const servicesData: ServiceData[] = [
     name: "Mosquito Control",
     shortDesc: "Yard & outdoor treatment",
     metaTitle: "Mosquito Control in Orange County, CA",
-    metaDescription: "Professional mosquito control for Orange County yards and outdoor spaces. Reduce breeding areas with safe treatments. Call 714-323-8262.",
+    metaDescription: "Professional mosquito control for Orange and LA County yards and outdoor spaces. Reduce breeding areas with safe treatments. Call 714-323-8262.",
     heroHeadline: "Mosquito Control for Orange County Properties",
     heroSubtext: "Protect your yard and outdoor spaces with our mosquito control services. We reduce breeding areas and use safe treatments to keep your property comfortable and bite-free.",
     content: {
@@ -223,7 +223,7 @@ export const servicesData: ServiceData[] = [
     name: "Fly Control",
     shortDesc: "Indoor & outdoor fly solutions",
     metaTitle: "Fly Control in Orange County, CA",
-    metaDescription: "Professional fly control for Orange County homes and businesses. House flies, fruit flies, drain flies eliminated. Call 714-323-8262.",
+    metaDescription: "Professional fly control for Orange and LA County homes and businesses. House flies, fruit flies, drain flies eliminated. Call 714-323-8262.",
     heroHeadline: "Professional Fly Control in Orange County",
     heroSubtext: "Our fly control solutions target both the source and the infestation, keeping your indoor and outdoor spaces clean, sanitary, and completely pest-free.",
     content: {
@@ -242,7 +242,7 @@ export const servicesData: ServiceData[] = [
     name: "Spider Control",
     shortDesc: "Common & venomous spiders",
     metaTitle: "Spider Exterminator in Orange County, CA",
-    metaDescription: "Spider control in Orange County including black widows and other common spiders. Web removal, treatment, and prevention. Call 714-323-8262.",
+    metaDescription: "Spider control in Orange and LA County, including black widows and other common spiders. Web removal, treatment, and prevention. Call 714-323-8262.",
     heroHeadline: "Spider Control for Orange County Homes",
     heroSubtext: "We remove webs, treat hiding spots, and prevent re-infestation, keeping your property safe and free from both common and venomous spiders.",
     content: {
@@ -261,7 +261,7 @@ export const servicesData: ServiceData[] = [
     name: "Tick & Flea Treatment",
     shortDesc: "Home & pet protection",
     metaTitle: "Flea & Tick Treatment in Orange County, CA",
-    metaDescription: "Professional flea and tick treatment for Orange County homes. Protect your family and pets with effective elimination. Call 714-323-8262.",
+    metaDescription: "Professional flea and tick treatment for Orange and LA County homes. Protect your family and pets with effective elimination. Call 714-323-8262.",
     heroHeadline: "Flea & Tick Treatment in Orange County",
     heroSubtext: "Protect your family and pets with our specialized flea and tick treatments that eliminate infestations inside and outside your home.",
     content: {
@@ -280,7 +280,7 @@ export const servicesData: ServiceData[] = [
     name: "Exclusion Repairs",
     shortDesc: "Seal entry points",
     metaTitle: "Pest Exclusion Services in Orange County, CA",
-    metaDescription: "Pest exclusion and sealing services in Orange County. Prevent rodents, wildlife, and insects from entering your home. Call 714-323-8262.",
+    metaDescription: "Pest exclusion and sealing services in Orange and LA County. Prevent rodents, wildlife, and insects from entering your home. Call 714-323-8262.",
     heroHeadline: "Pest Exclusion Services in Orange County",
     heroSubtext: "Prevent future pest problems with our exclusion services. We seal cracks, vents, and gaps to keep rodents, wildlife, and insects out of your property for good.",
     content: {
@@ -299,7 +299,7 @@ export const servicesData: ServiceData[] = [
     name: "Attic Cleanouts",
     shortDesc: "Waste removal & sanitation",
     metaTitle: "Attic Cleanout & Pest Damage Repair in Orange County, CA",
-    metaDescription: "Professional attic cleanout and sanitation in Orange County. Remove pest waste, contaminated insulation, and restore your attic. Call 714-323-8262.",
+    metaDescription: "Professional attic cleanout and sanitation in Orange and LA County. Remove pest waste, contaminated insulation, and restore your attic. Call 714-323-8262.",
     heroHeadline: "Attic Cleanout & Restoration in Orange County",
     heroSubtext: "Our attic cleanout service removes pest waste and contamination, leaving your space clean, fresh, and fully protected from future infestations.",
     content: {
@@ -318,7 +318,7 @@ export const servicesData: ServiceData[] = [
     name: "Bed Bug Treatment",
     shortDesc: "Complete bed bug eradication",
     metaTitle: "Bed Bug Treatment in Orange County, CA",
-    metaDescription: "Discreet, thorough bed bug treatment for Orange County homes, apartments, and hotels. Complete eradication guaranteed. Call 714-323-8262.",
+    metaDescription: "Discreet, thorough bed bug treatment for Orange and LA County homes, apartments, and hotels. Complete eradication guaranteed. Call 714-323-8262.",
     heroHeadline: "Bed Bug Treatment in Orange County",
     heroSubtext: "We offer discreet and thorough bed bug treatments for homes, apartments, and hotels, ensuring these pests are completely eradicated.",
     content: {
@@ -338,7 +338,7 @@ export const servicesData: ServiceData[] = [
     name: "Wildlife Trapping",
     shortDesc: "Humane wildlife capture",
     metaTitle: "Wildlife Removal in Orange County, CA",
-    metaDescription: "Wildlife trapping and removal in Orange County. Raccoons, opossums, skunks and squirrels removed from attics and crawlspaces, entry points sealed. Call 714-323-8262.",
+    metaDescription: "Wildlife trapping in Orange and LA County. Raccoons, opossums, skunks and squirrels removed from attics and crawlspaces, entry points sealed. Call 714-323-8262.",
     heroHeadline: "Humane Wildlife Removal in Orange County",
     heroSubtext: "We humanely capture and remove nuisance wildlife like raccoons, opossums, and squirrels, keeping your home safe and your property protected.",
     content: {
@@ -357,7 +357,7 @@ export const servicesData: ServiceData[] = [
     name: "Dead Animal Removal",
     shortDesc: "Safe removal & cleanup",
     metaTitle: "Dead Animal Removal in Orange County, CA",
-    metaDescription: "Professional dead animal removal and cleanup in Orange County. Odor control, sanitation, and proper disposal. Call 714-323-8262.",
+    metaDescription: "Professional dead animal removal and cleanup in Orange and LA County. Odor control, sanitation, and proper disposal. Call 714-323-8262.",
     heroHeadline: "Dead Animal Removal in Orange County",
     heroSubtext: "We safely remove deceased animals from your property, handle full cleanup, control odors, and ensure proper disposal to protect your health and environment.",
     content: {
@@ -376,7 +376,7 @@ export const servicesData: ServiceData[] = [
     name: "Commercial Pest Control",
     shortDesc: "Restaurants, HOAs, offices & warehouses",
     metaTitle: "Commercial Pest Control in Orange County, CA",
-    metaDescription: "Commercial pest control in Orange County for restaurants, HOAs, offices, warehouses and churches. Recurring plans and service logs. Call 714-323-8262.",
+    metaDescription: "Commercial pest control in Orange and LA County for restaurants, HOAs, offices, warehouses and churches. Recurring plans and service logs. Call 714-323-8262.",
     heroHeadline: "Commercial Pest Control in Orange County",
     heroSubtext: "Recurring pest control for restaurants, HOAs, property managers, offices and warehouses, with documented visits and scheduling that works around your business.",
     content: {
@@ -425,7 +425,7 @@ export const servicesData: ServiceData[] = [
     name: "Gopher Control",
     shortDesc: "Gopher trapping for lawns & gardens",
     metaTitle: "Gopher Control in Orange County, CA",
-    metaDescription: "Gopher control in Orange County. We find the main tunnels, trap gophers in lawns and gardens, and help keep new ones out. Call 714-323-8262.",
+    metaDescription: "Gopher control in Orange and LA County. We find the main tunnels, trap gophers in lawns and gardens, and help keep new ones out. Call 714-323-8262.",
     heroHeadline: "Gopher Control in Orange County",
     heroSubtext: "Stop gophers from tearing up your lawn and garden. We locate the main tunnels, trap the gophers and show you how to protect your plants.",
     content: {

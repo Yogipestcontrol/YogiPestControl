@@ -110,7 +110,7 @@ How long does it take? Sealing is usually one visit, longer for big or steep roo
 
 ## Get a Free Inspection
 
-Yogi's Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866), and based at 2626 W Ball Rd in Anaheim. He handles [rodent control](/services/rodent-control), [exclusion repairs](/services/exclusion-repairs), [attic cleanouts](/services/attic-cleanout) and [wildlife trapping](/services/wildlife-trapping) across Orange County and selected southeast Los Angeles County cities, 7 days a week, 8 AM to 8 PM. Call 714-323-8262 or [book a free rodent inspection](/book?pest=rodent-control).
+Yogi's Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866), and based in Santa Ana. He handles [rodent control](/services/rodent-control), [exclusion repairs](/services/exclusion-repairs), [attic cleanouts](/services/attic-cleanout) and [wildlife trapping](/services/wildlife-trapping) across Orange County and selected southeast Los Angeles County cities, 7 days a week, 8 AM to 8 PM. Call 714-323-8262 or [book a free rodent inspection](/book?pest=rodent-control).
 
 ## Sources
 
@@ -213,7 +213,7 @@ Can rats chew attic wiring? Yes, they gnaw on wire insulation. If you find chewe
 
 ## Book an Attic Inspection
 
-Yogi's Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866), and based in Anaheim. He serves Orange County and selected southeast Los Angeles County cities 7 days a week, 8 AM to 8 PM. Learn more about [rodent control](/services/rodent-control) and [exclusion repairs](/services/exclusion-repairs), call 714-323-8262, or [book a free inspection](/book?pest=rodent-control).
+Yogi's Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866), and based in Santa Ana. He serves Orange County and selected southeast Los Angeles County cities 7 days a week, 8 AM to 8 PM. Learn more about [rodent control](/services/rodent-control) and [exclusion repairs](/services/exclusion-repairs), call 714-323-8262, or [book a free inspection](/book?pest=rodent-control).
 
 ## Sources
 
@@ -310,7 +310,7 @@ How long does it take? Some jobs are done in a few days. Others take longer when
 
 ## Call for Wildlife Removal
 
-Yogi's Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866) with a CDFW trapping license (TP-10962), and based in Anaheim. He serves Orange County and selected southeast Los Angeles County cities 7 days a week, 8 AM to 8 PM. Learn more about [wildlife trapping](/services/wildlife-trapping), [exclusion repairs](/services/exclusion-repairs) and our [raccoon guide](/blog/raccoons-in-orange-county-prevention-and-removal), call 714-323-8262, or [book a free wildlife inspection](/book?pest=wildlife-trapping).
+Yogi's Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866) with a CDFW trapping license (TP-10962), and based in Santa Ana. He serves Orange County and selected southeast Los Angeles County cities 7 days a week, 8 AM to 8 PM. Learn more about [wildlife trapping](/services/wildlife-trapping), [exclusion repairs](/services/exclusion-repairs) and our [raccoon guide](/blog/raccoons-in-orange-county-prevention-and-removal), call 714-323-8262, or [book a free wildlife inspection](/book?pest=wildlife-trapping).
 
 ## Sources
 
@@ -408,7 +408,7 @@ How long does a cleanout take? A spot cleanup is often a single visit. Full remo
 
 ## Book an Attic Inspection
 
-Yogi's Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866), and based in Anaheim. He handles [attic cleanouts](/services/attic-cleanout), [rodent control](/services/rodent-control) and [exclusion repairs](/services/exclusion-repairs) across Orange County and selected southeast Los Angeles County cities, 7 days a week, 8 AM to 8 PM. Call 714-323-8262 or [book a free attic inspection](/book?pest=attic-cleanout).
+Yogi's Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866), and based in Santa Ana. He handles [attic cleanouts](/services/attic-cleanout), [rodent control](/services/rodent-control) and [exclusion repairs](/services/exclusion-repairs) across Orange County and selected southeast Los Angeles County cities, 7 days a week, 8 AM to 8 PM. Call 714-323-8262 or [book a free attic inspection](/book?pest=attic-cleanout).
 
 ## Sources
 

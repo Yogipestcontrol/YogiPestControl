@@ -86,7 +86,7 @@ Most kitchens can't have a technician working around food prep during service. Y
 
 Restaurant districts like Beach Boulevard and the Entertainment Corridor in Buena Park, and downtown, Bristol Street and the older commercial corridors of Santa Ana, deal with the same pressures: shared walls, alley trash areas, older plumbing and heavy foot traffic. If you run a kitchen in either city, see our pages on [pest control in Buena Park](/areas-we-serve/buena-park) and [pest control in Santa Ana](/areas-we-serve/santa-ana) for local details.
 
-Yogi's Pest Control is owned and operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866) and based in Anaheim. We offer a free walkthrough of your kitchen, storage areas, exterior and trash enclosure, followed by a written plan and a quote. Call 714-323-8262 or [book a free inspection](/book) online.`,
+Yogi's Pest Control is owned and operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866) and based in Santa Ana. We offer a free walkthrough of your kitchen, storage areas, exterior and trash enclosure, followed by a written plan and a quote. Call 714-323-8262 or [book a free inspection](/book) online.`,
   },
   {
     slug: "fleas-orange-county-homes-treating-pet-not-enough",
@@ -172,7 +172,7 @@ Keep every pet on a year-round flea product your vet recommends. Orange County's
 
 If someone in the household is getting bitten but no pet has fleas, mention it at the inspection. Other biting pests, including bed bugs and bird or rodent mites, can be mistaken for fleas, and the treatment is different.
 
-Yogi's Pest Control is licensed by the California Structural Pest Control Board (OPR 14866), based in Anaheim and serving Orange County and southeast Los Angeles County seven days a week, 8AM to 8PM. Call 714-323-8262 for a free inspection.`,
+Yogi's Pest Control is licensed by the California Structural Pest Control Board (OPR 14866), based in Santa Ana and serving Orange County and southeast Los Angeles County seven days a week, 8AM to 8PM. Call 714-323-8262 for a free inspection.`,
   },
   {
     slug: "hoa-pest-control-irvine-hoa-vs-homeowner",
@@ -252,7 +252,7 @@ If you manage an Irvine community, a recurring common-area program is usually mo
 
 ## Getting Help in Irvine
 
-Yogi's Pest Control is based in Anaheim and works with Irvine homeowners and associations across the city. For local details, see our page on [pest control in Irvine](/areas-we-serve/irvine). We are licensed by the California Structural Pest Control Board (OPR 14866), offer free inspections, and are available seven days a week from 8AM to 8PM. Call 714-323-8262 to schedule.`,
+Yogi's Pest Control is based in Santa Ana and works with Irvine homeowners and associations across the city. For local details, see our page on [pest control in Irvine](/areas-we-serve/irvine). We are licensed by the California Structural Pest Control Board (OPR 14866), offer free inspections, and are available seven days a week from 8AM to 8PM. Call 714-323-8262 to schedule.`,
   },
   {
     slug: "is-monthly-pest-control-worth-it-orange-county",
@@ -382,6 +382,6 @@ Do I get a written report after each visit?
 
 If you have dealt with ants, spiders or mosquitoes more than twice in the last year, a monthly plan will likely cost about the same or less than repeated one-time calls, and you get steady protection instead of waiting for the next problem. If your issue is isolated, a single treatment is fine, and we'll tell you so.
 
-Yogi's Pest Control is owned and operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866) and based in Anaheim. We serve all of Orange County seven days a week, 8AM to 8PM, and every service starts with a free inspection. Call 714-323-8262 or [book online](/book).`,
+Yogi's Pest Control is owned and operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866) and based in Santa Ana. We serve all of Orange County seven days a week, 8AM to 8PM, and every service starts with a free inspection. Call 714-323-8262 or [book online](/book).`,
   },
 ];

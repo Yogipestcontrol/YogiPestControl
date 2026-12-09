@@ -172,7 +172,7 @@ export const CITY_CONTENT: CityContent[] = [
       {
         question: "How soon can you come out to Garden Grove?",
         answer:
-          "We're based in nearby Anaheim and open 7 days a week, 8AM to 8PM. Same-day visits are often available in Garden Grove. Call 714-323-8262 to check today's schedule.",
+          "We're based in nearby Santa Ana and open 7 days a week, 8AM to 8PM. Call 714-323-8262 and he'll tell you the soonest time he can come.",
       },
       {
         question: "Do rats in my Garden Grove fruit trees mean they're in the attic too?",
@@ -264,7 +264,7 @@ export const CITY_CONTENT: CityContent[] = [
       {
         question: "Can you get to my home in Orange the same day?",
         answer:
-          "Often, yes. Orange borders Anaheim, where we're based, and we're open 7 days a week from 8AM to 8PM. Call 714-323-8262 and we'll give you the earliest time we can be there.",
+          "Often, yes. Orange borders Santa Ana, where we're based, and we're open 7 days a week from 8AM to 8PM. Call 714-323-8262 and we'll give you the earliest time we can be there.",
       },
     ],
     nearby: ["tustin", "santa-ana", "anaheim", "villa-park"],
@@ -746,7 +746,7 @@ export const CITY_CONTENT: CityContent[] = [
       {
         question: "When can you come out to Tustin?",
         answer:
-          "We're based in Anaheim, a short drive away, and open 7 days a week, 8AM to 8PM. Call 714-323-8262 and we'll tell you the earliest time we can come.",
+          "We're based in Santa Ana, a short drive away, and open 7 days a week, 8AM to 8PM. Call 714-323-8262 and we'll tell you the earliest time we can come.",
       },
       {
         question: "What should I do if I smell a skunk under my house?",

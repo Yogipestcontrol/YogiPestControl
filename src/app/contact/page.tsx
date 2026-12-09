@@ -328,7 +328,7 @@ export default function ContactPage() {
               Our Service Area
             </h2>
             <p className="mx-auto max-w-2xl text-lg text-muted">
-              Based in Anaheim, serving Orange County and southeast Los Angeles County.
+              Based in Santa Ana, serving Orange County and southeast Los Angeles County.
             </p>
           </div>
           <div className="overflow-hidden rounded-2xl border border-border">

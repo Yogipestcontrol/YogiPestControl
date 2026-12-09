@@ -16,9 +16,9 @@ export const CITY_DATA_LA_3: CityData[] = [
       "Artesia is a small city, about a square and a half miles, boxed in by Cerritos, Norwalk and Bellflower, and most of it is houses built after the dairies moved out. The farms that Dutch and Portuguese families ran here gave way to 1950s and 1960s tract homes, small apartment buildings and townhomes, many of them with a lemon, avocado or loquat tree still out back. Those trees are where a lot of our rodent calls start. Roof rats feed on the fruit at night, nest in thick ivy and overgrown hedges, and walk the block walls and power lines to the roofline. Scratching in the attic after dark and droppings along the garage wall are the usual first signs. Norway rats stay low, digging under sheds and along the alleys behind the commercial strips. Pioneer Boulevard, the stretch known for its South Asian restaurants, sweet shops and grocers, keeps German cockroaches, mice and pantry pests busy in kitchens and storerooms. Opossums and skunks cross yards at night and look for space under decks, sheds and raised floors. Argentine ants trail along the block walls into kitchens during hot spells, black widows hide in meter boxes and garages, and mosquitoes breed in plant saucers and green pools. The Greater Los Angeles County Vector Control District handles public mosquito sources here. Yobani Arreola, the owner, does every inspection himself, sends photos of each entry point he finds, and gives you the price before any work starts. Exclusion work carries a one-year warranty.",
     faqs: [
       {
-        question: "Do you serve Artesia from your Anaheim base?",
+        question: "Do you serve Artesia from your Santa Ana base?",
         answer:
-          "Yes. Artesia is one of the southeast Los Angeles County cities we cover from 2626 W Ball Rd in Anaheim. We're open 7 days a week, 8 AM to 8 PM, and the inspection is free. Call 714-323-8262 or book online.",
+          "Yes. Artesia is one of the southeast Los Angeles County cities we cover from our base in Santa Ana. We're open 7 days a week, 8 AM to 8 PM, and the inspection is free. Call 714-323-8262 or book online.",
       },
       {
         question: "Why do roof rats keep coming back to my Artesia house?",

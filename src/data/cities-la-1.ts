@@ -18,7 +18,7 @@ export const CITY_DATA_LA_1: CityData[] = [
       {
         question: "Do you serve Long Beach even though you're based in Orange County?",
         answer:
-          "Yes. Long Beach is one of the southeast Los Angeles County cities we serve from our base on West Ball Road in Anaheim. Inspections are free and we're open 7 days, 8 AM to 8 PM.",
+          "Yes. Long Beach is one of the southeast Los Angeles County cities we serve from our base in Santa Ana. Inspections are free and we're open 7 days, 8 AM to 8 PM.",
       },
       {
         question: "What are the most common pest problems in Long Beach homes?",

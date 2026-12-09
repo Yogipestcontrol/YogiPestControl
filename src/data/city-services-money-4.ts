@@ -80,7 +80,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         heading: "Book a Free Rodent Inspection in Whittier",
         body: [
-          "Yogi's Pest Control is based at 2626 W Ball Rd in Anaheim and works in Whittier 7 days a week, 8 AM to 8 PM. Yobani holds California Structural Pest Control Board operator license OPR 14866 and does every job himself. Call 714-323-8262 or request an inspection online, and tell us what you are hearing and where.",
+          "Yogi's Pest Control is based in Santa Ana and works in Whittier 7 days a week, 8 AM to 8 PM. Yobani holds California Structural Pest Control Board operator license OPR 14866 and does every job himself. Call 714-323-8262 or request an inspection online, and tell us what you are hearing and where.",
         ],
         link: { href: "/book?pest=rodent-control&city=whittier", label: "Request a free rodent inspection in Whittier" },
       },
@@ -185,7 +185,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         heading: "Call About an Animal in Your Whittier Home",
         body: [
-          "If an animal is inside the living space, close the door to that room, keep kids and pets away, and do not try to corner it. Then call 714-323-8262. Yogi's works 7 days a week, 8 AM to 8 PM, from its base on W Ball Rd in Anaheim.",
+          "If an animal is inside the living space, close the door to that room, keep kids and pets away, and do not try to corner it. Then call 714-323-8262. Yogi's works 7 days a week, 8 AM to 8 PM, from its base in Santa Ana.",
         ],
         link: { href: "/book?pest=wildlife-trapping&city=whittier", label: "Request a free wildlife inspection in Whittier" },
       },
@@ -300,7 +300,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         heading: "Book a Free Rodent Inspection in Downey",
         body: [
-          "Yogi's Pest Control is based at 2626 W Ball Rd in Anaheim and works in Downey 7 days a week, 8 AM to 8 PM. Yobani holds California Structural Pest Control Board operator license OPR 14866. Call 714-323-8262 or book online.",
+          "Yogi's Pest Control is based in Santa Ana and works in Downey 7 days a week, 8 AM to 8 PM. Yobani holds California Structural Pest Control Board operator license OPR 14866. Call 714-323-8262 or book online.",
         ],
         link: { href: "/book?pest=rodent-control&city=downey", label: "Request a free rodent inspection in Downey" },
       },
@@ -523,7 +523,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         heading: "Book a Free Rodent Inspection in Diamond Bar",
         body: [
-          "Yogi's Pest Control is based at 2626 W Ball Rd in Anaheim, a straight run up the 57, and works in Diamond Bar 7 days a week, 8 AM to 8 PM. License: California Structural Pest Control Board OPR 14866. Call 714-323-8262 or book online.",
+          "Yogi's Pest Control is based in Santa Ana and works in Diamond Bar 7 days a week, 8 AM to 8 PM. License: California Structural Pest Control Board OPR 14866. Call 714-323-8262 or book online.",
         ],
         link: { href: "/book?pest=rodent-control&city=diamond-bar", label: "Request a free rodent inspection in Diamond Bar" },
       },
@@ -682,7 +682,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       "Rats in your La Mirada attic or garage? Free inspection with photos of every entry point, then trapping, sealing and cleanup. Trapping $200 to $500.",
     h1: "Rodent Control in La Mirada, CA",
     heroSubtext:
-      "Roof rat and mouse removal for La Mirada's 1950s and 1960s tract homes, townhomes and condos, just over the county line from Yogi's base in Anaheim.",
+      "Roof rat and mouse removal for La Mirada's 1950s and 1960s tract homes, townhomes and condos, from a licensed owner-operator based in Santa Ana.",
     summary:
       "Yogi's Pest Control removes rats and mice from La Mirada homes. Owner-operator Yobani Arreola inspects the attic, roofline and garage for free, photographs each entry point, and quotes trapping, sealing and any cleanup separately. Trapping with follow-up visits typically costs $200 to $500, and the exact price comes after the free inspection.",
     sections: [
@@ -744,7 +744,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         heading: "Book a Free Rodent Inspection in La Mirada",
         body: [
-          "Yogi's Pest Control is based at 2626 W Ball Rd in Anaheim, just south of La Mirada, and works 7 days a week, 8 AM to 8 PM. License: California Structural Pest Control Board OPR 14866. Call 714-323-8262 or book online.",
+          "Yogi's Pest Control is based in Santa Ana and works in La Mirada 7 days a week, 8 AM to 8 PM. License: California Structural Pest Control Board OPR 14866. Call 714-323-8262 or book online.",
         ],
         link: { href: "/book?pest=rodent-control&city=la-mirada", label: "Request a free rodent inspection in La Mirada" },
       },
@@ -850,7 +850,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         heading: "Animal in Your La Mirada Home?",
         body: [
-          "Close the room off, keep pets and kids away, and do not try to handle the animal. Call 714-323-8262. Yogi's is based just south of La Mirada in Anaheim and works 7 days a week, 8 AM to 8 PM.",
+          "Close the room off, keep pets and kids away, and do not try to handle the animal. Call 714-323-8262. Yogi's is based in Santa Ana and works 7 days a week, 8 AM to 8 PM.",
         ],
         link: { href: "/book?pest=wildlife-trapping&city=la-mirada", label: "Request a free wildlife inspection in La Mirada" },
       },
@@ -963,7 +963,7 @@ export const CITY_SERVICE_PAGES_MONEY_4: CityServicePage[] = [
       {
         heading: "Book a Free Rodent Inspection in Hacienda Heights",
         body: [
-          "Yogi's Pest Control is based at 2626 W Ball Rd in Anaheim and works in Hacienda Heights 7 days a week, 8 AM to 8 PM. License: California Structural Pest Control Board OPR 14866. Call 714-323-8262 or book online.",
+          "Yogi's Pest Control is based in Santa Ana and works in Hacienda Heights 7 days a week, 8 AM to 8 PM. License: California Structural Pest Control Board OPR 14866. Call 714-323-8262 or book online.",
         ],
         link: { href: "/book?pest=rodent-control&city=hacienda-heights", label: "Request a free rodent inspection in Hacienda Heights" },
       },

@@ -257,7 +257,7 @@ export const CITY_CONTENT_2: CityContent[] = [
       {
         question: "How fast can you get to Westminster?",
         answer:
-          "We're based in Anaheim, a short drive away, and we're open 7 days a week from 8AM to 8PM. Same-day visits are often possible. Call 714-323-8262.",
+          "We're based in Santa Ana, a short drive away, and we're open 7 days a week from 8AM to 8PM. Call 714-323-8262 and he'll tell you the soonest time he can come.",
       },
     ],
     nearby: ["garden-grove", "huntington-beach", "fountain-valley", "stanton"],
@@ -339,7 +339,7 @@ export const CITY_CONTENT_2: CityContent[] = [
       {
         question: "Do you service Foothill Ranch and Portola Hills?",
         answer:
-          "Yes. We cover all of Lake Forest, including Foothill Ranch, Portola Hills, Baker Ranch and the original El Toro neighborhoods. We're based in Anaheim and open 7 days a week.",
+          "Yes. We cover all of Lake Forest, including Foothill Ranch, Portola Hills, Baker Ranch and the original El Toro neighborhoods. We're based in Santa Ana and open 7 days a week.",
       },
       {
         question: "How much does commercial pest control cost in Lake Forest?",

@@ -69,7 +69,7 @@ export const CITY_SERVICE_PAGES_MONEY_3: CityServicePage[] = [
         body: [
           "If droppings are limited to a few spots, they can usually be cleaned and sanitized during the rodent work. If the insulation is matted with urine and droppings, Yobani quotes an attic cleanout as its own line: removal of the soiled insulation, sanitizing, and new insulation. Cleanup is always done after the openings are sealed, so it only has to be done once.",
           "After that, a few habits in Fullerton yards make a real difference. Pick fruit as it ripens and pick up what falls, keep limbs several feet off the roof, pull ivy off walls near the house, and keep pet food and bird seed in sealed bins. The Orange County Mosquito and Vector Control District (ocvector.org, 714-971-2421) has run a roof rat program since 1975 and can advise on neighborhood rat problems. The trapping and sealing on your own house is private work.",
-          "To get on the schedule, book a free inspection online or call 714-323-8262. Yobani works 7 days a week, 8 AM to 8 PM, out of west Anaheim, a short drive from Fullerton.",
+          "To get on the schedule, book a free inspection online or call 714-323-8262. Yobani works 7 days a week, 8 AM to 8 PM, out of Santa Ana.",
         ],
         link: { href: "/book?pest=rodent-control&city=fullerton", label: "Book a free rodent inspection in Fullerton" },
       },
@@ -376,7 +376,7 @@ export const CITY_SERVICE_PAGES_MONEY_3: CityServicePage[] = [
         heading: "Wildlife Removal Cost in Yorba Linda",
         body: [
           "Trapping typically runs $250 to $600 per job, depending on the animal, the den location and how many visits it takes. Sealing is quoted separately because a single shed and a whole hillside deck are very different jobs. Barns and outbuildings are quoted with the house if you want them covered. You get the exact price in writing after the free inspection.",
-          "Book online or call 714-323-8262. Yobani works 7 days a week, 8 AM to 8 PM, out of west Anaheim.",
+          "Book online or call 714-323-8262. Yobani works 7 days a week, 8 AM to 8 PM, out of Santa Ana.",
         ],
         link: { href: "/book?pest=wildlife-trapping&city=yorba-linda", label: "Book a free wildlife inspection in Yorba Linda" },
       },
@@ -838,7 +838,7 @@ export const CITY_SERVICE_PAGES_MONEY_3: CityServicePage[] = [
       "Roof rats in a Cerritos attic or garage? Free inspection with photos of each entry point, trapping, steel-mesh sealing with a 1-year warranty. From $200. 714-323-8262.",
     h1: "Rodent Control and Rat Removal in Cerritos, CA",
     heroSubtext:
-      "Attic and garage rat removal for Cerritos homes, from a licensed owner-operator based in west Anaheim, a short drive across the county line.",
+      "Attic and garage rat removal for Cerritos homes, from a licensed owner-operator based in Santa Ana.",
     summary:
       "Yogi's Pest Control removes rats from attics and garages in Cerritos. Owner-operator Yobani Arreola inspects the roofline, attic and garage for free, photographs each entry point, then quotes trapping, sealing and any cleanup separately. Trapping with follow-up typically runs $200 to $500, sealing $300 to $1,500 or more, the same ranges he uses in Orange County, and the exact price comes after the inspection.",
     sections: [
@@ -911,7 +911,7 @@ export const CITY_SERVICE_PAGES_MONEY_3: CityServicePage[] = [
       {
         question: "Do you serve Cerritos even though it's in LA County?",
         answer:
-          "Yes. Yogi's Pest Control serves Orange County and selected southeast Los Angeles County cities, including Cerritos, Lakewood, Norwalk and Artesia. Yobani is based in west Anaheim, close to the county line.",
+          "Yes. Yogi's Pest Control serves Orange County and selected southeast Los Angeles County cities, including Cerritos, Lakewood, Norwalk and Artesia. Yobani is based in Santa Ana.",
       },
       {
         question: "How much does rat removal cost in Cerritos?",

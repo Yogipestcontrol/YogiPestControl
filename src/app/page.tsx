@@ -14,7 +14,7 @@ export const metadata = pageMeta({
   title: "Pest Control in Orange County & LA County, CA | Yogi's Pest Control",
   absoluteTitle: true,
   description:
-    "Owner-operated pest control in Orange County and southeast LA County, based in Anaheim. Rats, attic cleanouts, wildlife, ants and more. 5.0 on Google.",
+    "Owner-operated pest control in Orange County and southeast LA County, based in Santa Ana. Rats, attic cleanouts, wildlife, ants and more. 5.0 on Google.",
   path: "/",
   languages: { "en-US": "/", "es-US": "/es", "x-default": "/" },
 });
@@ -31,7 +31,7 @@ const FAQS = [
   {
     question: "Do you offer same-day service?",
     answer:
-      "Sometimes. We're based in Anaheim and work 7 days a week, 8 AM to 8 PM, and Yobani fits urgent jobs in when the schedule allows. For rodents, wildlife, bees or wasps, call (714) 323-8262 and he'll tell you the soonest time he can be there.",
+      "Sometimes. We're based in Santa Ana and work 7 days a week, 8 AM to 8 PM, and Yobani fits urgent jobs in when the schedule allows. For rodents, wildlife, bees or wasps, call (714) 323-8262 and he'll tell you the soonest time he can be there.",
   },
   {
     question: "Are your treatments safe around kids and pets?",
@@ -41,7 +41,7 @@ const FAQS = [
   {
     question: "What areas do you serve?",
     answer:
-      "Every city in Orange County, plus selected southeast Los Angeles County cities: Long Beach, Lakewood, Cerritos, Whittier, Norwalk, Downey, La Mirada, Bellflower, Hawaiian Gardens, Signal Hill, Artesia, Paramount, Pico Rivera, Santa Fe Springs, La Puente, Hacienda Heights, Rowland Heights, Diamond Bar, Walnut and La Habra Heights. We're based in Anaheim. If your city isn't listed, call (714) 323-8262 to check.",
+      "Every city in Orange County, plus selected southeast Los Angeles County cities: Long Beach, Lakewood, Cerritos, Whittier, Norwalk, Downey, La Mirada, Bellflower, Hawaiian Gardens, Signal Hill, Artesia, Paramount, Pico Rivera, Santa Fe Springs, La Puente, Hacienda Heights, Rowland Heights, Diamond Bar, Walnut and La Habra Heights. We're based in Santa Ana. If your city isn't listed, call (714) 323-8262 to check.",
   },
   {
     question: "What pests do you handle?",

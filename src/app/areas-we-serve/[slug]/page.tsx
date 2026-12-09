@@ -84,7 +84,7 @@ export default async function CityPage({
           </h1>
           <p className="mb-8 max-w-2xl text-lg text-white/70">
             {extra?.heroSubtext ??
-              `Licensed, owner-operated pest control for homes and businesses in ${city.name}. Based in Anaheim, with free inspections 7 days a week.`}
+              `Licensed, owner-operated pest control for homes and businesses in ${city.name}. Based in Santa Ana, with free inspections 7 days a week.`}
           </p>
           <div className="flex flex-col gap-4 sm:flex-row">
             <Link

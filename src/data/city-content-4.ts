@@ -183,7 +183,7 @@ export const CITY_CONTENT_4: CityContent[] = [
       {
         question: "How quickly can you get to Laguna Hills?",
         answer:
-          "We're based in Anaheim, a straight drive down the I-5, and we're open 7 days a week from 8AM to 8PM. Call 714-323-8262 to check what's open on today's schedule.",
+          "We're based in Santa Ana, a straight drive down the I-5, and we're open 7 days a week from 8AM to 8PM. Call 714-323-8262 to check what's open on today's schedule.",
       },
     ],
     nearby: ["mission-viejo", "aliso-viejo", "lake-forest", "laguna-niguel"],

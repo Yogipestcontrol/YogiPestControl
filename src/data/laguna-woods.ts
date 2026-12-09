@@ -107,7 +107,7 @@ export const LAGUNA_WOODS_CONTENT: CityContent = {
     {
       question: "Where are you based?",
       answer:
-        "Yogi's Pest Control is based at 2626 W Ball Rd in Anaheim and serves all of Orange County, including Laguna Woods. We are open 7 days a week, 8 AM to 8 PM. Call 714-323-8262.",
+        "Yogi's Pest Control is based in Santa Ana and serves all of Orange County, including Laguna Woods. We are open 7 days a week, 8 AM to 8 PM. Call 714-323-8262.",
     },
     {
       question: "Do you use rat poison inside the Village?",

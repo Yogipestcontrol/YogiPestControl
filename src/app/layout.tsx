@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     template: "%s | Yogi's Pest Control",
   },
   description:
-    "Owner-operated pest control in Orange County and southeast LA County, based in Anaheim. Rats, attic cleanouts, wildlife and more. 5.0 on Google. 714-323-8262.",
+    "Owner-operated pest control in Orange County and southeast LA County, based in Santa Ana. Rats, attic cleanouts, wildlife and more. 5.0 on Google. 714-323-8262.",
   icons: {
     icon: [
       { url: "/favicon-32.png", sizes: "32x32", type: "image/png" },
@@ -123,7 +123,7 @@ export default function RootLayout({
               telephone: "+1-714-323-8262",
               email: SITE_CONFIG.email,
               description:
-                "Owner-operated pest control based in Anaheim, serving homes and businesses across Orange County and southeast Los Angeles County, CA. Rodent control and exclusion, attic cleanout and insulation replacement, wildlife trapping, ants, cockroaches, bed bugs and more. Licensed by the California Structural Pest Control Board (OPR 14866) and the California Department of Fish and Wildlife for trapping (TP-10962).",
+                "Owner-operated pest control based in Santa Ana, serving homes and businesses across Orange County and southeast Los Angeles County, CA. Rodent control and exclusion, attic cleanout and insulation replacement, wildlife trapping, ants, cockroaches, bed bugs and more. Licensed by the California Structural Pest Control Board (OPR 14866) and the California Department of Fish and Wildlife for trapping (TP-10962).",
               address: {
                 "@type": "PostalAddress",
                 streetAddress: SITE_CONFIG.address.street,

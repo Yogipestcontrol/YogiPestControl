@@ -13,7 +13,7 @@ export default function PrivacyPage() {
     <LegalPage title="Privacy Policy" updated="October 19, 2026">
       <p>
         {SITE_CONFIG.name} (&ldquo;we&rdquo;, &ldquo;us&rdquo;) is a pest control business based in
-        Anaheim, California. This policy explains what information we collect through{" "}
+        Santa Ana, California. This policy explains what information we collect through{" "}
         {SITE_CONFIG.url.replace("https://", "")} and how we use it.
       </p>
 

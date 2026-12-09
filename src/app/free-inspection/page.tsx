@@ -48,7 +48,7 @@ export default function FreeInspectionPage() {
                 <span className="text-accent">100% Free</span> Pest Inspection
               </h1>
               <p className="mb-8 max-w-lg text-lg leading-relaxed text-white/70">
-                Owner-operated, licensed pest control based in Anaheim, serving Orange
+                Owner-operated, licensed pest control based in Santa Ana, serving Orange
                 County and southeast Los Angeles County. We&apos;ll inspect your property,
                 identify the problem, and give you an exact quote, at no cost and with no
                 obligation.
@@ -164,7 +164,7 @@ export default function FreeInspectionPage() {
               },
               {
                 title: "No Obligation",
-                desc: "The inspection and quote are completely free. There is zero pressure to commit — the decision is entirely yours.",
+                desc: "The inspection and quote are completely free. There is zero pressure to commit. The decision is entirely yours.",
               },
             ].map(({ title, desc }) => (
               <div
@@ -186,7 +186,7 @@ export default function FreeInspectionPage() {
       <section className="bg-primary">
         <div className="mx-auto max-w-7xl px-4 py-16 text-center">
           <h2 className="mb-3 text-3xl font-bold text-white sm:text-4xl">
-            Don&apos;t Wait — Pests Won&apos;t
+            Don&apos;t Wait. Pests Won&apos;t
           </h2>
           <p className="mb-8 text-lg text-white/70">
             The longer you wait, the worse it gets. Book your free inspection now

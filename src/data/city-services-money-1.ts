@@ -428,17 +428,17 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
     serviceSlug: "rodent-control",
     metaTitle: "Rat Removal and Rodent Control in Anaheim, CA",
     metaDescription:
-      "Rats in your Anaheim attic or garage? Locally based on West Ball Road. Free inspection with photos, trapping $200 to $500, sealing quoted. 714-323-8262.",
+      "Rats in your Anaheim attic or garage? Licensed owner-operator. Free inspection with photos, trapping $200 to $500, sealing quoted. 714-323-8262.",
     h1: "Rat Removal and Rodent Control in Anaheim, CA",
     heroSubtext:
-      "Based on West Ball Road in Anaheim. Roof rats in West Anaheim tract homes and Colony bungalows, and rats on tile roofs in Anaheim Hills.",
+      "Roof rats in West Anaheim tract homes and Colony bungalows, and rats on tile roofs in Anaheim Hills.",
     summary:
-      "Yogi's Pest Control removes rats and mice from Anaheim homes and businesses. Owner-operator Yobani Arreola, based on West Ball Road in Anaheim, inspects the attic, garage and roofline for free, photographs each entry point, then quotes trapping, sealing and cleanup separately. Trapping with follow-up typically runs $200 to $500, sealing typically $300 to $1,500 or more, and the exact price comes after the inspection.",
+      "Yogi's Pest Control removes rats and mice from Anaheim homes and businesses. Owner-operator Yobani Arreola, based in Santa Ana, inspects the attic, garage and roofline for free, photographs each entry point, then quotes trapping, sealing and cleanup separately. Trapping with follow-up typically runs $200 to $500, sealing typically $300 to $1,500 or more, and the exact price comes after the inspection.",
     sections: [
       {
         heading: "Anaheim's Rodent Problem Changes Across the City",
         body: [
-          "Yogi's Pest Control is based at 2626 W Ball Rd in West Anaheim, so the flat mid-century neighborhoods along Ball, Brookhurst, Magnolia and Lincoln are home turf. Those 1950s and 1960s tract homes mostly have comp shingle roofs, gable vents and attached or detached garages. Roof rats get in through worn gable and eave vent screens and gaps where the garage roof meets the house, and mice slip under garage doors.",
+          "West Anaheim is mostly flat mid-century neighborhoods along Ball, Brookhurst, Magnolia and Lincoln. Those 1950s and 1960s tract homes mostly have comp shingle roofs, gable vents and attached or detached garages. Roof rats get in through worn gable and eave vent screens and gaps where the garage roof meets the house, and mice slip under garage doors.",
           "In the Anaheim Colony Historic District and around Downtown, older homes on raised foundations add crawl spaces and older vent screens to the list. Anaheim Hills is different again: tile roofs, ivy-covered slopes, and canyons like Santa Ana Canyon, Weir Canyon and Deer Canyon right behind the backyards.",
         ],
         link: { href: "/areas-we-serve/anaheim", label: "All pest control in Anaheim" },
@@ -494,7 +494,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
       {
         question: "Who removes rats from attics in Anaheim?",
         answer:
-          "Yogi's Pest Control, based at 2626 W Ball Rd in Anaheim. Owner-operator Yobani Arreola (license OPR 14866) does the free inspection, trapping, sealing and follow-up himself. Call 714-323-8262, 7 days a week, 8 AM to 8 PM.",
+          "Yogi's Pest Control, based in Santa Ana. Owner-operator Yobani Arreola (license OPR 14866) does the free inspection, trapping, sealing and follow-up himself. Call 714-323-8262, 7 days a week, 8 AM to 8 PM.",
       },
       {
         question: "How much does rat removal cost in Anaheim?",
@@ -533,7 +533,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
     heroSubtext:
       "Raccoons from the Anaheim Hills canyons and the Santa Ana River, skunks and opossums under West Anaheim homes: humane removal and sealing.",
     summary:
-      "Yogi's Pest Control traps and removes raccoons, skunks, opossums and tree squirrels from Anaheim attics, crawl spaces, decks and sheds, then seals the openings so another animal can't move in. Owner-operator Yobani Arreola is based in Anaheim and holds CDFW trapping license TP-10962. Removal typically costs $250 to $600, sealing is quoted separately, and the exact price comes after a free inspection.",
+      "Yogi's Pest Control traps and removes raccoons, skunks, opossums and tree squirrels from Anaheim attics, crawl spaces, decks and sheds, then seals the openings so another animal can't move in. Owner-operator Yobani Arreola is based in nearby Santa Ana and holds CDFW trapping license TP-10962. Removal typically costs $250 to $600, sealing is quoted separately, and the exact price comes after a free inspection.",
     sections: [
       {
         heading: "Anaheim Hills Backs Onto Wildlife Country",
@@ -592,7 +592,7 @@ export const CITY_SERVICE_PAGES_MONEY_1: CityServicePage[] = [
       {
         question: "Who removes raccoons in Anaheim Hills?",
         answer:
-          "Yogi's Pest Control, based in Anaheim. Owner-operator Yobani Arreola holds CDFW trapping license TP-10962, removes the raccoon humanely and seals the roof or vent openings it used. The inspection is free. Call 714-323-8262.",
+          "Yogi's Pest Control, based in Santa Ana. Owner-operator Yobani Arreola holds CDFW trapping license TP-10962, removes the raccoon humanely and seals the roof or vent openings it used. The inspection is free. Call 714-323-8262.",
       },
       {
         question: "How much does wildlife removal cost in Anaheim?",

@@ -9,10 +9,10 @@ import { heroImages } from "@/lib/images";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "About Yogi's Pest Control | Owner Yobani Arreola, Anaheim CA",
+  title: "About Yogi's Pest Control | Owner Yobani Arreola, Santa Ana CA",
   absoluteTitle: true,
   description:
-    "Owner-operated by Yobani Arreola (CA SPCB OPR 14866, CDFW trapping TP-10962), based in Anaheim, serving Orange County and southeast LA County.",
+    "Owner-operated by Yobani Arreola (CA SPCB OPR 14866, CDFW trapping TP-10962), based in Santa Ana, serving Orange County and southeast LA County.",
   path: "/about",
 });
 
@@ -73,7 +73,7 @@ export default function AboutPage() {
             About Yogi&apos;s Pest Control
           </h1>
           <p className="mx-auto max-w-2xl text-lg text-white/70">
-            Owner-operated pest control from Anaheim. When you call Yogi&apos;s, you
+            Owner-operated pest control from Santa Ana. When you call Yogi&apos;s, you
             get Yobani: the licensed operator who does the inspection and the work.
           </p>
         </div>
@@ -118,7 +118,7 @@ export default function AboutPage() {
                   { stat: `${GOOGLE_PROFILE.rating.toFixed(1)}★`, label: `${GOOGLE_PROFILE.reviewCount} Google reviews` },
                   { stat: SITE_CONFIG.license, label: "CA SPCB license" },
                   { stat: SITE_CONFIG.trappingLicense, label: "CDFW trapping license" },
-                  { stat: `Est. ${SITE_CONFIG.founded}`, label: "Based in Anaheim" },
+                  { stat: `Est. ${SITE_CONFIG.founded}`, label: "Based in Santa Ana" },
                   { stat: "7 days", label: "8AM – 8PM" },
                 ].map(({ stat, label }) => (
                   <div key={label} className="rounded-xl border border-border bg-surface p-4 text-center">

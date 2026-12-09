@@ -90,7 +90,7 @@ For most Orange County homes that have had rats in the attic or garage, yes. Exc
 
 ## Get a Free Exclusion Inspection
 
-Yogi's Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866), and based in Anaheim. We handle [rodent exclusion in Orange County](/services/exclusion-repairs) along with [rodent trapping and control](/services/rodent-control), and we follow up until the activity stops. Our [rodent control in Costa Mesa](/areas-we-serve/costa-mesa/rodent-control) page covers the coastal side of the county. We serve every city in Orange County 7 days a week, 8 AM to 8 PM. Call 714-323-8262 or [book a free inspection](/book).`,
+Yogi's Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866), and based in Santa Ana. We handle [rodent exclusion in Orange County](/services/exclusion-repairs) along with [rodent trapping and control](/services/rodent-control), and we follow up until the activity stops. Our [rodent control in Costa Mesa](/areas-we-serve/costa-mesa/rodent-control) page covers the coastal side of the county. We serve every city in Orange County 7 days a week, 8 AM to 8 PM. Call 714-323-8262 or [book a free inspection](/book).`,
   },
   {
     slug: "why-argentine-ants-invade-orange-county-homes-after-rain",
@@ -294,7 +294,7 @@ If a skunk sprays near the house and leaves, the odor usually fades over several
 
 If the smell is strong or getting worse, call early. We often trace the source the same day. Learn more about our [wildlife trapping and removal in Orange County](/services/wildlife-trapping), our [dead animal removal and odor cleanup](/services/dead-animal-removal), and [crawlspace and foundation exclusion repairs](/services/exclusion-repairs). Opossums are the other frequent crawlspace guest; read about them on our [opossum identification page](/pests/opossums).
 
-Yogi's Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866), and based in Anaheim. We serve all of Orange County 7 days a week, 8 AM to 8 PM. Call 714-323-8262 for a free inspection.`,
+Yogi's Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866), and based in Santa Ana. We serve all of Orange County 7 days a week, 8 AM to 8 PM. Call 714-323-8262 for a free inspection.`,
   },
   {
     slug: "gophers-orange-county-yards-signs-trapping-prevention",
@@ -394,6 +394,6 @@ Call for trapping as soon as new mounds appear in a bed you care about.
 
 ## Get Help With Gophers
 
-Learn how our [gopher control service in Orange County](/services/gopher-control) works, or see our full [Orange County pest control price list](/pest-control-cost). Yogi's Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866), and based in Anaheim. We serve every city in Orange County 7 days a week, 8 AM to 8 PM. Call 714-323-8262 for a free inspection.`,
+Learn how our [gopher control service in Orange County](/services/gopher-control) works, or see our full [Orange County pest control price list](/pest-control-cost). Yogi's Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866), and based in Santa Ana. We serve every city in Orange County 7 days a week, 8 AM to 8 PM. Call 714-323-8262 for a free inspection.`,
   },
 ];

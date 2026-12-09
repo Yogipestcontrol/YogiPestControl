@@ -25,7 +25,7 @@ export function GET() {
 
   const body = `# ${SITE_CONFIG.name}
 
-> Owner-operated pest control company based in Anaheim, California, serving homes and businesses in Orange County and selected southeast Los Angeles County cities. Run by ${SITE_CONFIG.owner}, who does every inspection and job himself. Licensed by the California Structural Pest Control Board (operator license ${SITE_CONFIG.license}) and the California Department of Fish and Wildlife (trapping license ${SITE_CONFIG.trappingLicense}).
+> Owner-operated pest control company based in Santa Ana, California, serving homes and businesses in Orange County and selected southeast Los Angeles County cities. Run by ${SITE_CONFIG.owner}, who does every inspection and job himself. Licensed by the California Structural Pest Control Board (operator license ${SITE_CONFIG.license}) and the California Department of Fish and Wildlife (trapping license ${SITE_CONFIG.trappingLicense}).
 
 ## Specialties
 Rodent exclusion, attic cleanout and insulation replacement, and wildlife trapping (raccoons, opossums, skunks, squirrels), along with rodent control. Estimates include a photo of each entry point. Exclusion (sealing) work carries a one-year warranty. Trapped raccoons, skunks and opossums are removed humanely; California law does not allow them to be relocated. The exact price is quoted after the free inspection.

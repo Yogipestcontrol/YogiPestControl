@@ -19,7 +19,7 @@ const BASE_CITY_SERVICE_PAGES: CityServicePage[] = [
       "Mosquito control for Costa Mesa yards near the Back Bay and Santa Ana River. One-time treatments $150–$300, monthly plans $100–$175. Call 714-323-8262.",
     h1: "Mosquito Control in Costa Mesa, CA",
     heroSubtext:
-      "Yard mosquito treatments for Eastside patios, Mesa Verde backyards and Westside lots, from a licensed owner-operator based in Anaheim.",
+      "Yard mosquito treatments for Eastside patios, Mesa Verde backyards and Westside lots, from a licensed owner-operator based in Santa Ana.",
     summary:
       "Yogi's Pest Control treats Costa Mesa yards for mosquitoes by finding and clearing the small water sources they breed in, treating water that can't be dumped, and applying an EPA-registered barrier spray to the shady spots where adults rest. A one-time treatment typically runs $150 to $300, and a monthly plan during the May–October season runs $100 to $175 per month. Inspections are free and we can usually schedule within a day or two, seven days a week.",
     sections: [
@@ -103,7 +103,7 @@ const BASE_CITY_SERVICE_PAGES: CityServicePage[] = [
       {
         question: "How quickly can you come out to Costa Mesa?",
         answer:
-          "We are based in Anaheim, a short drive from Costa Mesa, and work 7 days a week from 8 AM to 8 PM. Most mosquito inspections can be scheduled within a day or two. Call 714-323-8262.",
+          "We are based in Santa Ana, a short drive from Costa Mesa, and work 7 days a week from 8 AM to 8 PM. Most mosquito inspections can be scheduled within a day or two. Call 714-323-8262.",
       },
     ],
     updated: "2026-10-19",

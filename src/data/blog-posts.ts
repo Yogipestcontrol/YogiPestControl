@@ -1440,7 +1440,7 @@ If your mosquito problem is mild or limited to a short stretch of summer, start 
 
 ## Get a Free Mosquito Quote
 
-Yogi's Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866), and based in Anaheim. We serve all of Orange County 7 days a week from 8 AM to 8 PM. For our full price list across all services, see the pest control cost page, or read about how our [mosquito control service](/services/mosquito-control) works. Call 714-323-8262 to schedule a free inspection.`,
+Yogi's Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866), and based in Santa Ana. We serve all of Orange County 7 days a week from 8 AM to 8 PM. For our full price list across all services, see the pest control cost page, or read about how our [mosquito control service](/services/mosquito-control) works. Call 714-323-8262 to schedule a free inspection.`,
   },
   {
     slug: "why-mosquitoes-bite-during-the-day-orange-county-aedes",
@@ -1674,7 +1674,7 @@ Rats can carry and spread diseases through droppings, urine and parasites, and t
 
 Our [Costa Mesa rodent control page](/areas-we-serve/costa-mesa/rodent-control) goes into the specific neighborhoods and housing types we work in, and our [rodent control service page](/services/rodent-control) explains the full process. We also have a [roof rat identification guide](/pests/roof-rats) in our pest library.
 
-Yogi's Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866), and based in Anaheim. We serve Costa Mesa and all of Orange County 7 days a week from 8 AM to 8 PM. Call 714-323-8262 for a free rodent inspection.`,
+Yogi's Pest Control is owner-operated by Yobani Arreola, licensed by the California Structural Pest Control Board (OPR 14866), and based in Santa Ana. We serve Costa Mesa and all of Orange County 7 days a week from 8 AM to 8 PM. Call 714-323-8262 for a free rodent inspection.`,
   },
   {
     slug: "bee-swarm-season-anaheim-what-to-do",

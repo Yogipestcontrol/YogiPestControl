@@ -9,7 +9,7 @@ export const metadata = pageMeta({
   title: "Control de Plagas en Orange County y Los Angeles County | Yogi's Pest Control",
   absoluteTitle: true,
   description:
-    "Control de plagas con licencia en Orange County y el sureste de Los Angeles County, con base en Anaheim. Ratas, áticos, fauna silvestre y más. 714-323-8262.",
+    "Control de plagas con licencia en Orange County y el sureste de Los Angeles County, con base en Santa Ana. Ratas, áticos, fauna silvestre y más. 714-323-8262.",
   path: "/es",
   locale: "es_US",
   languages: { "en-US": "/", "es-US": "/es", "x-default": "/" },
@@ -174,7 +174,7 @@ export default function SpanishPage() {
             inLanguage: "es-US",
             name: "Control de Plagas en Orange County y Los Angeles County, CA",
             description:
-              "Control de plagas con licencia en Orange County y el sureste de Los Angeles County, con base en Anaheim. Inspección gratuita.",
+              "Control de plagas con licencia en Orange County y el sureste de Los Angeles County, con base en Santa Ana. Inspección gratuita.",
             about: { "@id": BUSINESS_ID },
           }),
         }}
