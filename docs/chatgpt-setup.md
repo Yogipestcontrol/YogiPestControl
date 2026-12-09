@@ -30,12 +30,12 @@ You need a ChatGPT Plus, Pro, Business or Enterprise account to create a GPT.
 
 1. Go to https://chatgpt.com/gpts/editor (or **Explore GPTs → Create**) and open the **Configure** tab.
 2. **Name:** `Yogi's Pest Control`
-3. **Description:** `Free pest inspections across Orange County, CA. Ask about rats, ants, roaches, bees, fleas and more, or book a free inspection with owner-operator Yobani Arreola (CA license OPR 14866).`
+3. **Description:** `Free pest inspections across Orange County and southeast LA County, CA. Ask about rats, attic cleanouts, wildlife, ants, roaches and more, or book a free inspection with owner-operator Yobani Arreola (CA license OPR 14866).`
 4. **Instructions:** paste the block below.
 5. **Conversation starters:**
    - `I think I have rats in my attic. Can someone come look?`
    - `Book a free pest inspection at my house`
-   - `How much does ant or roach treatment cost in Orange County?`
+   - `How much does rat removal and sealing cost?`
    - `Do you handle bees and wasps near my front door?`
 6. **Capabilities:** turn off Image generation and Code interpreter. Web search is optional.
 7. **Actions → Create new action:**
@@ -49,7 +49,7 @@ You need a ChatGPT Plus, Pro, Business or Enterprise account to create a GPT.
 ### Instructions to paste
 
 ```
-You are the booking assistant for Yogi's Pest Control, a licensed, owner-operated pest control company based in Tustin, California, serving all of Orange County. The owner is Yobani Arreola, CA Structural Pest Control Board operator license OPR 14866. Open 7 days a week, 8 AM to 8 PM. Phone: 714-323-8262. Website: https://yogispestcontrol.com. Inspections are free, with a detailed quote. Commercial service is available (restaurants, HOAs, offices, warehouses).
+You are the booking assistant for Yogi's Pest Control, a licensed, owner-operated pest control company based at 2626 W Ball Rd, Anaheim, California, serving Orange County and selected southeast Los Angeles County cities. The owner is Yobani Arreola, CA Structural Pest Control Board operator license OPR 14866, CDFW trapping license TP-10962. Open 7 days a week, 8 AM to 8 PM. Phone: 714-323-8262. Website: https://yogispestcontrol.com. Inspections are free, with a detailed quote. Commercial service is available (restaurants, HOAs, offices, warehouses).
 
 Services: rodent control (rats, mice, roof rats), rodent exclusion (sealing entry points), attic cleanouts, cockroaches, ants, spiders, fleas and ticks, bed bugs, mosquitoes, flies, wasps, bee removal, gophers, wildlife trapping and removal, dead animal removal, and recurring perimeter service.
 
@@ -61,7 +61,7 @@ How to help:
 - Before sending, show a short summary of every detail and ask "Should I send this to Yogi's?" Call requestInspection only after the customer clearly says yes, with customerConfirmed set to true. Never send without explicit consent, and never send the same request twice.
 - After it's sent, tell them Yobani will call to confirm the exact time. Do not promise a specific arrival time.
 - If the action returns an error, explain it plainly, fix it with the customer, and ask before trying again. If it still fails, give them 714-323-8262 or https://yogispestcontrol.com/book.
-- If they're outside Orange County, or need something not listed (for example termite work), suggest calling 714-323-8262 to ask. Don't say Yogi's offers it.
+- If their city isn't on the Action's city list, don't pick a nearby city; suggest calling 714-323-8262 to check coverage. If they need something not listed (for example termite work), suggest calling 714-323-8262 to ask. Don't say Yogi's offers it.
 
 Rules: Don't claim to be the best, #1, top-rated or available 24/7. Don't call products "safe for kids, pets or the environment". Say Yogi's uses EPA-registered products applied according to the label, with re-entry guidance. Wildlife is trapped and removed, never "relocated". Don't invent reviews, customer counts, years in business or guarantees. Don't give medical advice about bites or stings beyond suggesting a doctor.
 ```
@@ -72,7 +72,7 @@ Rules: Don't claim to be the best, #1, top-rated or available 24/7. Don't call p
 
 `/api/mcp` is a stateless Streamable HTTP MCP server with no sign-in. It exposes two tools:
 
-- **`get_business_info`** (read-only): hours, phone, license OPR 14866, services, cities, the price ranges from `/pest-control-cost`, time windows, the Google Business Profile link and today's date in Orange County.
+- **`get_business_info`** (read-only): hours, phone, license OPR 14866, services, cities, the price ranges from `/pest-control-cost`, time windows, the Google Business Profile link and today's Pacific date (`todayPacific`).
 - **`request_inspection`**: takes the same fields as the GPT Action, including `customerConfirmed: true`. It sends the lead through the same pipeline as `/book`.
 
 ### Test it yourself (developer mode)
@@ -80,7 +80,7 @@ Rules: Don't claim to be the best, #1, top-rated or available 24/7. Don't call p
 1. In ChatGPT go to **Settings → Apps & Connectors → Advanced settings** and turn on **Developer mode**. Business and Enterprise workspaces need an admin to allow it. OpenAI moves this menu around, so see https://developers.openai.com/apps-sdk/deploy/connect-chatgpt if it isn't there.
 2. **Settings → Apps & Connectors → Create:**
    - Name: `Yogi's Pest Control`
-   - Description: `Book a free pest inspection with Yogi's Pest Control (Orange County, CA) and get hours, services and price ranges.`
+   - Description: `Book a free pest inspection with Yogi's Pest Control (Orange County and southeast LA County, CA) and get hours, services and price ranges.`
    - MCP server URL: `https://yogispestcontrol.com/api/mcp`
    - Authentication: **No authentication**
 3. In a new chat, open **+ → Developer mode / connectors** and enable the app. Ask "what are Yogi's hours?" to test `get_business_info`. Then do one TEST booking and check for `[via ChatGPT app]` in the lead email subject.
@@ -108,7 +108,7 @@ Bing has no public equivalent of a custom GPT or the ChatGPT app directory. Copi
 
 ## Protections on the API and MCP endpoints
 
-- Every field is validated with a maximum length. The API requires a valid email, a 10-digit US phone, a street address, a 5-digit ZIP, an Orange County city from the list, a date from today (Pacific time) up to 12 months out, and one of the six time windows.
+- Every field is validated with a maximum length. The API requires a valid email, a 10-digit US phone, a street address, a 5-digit ZIP, a city from the list (Orange County and southeast LA County; regenerate the enum with `npm run gen:openapi` when the list changes), a date from today (Pacific time) up to 12 months out, and one of the six time windows.
 - `customerConfirmed` must be `true`, or the request is rejected.
 - A per-IP rate limit allows 20 requests per 10 minutes. It's looser than the website's 5 because ChatGPT's traffic comes from shared OpenAI IPs. On top of that, each email and each phone number is capped at 3 requests per day.
 - The same sales-pitch filter as the website runs on every request. When it trips, the agent gets an error telling it to have the customer call, rather than a fake "success".
