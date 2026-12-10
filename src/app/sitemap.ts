@@ -6,6 +6,7 @@ import { blogPosts } from "@/data/blog-posts";
 import { blogCategories } from "@/data/blog-categories";
 import { CONTENT_UPDATED } from "@/lib/seo";
 import { CITY_SERVICE_PAGES } from "@/data/city-services";
+import { publishedJobStories } from "@/data/job-stories";
 
 const BASE_URL = "https://yogispestcontrol.com";
 
@@ -82,6 +83,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.5,
   }));
 
+  // Job stories: only the ones the owner has approved and published.
+  const jobStories = publishedJobStories();
+  const jobPages: MetadataRoute.Sitemap = jobStories.length
+    ? [
+        { url: `${BASE_URL}/jobs`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.6 },
+        ...jobStories.map((s) => ({
+          url: `${BASE_URL}/jobs/${s.slug}`,
+          lastModified: new Date(`${s.month}-01`),
+          changeFrequency: "yearly" as const,
+          priority: 0.5,
+        })),
+      ]
+    : [];
+
   return [
     ...staticPages,
     ...servicePages,
@@ -90,5 +105,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...pestPages,
     ...blogPages,
     ...categoryPages,
+    ...jobPages,
   ];
 }

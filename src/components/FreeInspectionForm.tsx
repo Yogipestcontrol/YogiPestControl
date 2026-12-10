@@ -1,165 +1,453 @@
 "use client";
 
-import { useState } from "react";
-import { CheckCircle, Loader2 } from "lucide-react";
-import { SITE_CONFIG, SERVICES } from "@/lib/constants";
-import { trackContactFormSubmit } from "@/lib/analytics";
+import { useEffect, useState, type FormEvent, type ReactNode } from "react";
+import Link from "next/link";
+import { CheckCircle, Loader2, Phone } from "lucide-react";
+import { SITE_CONFIG, SERVICES, SERVICE_CITIES, COUNTY_LABEL, type ServiceCounty } from "@/lib/constants";
+import { trackBookingFormSubmit } from "@/lib/analytics";
 import { useFormGuard } from "@/components/FormGuard";
 
-const inputClass =
-  "rounded-lg border border-border bg-background px-4 py-3 text-sm text-foreground placeholder:text-muted focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20";
+/**
+ * Short callback request used on /book and /free-inspection: name, phone, city and
+ * what's going on. It is sent right away to /api/booking. The success screen then offers
+ * an optional second form (address, ZIP, preferred day and time, email, notes) that is
+ * sent as extra details for the same request. Nothing is scheduled until Yobani calls,
+ * so this never says "booked".
+ */
 
-export function FreeInspectionForm() {
-  const [formData, setFormData] = useState({ name: "", phone: "", email: "", address: "", zip: "", service: "", message: "" });
-  const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
+// Keep in sync with TIME_SLOTS in src/lib/inspection-request.ts (the API checks them).
+const TIME_SLOTS = [
+  "8:00 AM - 10:00 AM",
+  "10:00 AM - 12:00 PM",
+  "12:00 PM - 2:00 PM",
+  "2:00 PM - 4:00 PM",
+  "4:00 PM - 6:00 PM",
+  "6:00 PM - 8:00 PM",
+];
+
+const CITY_GROUPS = (["Orange", "Los Angeles"] as ServiceCounty[]).map((county) => ({
+  label: COUNTY_LABEL[county],
+  cities: SERVICE_CITIES.filter((c) => c.county === county).sort((a, b) => a.name.localeCompare(b.name)),
+}));
+
+const inputClass =
+  "w-full rounded-lg border border-border bg-background px-4 py-3 text-sm text-foreground placeholder:text-muted focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20";
+const labelClass = "mb-1.5 block text-sm font-medium text-foreground";
+
+type ShortForm = { name: string; phone: string; city: string; pestType: string; notes: string };
+type DetailsForm = { address: string; zip: string; date: string; time: string; email: string; notes: string };
+
+const EMPTY_SHORT: ShortForm = { name: "", phone: "", city: "", pestType: "", notes: "" };
+const EMPTY_DETAILS: DetailsForm = { address: "", zip: "", date: "", time: "", email: "", notes: "" };
+
+// Unsent answers survive a reload (people and browser agents both do this mid-form).
+const DRAFT_KEY = "yogis-callback-draft";
+
+/** Match ?pest= / ?service= / ?city= by slug or name, e.g. ?service=rodent-control or ?city=Santa%20Ana. */
+function matchOption<T extends { slug: string; name: string }>(list: readonly T[], value: string | null) {
+  if (!value) return "";
+  const norm = (v: string) => v.trim().toLowerCase().replace(/[\s_-]+/g, " ");
+  const k = norm(value);
+  return list.find((o) => norm(o.slug) === k || norm(o.name) === k)?.slug ?? "";
+}
+
+function todayISO() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
+const phoneDigits = (v: string) => v.replace(/\D/g, "").replace(/^1(?=\d{10}$)/, "");
+
+export function FreeInspectionForm({
+  form = "free-inspection",
+  prefillFromUrl = false,
+  intro,
+}: {
+  /** Heading/intro shown above the short form only (hidden on the success screen). */
+  intro?: ReactNode;
+  /** Which page this sits on. Tells Yobani's office inbox where the lead came from. */
+  form?: "book" | "free-inspection";
+  /** Read ?city=, ?service= (or ?pest=) from the URL and keep an unsent draft in this tab. */
+  prefillFromUrl?: boolean;
+} = {}) {
+  const [short, setShort] = useState<ShortForm>(EMPTY_SHORT);
+  const [details, setDetails] = useState<DetailsForm>(EMPTY_DETAILS);
+  const [status, setStatus] = useState<"idle" | "loading" | "sent" | "error">("idle");
+  const [detailsStatus, setDetailsStatus] = useState<"idle" | "loading" | "sent" | "error">("idle");
+  const [minDate] = useState(todayISO);
   const { guard, honeypot } = useFormGuard();
 
-  const updateField = (field: keyof typeof formData, value: string) =>
-    setFormData((prev) => ({ ...prev, [field]: value }));
+  useEffect(() => {
+    if (!prefillFromUrl) return;
+    let draft: Partial<ShortForm> = {};
+    try {
+      const saved = sessionStorage.getItem(DRAFT_KEY);
+      if (saved) draft = JSON.parse(saved) as Partial<ShortForm>;
+    } catch {
+      // Storage blocked or bad JSON: start fresh.
+    }
+    const params = new URLSearchParams(window.location.search);
+    const pestParam = params.get("service") ?? params.get("pest");
+    const fromUrl: Partial<ShortForm> = {};
+    const pest = pestParam === "other" ? "other" : matchOption(SERVICES, pestParam);
+    const city = matchOption(SERVICE_CITIES, params.get("city"));
+    if (pest) fromUrl.pestType = pest;
+    if (city) fromUrl.city = city;
+    if (!Object.keys(draft).length && !Object.keys(fromUrl).length) return;
+    setShort((prev) => {
+      const next = { ...prev };
+      for (const k of Object.keys(EMPTY_SHORT) as (keyof ShortForm)[]) {
+        const v = fromUrl[k] ?? draft[k];
+        if (typeof v === "string") next[k] = v;
+      }
+      return next;
+    });
+  }, [prefillFromUrl]);
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  useEffect(() => {
+    if (!prefillFromUrl) return;
+    try {
+      if (status === "sent") sessionStorage.removeItem(DRAFT_KEY);
+      else sessionStorage.setItem(DRAFT_KEY, JSON.stringify(short));
+    } catch {
+      // Storage unavailable; the in-memory state still works.
+    }
+  }, [short, status, prefillFromUrl]);
+
+  const setShortField = (field: keyof ShortForm, value: string) => setShort((prev) => ({ ...prev, [field]: value }));
+  const setDetailsField = (field: keyof DetailsForm, value: string) =>
+    setDetails((prev) => ({ ...prev, [field]: value }));
+
+  const canSend =
+    short.name.trim() !== "" &&
+    phoneDigits(short.phone).length >= 10 &&
+    short.city !== "" &&
+    (short.pestType !== "" || short.notes.trim() !== "");
+
+  const sendShort = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    if (!canSend || status === "loading") return;
     setStatus("loading");
     try {
-      const res = await fetch("/api/contact", {
+      const res = await fetch("/api/booking", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...formData, ...guard, source: "free-inspection" }),
+        body: JSON.stringify({ ...short, ...guard, stage: "callback", form }),
       });
       if (!res.ok) throw new Error("Failed");
-      trackContactFormSubmit(formData.service || "free-inspection");
-      setStatus("success");
+      trackBookingFormSubmit({ pestType: short.pestType || "not-given", city: short.city, form: `callback_${form}` });
+      setStatus("sent");
     } catch {
       setStatus("error");
     }
   };
 
-  if (status === "success") {
+  const zipOk = !details.zip || /^\d{5}$/.test(details.zip);
+  const addressOk = !details.address.trim() || details.address.trim().length >= 5;
+  const emailOk = !details.email.trim() || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(details.email.trim());
+  const hasDetails = Object.values(details).some((v) => v.trim() !== "");
+  const canSendDetails = hasDetails && zipOk && addressOk && emailOk;
+
+  const sendDetails = async (e: FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    if (!canSendDetails || detailsStatus === "loading") return;
+    setDetailsStatus("loading");
+    // The server needs a pest or a note; reuse the first note if both are empty here.
+    const notes = details.notes.trim() || (short.pestType ? "" : short.notes);
+    try {
+      const res = await fetch("/api/booking", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: short.name,
+          phone: short.phone,
+          city: short.city,
+          pestType: short.pestType,
+          ...details,
+          notes,
+          ...guard,
+          stage: "details",
+          form,
+        }),
+      });
+      if (!res.ok) throw new Error("Failed");
+      setDetailsStatus("sent");
+    } catch {
+      setDetailsStatus("error");
+    }
+  };
+
+  const callLink = (
+    <a href={SITE_CONFIG.phoneTel} className="font-semibold text-primary underline">
+      {SITE_CONFIG.phone}
+    </a>
+  );
+
+  if (status === "sent") {
     return (
-      <div className="py-6 text-center">
-        <CheckCircle className="mx-auto mb-4 h-12 w-12 text-green-600" />
-        <h3 className="mb-2 text-xl font-bold text-foreground">Request received!</h3>
-        <p className="text-sm text-muted">
-          We&apos;ll call you shortly to confirm your inspection. Need us sooner? Call{" "}
-          <a href={SITE_CONFIG.phoneTel} className="font-semibold text-primary">
-            {SITE_CONFIG.phone}
-          </a>
-          .
-        </p>
+      <div className="relative">
+        <div className="text-center" role="status">
+          <CheckCircle className="mx-auto mb-4 h-12 w-12 text-green-600" aria-hidden="true" />
+          <h2 className="mb-2 text-2xl font-bold text-foreground">Got it. Yobani will call you to set up a time.</h2>
+          <p className="text-sm text-muted">
+            He&apos;ll call {short.phone}. Want to talk sooner? Call {callLink}.
+          </p>
+        </div>
+
+        {detailsStatus === "sent" ? (
+          <p className="mt-8 rounded-lg border border-border bg-background p-4 text-center text-sm text-foreground" role="status">
+            Thanks, Yobani has your extra details too.
+          </p>
+        ) : (
+          <form
+            onSubmit={sendDetails}
+            noValidate
+            aria-label="Optional details for your request"
+            className="mt-8 border-t border-border pt-8"
+          >
+            {honeypot}
+            <h3 className="mb-1 text-lg font-bold text-foreground">Optional: add a few details</h3>
+            <p className="mb-6 text-sm text-muted">
+              This helps Yobani plan the visit. Skip it if you&apos;d rather sort it out on the phone.
+            </p>
+            <div className="space-y-5">
+              <div className="grid gap-5 sm:grid-cols-3">
+                <div className="sm:col-span-2">
+                  <label htmlFor="cb-address" className={labelClass}>Street address</label>
+                  <input
+                    id="cb-address"
+                    name="address"
+                    type="text"
+                    maxLength={200}
+                    autoComplete="street-address"
+                    value={details.address}
+                    onChange={(e) => setDetailsField("address", e.target.value)}
+                    placeholder="123 Main St, Apt 4"
+                    aria-invalid={!addressOk}
+                    className={inputClass}
+                  />
+                </div>
+                <div>
+                  <label htmlFor="cb-zip" className={labelClass}>ZIP code</label>
+                  <input
+                    id="cb-zip"
+                    name="zip"
+                    type="text"
+                    inputMode="numeric"
+                    pattern="[0-9]{5}"
+                    maxLength={5}
+                    autoComplete="postal-code"
+                    value={details.zip}
+                    onChange={(e) => setDetailsField("zip", e.target.value.replace(/\D/g, ""))}
+                    placeholder="92701"
+                    aria-invalid={!zipOk}
+                    className={inputClass}
+                  />
+                </div>
+              </div>
+              <div className="grid gap-5 sm:grid-cols-2">
+                <div>
+                  <label htmlFor="cb-date" className={labelClass}>Day that works for you</label>
+                  <input
+                    id="cb-date"
+                    name="date"
+                    type="date"
+                    min={minDate}
+                    suppressHydrationWarning
+                    value={details.date}
+                    onChange={(e) => setDetailsField("date", e.target.value)}
+                    className={inputClass}
+                  />
+                </div>
+                <div>
+                  <label htmlFor="cb-time" className={labelClass}>Time of day</label>
+                  <select
+                    id="cb-time"
+                    name="time"
+                    value={details.time}
+                    onChange={(e) => setDetailsField("time", e.target.value)}
+                    className={inputClass}
+                  >
+                    <option value="">Any time</option>
+                    {TIME_SLOTS.map((slot) => (
+                      <option key={slot} value={slot}>{slot}</option>
+                    ))}
+                  </select>
+                </div>
+              </div>
+              <div>
+                <label htmlFor="cb-email" className={labelClass}>Email</label>
+                <input
+                  id="cb-email"
+                  name="email"
+                  type="email"
+                  maxLength={254}
+                  autoComplete="email"
+                  inputMode="email"
+                  value={details.email}
+                  onChange={(e) => setDetailsField("email", e.target.value)}
+                  placeholder="you@example.com"
+                  aria-invalid={!emailOk}
+                  className={inputClass}
+                />
+              </div>
+              <div>
+                <label htmlFor="cb-notes" className={labelClass}>Anything else?</label>
+                <textarea
+                  id="cb-notes"
+                  name="notes"
+                  rows={3}
+                  maxLength={2000}
+                  value={details.notes}
+                  onChange={(e) => setDetailsField("notes", e.target.value)}
+                  placeholder="Where you see them, how long it's been going on, gate code"
+                  className={inputClass}
+                />
+                <p className="mt-1.5 text-xs text-muted">
+                  Have photos? Mention it here and text them to {SITE_CONFIG.phone}.
+                </p>
+              </div>
+            </div>
+            {detailsStatus === "error" && (
+              <p role="alert" className="mt-4 text-sm text-red-600">
+                That didn&apos;t go through, but your callback request did. You can tell Yobani on the phone or call {callLink}.
+              </p>
+            )}
+            <button
+              type="submit"
+              disabled={!canSendDetails || detailsStatus === "loading"}
+              className="mt-6 flex w-full items-center justify-center gap-2 rounded-lg bg-primary px-6 py-3.5 text-base font-semibold text-white transition-all hover:bg-primary-light disabled:cursor-not-allowed disabled:opacity-50"
+            >
+              {detailsStatus === "loading" ? (
+                <><Loader2 className="h-5 w-5 animate-spin" aria-hidden="true" /> Sending...</>
+              ) : (
+                "Send these details"
+              )}
+            </button>
+          </form>
+        )}
       </div>
     );
   }
 
   return (
-    <form onSubmit={handleSubmit} className="relative flex flex-col gap-4">
+    <form
+      id="booking-form"
+      name="callback"
+      aria-label="Request a call back for a free pest inspection"
+      noValidate
+      onSubmit={sendShort}
+      className="relative flex flex-col gap-5"
+    >
+      {intro}
       {honeypot}
-      <input
-        type="text"
-        name="name"
-        aria-label="Full name"
-        placeholder="Full Name *"
-        required
-        autoComplete="name"
-        value={formData.name}
-        onChange={(e) => updateField("name", e.target.value)}
-        className={inputClass}
-      />
-      <input
-        type="tel"
-        name="phone"
-        aria-label="Phone number"
-        placeholder="Phone Number *"
-        required
-        autoComplete="tel"
-        value={formData.phone}
-        onChange={(e) => updateField("phone", e.target.value)}
-        className={inputClass}
-      />
-      <div className="grid grid-cols-3 gap-3">
+      <div>
+        <label htmlFor="cb-name" className={labelClass}>Your name *</label>
         <input
+          id="cb-name"
+          name="name"
           type="text"
-          name="address"
-          aria-label="Street address"
-          placeholder="Street Address *"
           required
-          minLength={5}
-          autoComplete="street-address"
-          value={formData.address}
-          onChange={(e) => updateField("address", e.target.value)}
-          className={`${inputClass} col-span-2`}
-        />
-        <input
-          type="text"
-          name="zip"
-          aria-label="ZIP code"
-          placeholder="ZIP *"
-          required
-          inputMode="numeric"
-          pattern="\d{5}"
-          maxLength={5}
-          autoComplete="postal-code"
-          value={formData.zip}
-          onChange={(e) => updateField("zip", e.target.value.replace(/\D/g, ""))}
+          maxLength={100}
+          autoComplete="name"
+          value={short.name}
+          onChange={(e) => setShortField("name", e.target.value)}
+          placeholder="Maria Lopez"
           className={inputClass}
         />
       </div>
-      <input
-        type="email"
-        name="email"
-        aria-label="Email address"
-        placeholder="Email Address"
-        autoComplete="email"
-        value={formData.email}
-        onChange={(e) => updateField("email", e.target.value)}
-        className={inputClass}
-      />
-      <select
-        name="service"
-        aria-label="Pest type"
-        value={formData.service}
-        onChange={(e) => updateField("service", e.target.value)}
-        className={inputClass}
-      >
-        <option value="">What pest are you dealing with?</option>
-        {SERVICES.map((s) => (
-          <option key={s.slug} value={s.slug}>
-            {s.name}
-          </option>
-        ))}
-        <option value="other">Other / Not Sure</option>
-      </select>
-      <textarea
-        name="message"
-        aria-label="Describe your pest problem"
-        placeholder="Describe your pest problem (optional)"
-        rows={3}
-        value={formData.message}
-        onChange={(e) => updateField("message", e.target.value)}
-        className={inputClass}
-      />
+      <div>
+        <label htmlFor="cb-phone" className={labelClass}>Phone number *</label>
+        <input
+          id="cb-phone"
+          name="phone"
+          type="tel"
+          required
+          maxLength={30}
+          autoComplete="tel"
+          inputMode="tel"
+          value={short.phone}
+          onChange={(e) => setShortField("phone", e.target.value)}
+          placeholder="(714) 555-0123"
+          className={inputClass}
+        />
+      </div>
+      <div>
+        <label htmlFor="cb-city" className={labelClass}>City *</label>
+        <select
+          id="cb-city"
+          name="city"
+          required
+          autoComplete="address-level2"
+          value={short.city}
+          onChange={(e) => setShortField("city", e.target.value)}
+          className={inputClass}
+        >
+          <option value="" disabled>Select your city</option>
+          {CITY_GROUPS.map((group) => (
+            <optgroup key={group.label} label={group.label}>
+              {group.cities.map((c) => (
+                <option key={c.slug} value={c.slug}>{c.name}</option>
+              ))}
+            </optgroup>
+          ))}
+        </select>
+        <p className="mt-1.5 text-xs text-muted">City not listed? Call {callLink} and ask.</p>
+      </div>
+      <div>
+        <label htmlFor="cb-pest" className={labelClass}>What&apos;s going on? *</label>
+        <select
+          id="cb-pest"
+          name="pestType"
+          autoComplete="off"
+          value={short.pestType}
+          onChange={(e) => setShortField("pestType", e.target.value)}
+          className={inputClass}
+        >
+          <option value="">Pick a pest, or describe it below</option>
+          {SERVICES.map((s) => (
+            <option key={s.slug} value={s.slug}>{s.name}</option>
+          ))}
+          <option value="other">Other / Not sure</option>
+        </select>
+        <label htmlFor="cb-short-notes" className="sr-only">Describe the problem</label>
+        <input
+          id="cb-short-notes"
+          name="notes"
+          type="text"
+          maxLength={300}
+          value={short.notes}
+          onChange={(e) => setShortField("notes", e.target.value)}
+          placeholder="e.g. scratching in the attic at night"
+          className={`${inputClass} mt-3`}
+        />
+      </div>
+      <p id="cb-hint" className="sr-only">
+        Enter your name, a phone number with area code, your city, and pick a pest or describe the problem.
+      </p>
       {status === "error" && (
-        <p className="text-sm text-red-600">
-          Something went wrong. Please call us at{" "}
-          <a href={SITE_CONFIG.phoneTel} className="font-semibold underline">
-            {SITE_CONFIG.phone}
-          </a>
-          .
+        <p role="alert" className="text-sm text-red-600">
+          Something went wrong sending your request. Please call us at {callLink}.
         </p>
       )}
       <button
         type="submit"
-        disabled={status === "loading"}
-        className="flex items-center justify-center gap-2 rounded-lg bg-accent px-6 py-3.5 text-base font-semibold text-primary-dark transition-all hover:bg-accent-light hover:shadow-lg disabled:opacity-50"
+        disabled={!canSend || status === "loading"}
+        aria-describedby="cb-hint"
+        className="flex items-center justify-center gap-2 rounded-lg bg-accent px-6 py-3.5 text-base font-semibold text-primary-dark transition-all hover:bg-accent-light hover:shadow-lg disabled:cursor-not-allowed disabled:opacity-50"
       >
         {status === "loading" ? (
-          <>
-            <Loader2 className="h-5 w-5 animate-spin" /> Sending...
-          </>
+          <><Loader2 className="h-5 w-5 animate-spin" aria-hidden="true" /> Sending...</>
         ) : (
-          "Get My Free Inspection"
+          <><Phone className="h-5 w-5" aria-hidden="true" /> Call Me Back</>
         )}
       </button>
-      <p className="text-center text-xs text-muted">No obligation. No credit card required. 100% free.</p>
+      <p className="text-center text-xs text-muted">Free inspection. No obligation. Yobani calls you to pick a time.</p>
+      <p className="text-center text-sm">
+        <Link href="/es#formulario" hrefLang="es" lang="es" className="font-semibold text-primary underline hover:text-primary-light">
+          Se habla español: use el formulario en español
+        </Link>
+      </p>
     </form>
   );
 }

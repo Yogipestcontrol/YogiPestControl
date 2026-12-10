@@ -4,6 +4,7 @@ import Image from "next/image";
 import { Phone, ArrowRight, Shield, Clock, CheckCircle } from "lucide-react";
 import { SITE_CONFIG } from "@/lib/constants";
 import { heroImages } from "@/lib/images";
+import { SpanishCallbackForm } from "@/components/SpanishCallbackForm";
 
 export const metadata = pageMeta({
   title: "Control de Plagas en Orange County y Los Angeles County | Yogis Pest Control",
@@ -27,6 +28,26 @@ const services = [
   { name: "Trampeo de Vida Silvestre", desc: "Mapaches, zarigüeyas, zorrillos y ardillas", slug: "wildlife-trapping" },
   { name: "Limpieza de Ático", desc: "Limpieza, desinfección y reemplazo de aislamiento", slug: "attic-cleanout" },
   { name: "Sellado de Entradas", desc: "Sellamos por donde entran las ratas, con garantía de un año", slug: "exclusion-repairs" },
+];
+
+// Price ranges match PRICE_RANGES in src/app/api/mcp/business-info.ts (and /pest-control-cost).
+const quickAnswers = [
+  {
+    q: "Tengo ratas en el ático",
+    a: "Si oye rasguños o pasos en el techo en la noche, casi siempre son ratas de techo. Yobani pone trampas, busca por dónde se están metiendo y le da un presupuesto con fotos de cada entrada. El control de ratas normalmente cuesta de $200 a $500. Tapar las entradas se cobra aparte, normalmente de $300 a $1,500 o más, y tiene garantía de un año.",
+  },
+  {
+    q: "Hay mapaches o zorrillos debajo de la casa",
+    a: `Yobani tiene licencia de trampeo de Fish and Wildlife (${SITE_CONFIG.trappingLicense}). Atrapa al animal de forma humanitaria y luego se tapa por donde entró para que no se meta otro. En California no se pueden soltar mapaches, zorrillos ni tlacuaches en otro lugar. El trampeo normalmente cuesta de $250 a $600.`,
+  },
+  {
+    q: "Necesito limpiar el ático",
+    a: "Después de las ratas, el ático queda con excremento, orines y nidos. Sacamos todo eso, desinfectamos y, si hace falta, cambiamos el aislamiento. Cada parte se cotiza por separado. Normalmente va de $500 a $3,000 o más, según el tamaño del ático y cómo esté.",
+  },
+  {
+    q: "¿Cuánto cuesta la inspección?",
+    a: "La inspección es gratis y sin compromiso. Yobani viene, revisa la casa y le da el precio antes de empezar cualquier trabajo.",
+  },
 ];
 
 export default function SpanishPage() {
@@ -53,7 +74,7 @@ export default function SpanishPage() {
           </h1>
           <p className="mx-auto mb-8 max-w-2xl text-lg text-white/70">
             Servimos todas las ciudades de Orange County y ciudades del sureste de Los Angeles
-            County, desde Long Beach hasta Diamond Bar. Con base en Anaheim. Inspección gratuita,
+            County, desde Long Beach hasta Diamond Bar. Con base en Santa Ana. Inspección gratuita,
             abierto 7 días de 8 AM a 8 PM.
           </p>
           <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
@@ -64,13 +85,54 @@ export default function SpanishPage() {
               <Phone className="h-5 w-5" />
               Llame Ahora: {SITE_CONFIG.phone}
             </a>
-            <Link
-              href="/book"
-              hrefLang="en"
+            <a
+              href="#formulario"
               className="flex items-center gap-2 rounded-xl border-2 border-white/30 px-8 py-4 text-lg font-semibold text-white transition-all hover:border-white hover:bg-white/10"
             >
               Inspección Gratuita <ArrowRight className="h-5 w-5" />
-            </Link>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Spanish callback form + quick answers */}
+      <section id="formulario" className="scroll-mt-24 bg-background py-20">
+        <div className="mx-auto grid max-w-6xl gap-10 px-4 lg:grid-cols-2">
+          <div className="rounded-2xl border border-border bg-surface p-8 sm:p-10">
+            <h2 className="mb-2 text-2xl font-bold text-foreground">Pida que le llamemos</h2>
+            <p className="mb-6 text-muted">
+              Son cuatro preguntas nada más. La dirección y la hora las arregla con Yobani por
+              teléfono.
+            </p>
+            <SpanishCallbackForm />
+          </div>
+
+          <div>
+            <h2 className="mb-2 text-2xl font-bold text-foreground">Preguntas comunes</h2>
+            <p className="mb-6 text-muted">
+              ¿Prefiere hablar? Llame al{" "}
+              <a href={SITE_CONFIG.phoneTel} className="font-semibold text-primary underline">
+                {SITE_CONFIG.phone}
+              </a>
+              . Yobani habla español.
+            </p>
+            <div className="space-y-3">
+              {quickAnswers.map((qa) => (
+                <details key={qa.q} className="group rounded-xl border border-border bg-surface p-5">
+                  <summary className="cursor-pointer list-none font-semibold text-foreground marker:hidden">
+                    {qa.q}
+                  </summary>
+                  <p className="mt-3 text-sm leading-relaxed text-muted">{qa.a}</p>
+                </details>
+              ))}
+            </div>
+            <a
+              href={SITE_CONFIG.phoneTel}
+              className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-xl bg-primary px-6 py-3 font-bold text-white transition-all hover:bg-primary-light"
+            >
+              <Phone className="h-5 w-5" aria-hidden="true" />
+              Llame Ahora: {SITE_CONFIG.phone}
+            </a>
           </div>
         </div>
       </section>

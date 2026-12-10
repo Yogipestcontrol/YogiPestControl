@@ -1,7 +1,8 @@
 import Link from "next/link";
-import { Phone, Mail, MapPin, Clock, ShieldCheck, Star } from "lucide-react";
+import { Phone, MessageSquare, Mail, MapPin, Clock, ShieldCheck, Star } from "lucide-react";
 import { SITE_CONFIG, SERVICES, OC_CITIES, LA_CITIES } from "@/lib/constants";
 import { GOOGLE_PROFILE } from "@/data/reviews";
+import { TextYobaniLink } from "@/components/TextYobaniLink";
 
 const highPriorityCities = [
   ...OC_CITIES.filter((c) => c.priority === "high"),
@@ -26,6 +27,13 @@ export function Footer() {
                 <Phone className="h-4 w-4 shrink-0" />
                 {SITE_CONFIG.phone}
               </a>
+              <TextYobaniLink
+                location="footer"
+                className="flex min-h-11 items-center gap-2 transition-colors hover:text-accent md:min-h-0"
+              >
+                <MessageSquare className="h-4 w-4 shrink-0" aria-hidden />
+                Text Yobani a photo
+              </TextYobaniLink>
               <a href={`mailto:${SITE_CONFIG.email}`} className="flex min-h-11 items-center gap-2 transition-colors hover:text-accent md:min-h-0">
                 <Mail className="h-4 w-4 shrink-0" />
                 {SITE_CONFIG.email}

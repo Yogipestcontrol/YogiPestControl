@@ -5,6 +5,7 @@ import { NightToDayHero } from "@/components/home/NightToDayHero";
 import { ThreatDeck } from "@/components/home/ThreatDeck";
 import { JobSteps } from "@/components/home/JobSteps";
 import { CoverageMap } from "@/components/home/CoverageMap";
+import { SeasonalBanner } from "@/components/SeasonalBanner";
 import { faqJsonLd } from "@/components/ContentBlocks";
 import { SITE_CONFIG, SERVICES } from "@/lib/constants";
 import { GOOGLE_PROFILE, GOOGLE_REVIEWS, HOMEADVISOR_PROFILE } from "@/data/reviews";
@@ -58,6 +59,8 @@ export default function Home() {
   return (
     <>
       <NightToDayHero rating={GOOGLE_PROFILE.rating} reviewCount={GOOGLE_PROFILE.reviewCount} />
+
+      <SeasonalBanner initialMonth={new Date().getMonth()} />
 
       <ThreatDeck />
 

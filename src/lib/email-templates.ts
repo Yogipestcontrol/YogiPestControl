@@ -123,6 +123,8 @@ export function contactLeadEmail(data: {
   /** Already escaped; empty when the visitor didn't give one. */
   address?: string;
   mapsUrl?: string;
+  /** Already escaped. "How they found us" line, e.g. "ChatGPT (chatgpt.com), landed on /". */
+  foundVia?: string;
   timestamp: string;
 }) {
   return emailWrapper(`
@@ -144,6 +146,7 @@ export function contactLeadEmail(data: {
             ${infoRow("Email", data.email, { type: "email" })}
             ${infoRow("Service", data.service || "Not specified")}
             ${data.address ? infoRow("Address", data.mapsUrl ? `<a href="${data.mapsUrl}" style="color: #2563eb; text-decoration: none; font-weight: 500;">${data.address}</a>` : data.address) : ""}
+            ${data.foundVia ? infoRow("How they found us", data.foundVia) : ""}
           </table>
 
           <!-- Message -->
@@ -163,6 +166,14 @@ export function contactLeadEmail(data: {
   `);
 }
 
+/**
+ * Lead email for inspection requests. `kind`:
+ * - "callback": the short website form (name, phone, city, pest). Yobani calls to set a time.
+ * - "details": optional extras the customer added after a callback request.
+ * - "request": a website request that already has some details.
+ * - "agent": a full request from ChatGPT (date and time window always present).
+ * Every string field is already escaped; empty strings are left out.
+ */
 export function bookingLeadEmail(data: {
   name: string;
   email: string;
@@ -175,26 +186,49 @@ export function bookingLeadEmail(data: {
   time: string;
   notes: string;
   timestamp: string;
+  foundVia?: string;
+  /** "Customer prefers Spanish" for leads from the Spanish form on /es; empty otherwise. */
+  language?: string;
+  kind?: "callback" | "details" | "request" | "agent";
 }) {
+  const kind = data.kind ?? "agent";
+  const banner =
+    kind === "callback"
+      ? headerBanner("CALLBACK REQUEST", "Call this customer to set up a time for the free inspection")
+      : kind === "details"
+        ? headerBanner("More Details for a Callback Request", "The customer added details after asking for a call")
+        : kind === "request"
+          ? headerBanner("New Inspection Request", "Call to confirm a time. Nothing is scheduled yet.")
+          : headerBanner("New Inspection Booking", "A customer just scheduled a free inspection");
+  const when = [data.date, data.time].filter(Boolean);
+  const scheduleCard = when.length
+    ? `
+          <div style="background: ${BRAND.greenBg}; border: 1px solid ${BRAND.greenBorder}; border-radius: 12px; padding: 20px; text-align: center; margin-bottom: 28px;">
+            <p style="margin: 0 0 2px; font-size: 11px; color: ${BRAND.green}; text-transform: uppercase; letter-spacing: 1px; font-weight: 700;">${kind === "agent" ? "Scheduled Appointment" : "Preferred Day and Time (not confirmed)"}</p>
+            ${data.date ? `<p style="margin: 0; font-size: 20px; font-weight: 800; color: ${BRAND.greenDark}; letter-spacing: -0.3px;">${data.date}</p>` : ""}
+            ${data.time ? `<p style="margin: 4px 0 0; font-size: 15px; color: ${BRAND.greenDark}; font-weight: 600;">${data.time}</p>` : ""}
+          </div>`
+    : `
+          <div style="background: #fef3c7; border: 1px solid #fde68a; border-radius: 12px; padding: 20px; text-align: center; margin-bottom: 28px;">
+            <p style="margin: 0; font-size: 18px; font-weight: 800; color: #92400e;">CALLBACK REQUEST</p>
+            <p style="margin: 4px 0 0; font-size: 14px; color: #92400e;">No day or time picked. Call to set one up.</p>
+          </div>`;
   return emailWrapper(`
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
-      <tr>${headerBanner("New Inspection Booking", "A customer just scheduled a free inspection")}</tr>
+      <tr>${banner}</tr>
       <tr>
         <td style="padding: 32px;">
-          <!-- Appointment Card -->
-          <div style="background: ${BRAND.greenBg}; border: 1px solid ${BRAND.greenBorder}; border-radius: 12px; padding: 20px; text-align: center; margin-bottom: 28px;">
-            <p style="margin: 0 0 2px; font-size: 11px; color: ${BRAND.green}; text-transform: uppercase; letter-spacing: 1px; font-weight: 700;">Scheduled Appointment</p>
-            <p style="margin: 0; font-size: 20px; font-weight: 800; color: ${BRAND.greenDark}; letter-spacing: -0.3px;">${data.date}</p>
-            <p style="margin: 4px 0 0; font-size: 15px; color: ${BRAND.greenDark}; font-weight: 600;">${data.time}</p>
-          </div>
+          ${scheduleCard}
 
           <!-- Customer Details -->
           <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
             ${infoRow("Customer", data.name)}
             ${infoRow("Phone", data.phone, { type: "phone" })}
-            ${infoRow("Email", data.email, { type: "email" })}
+            ${data.email ? infoRow("Email", data.email, { type: "email" }) : infoRow("Email", "Not given")}
             ${infoRow("Pest Type", `<span style="display: inline-block; background: #fef3c7; color: #92400e; padding: 3px 12px; border-radius: 20px; font-size: 12px; font-weight: 700;">${data.pestType}</span>`)}
-            ${infoRow("Address", `<a href="${data.mapsUrl}" style="color: #2563eb; text-decoration: none; font-weight: 500;">${data.address}</a>`)}
+            ${data.address ? infoRow("Address", data.mapsUrl ? `<a href="${data.mapsUrl}" style="color: #2563eb; text-decoration: none; font-weight: 500;">${data.address}</a>` : data.address) : infoRow("City", data.city)}
+            ${data.language ? infoRow("Language", `<strong style="color: #92400e;">${data.language}</strong>`) : ""}
+            ${data.foundVia ? infoRow("How they found us", data.foundVia) : ""}
           </table>
 
           ${data.notes ? `
@@ -203,10 +237,10 @@ export function bookingLeadEmail(data: {
             <p style="margin: 0; font-size: 14px; line-height: 1.7; color: ${BRAND.text};">${data.notes}</p>
           </div>` : ""}
 
-          ${ctaButton(`Call ${data.name.split(" ")[0]} to Confirm`, `tel:${data.phone}`)}
+          ${ctaButton(`Call ${data.name.split(" ")[0]} ${kind === "agent" ? "to Confirm" : "Back"}`, `tel:${data.phone}`)}
 
           <p style="margin-top: 24px; font-size: 11px; color: ${BRAND.muted}; text-align: center;">
-            Booked ${data.timestamp} via yogispestcontrol.com
+            Sent ${data.timestamp} via yogispestcontrol.com
           </p>
         </td>
       </tr>

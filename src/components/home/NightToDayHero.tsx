@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Image from "next/image";
+import Image, { getImageProps } from "next/image";
 import Link from "next/link";
 import { Phone } from "lucide-react";
 import { SITE_CONFIG } from "@/lib/constants";
@@ -13,6 +13,12 @@ import { CineVideo } from "@/components/home/CineVideo";
  * daylight photo of Yobani and his truck. A tiny scroll listener flips the phase so
  * it behaves the same in every browser; the fades are plain CSS transitions.
  */
+// Night poster as responsive images: 16:9 for wide screens, 9:16 for portrait phones
+// (same split as the video sources). Loaded eagerly at high priority: this is the LCP.
+const posterBase = { alt: "", fill: true, sizes: "100vw", loading: "eager", fetchPriority: "high" } as const;
+const widePoster = getImageProps({ ...posterBase, src: "/cine/hero-rat-poster.jpg" }).props;
+const tallPoster = getImageProps({ ...posterBase, src: "/cine/hero-rat-tall-poster.jpg" }).props;
+
 export function NightToDayHero({ rating, reviewCount }: { rating: number; reviewCount: number }) {
   const ref = useRef<HTMLElement>(null);
   const [day, setDay] = useState(false);
@@ -48,12 +54,16 @@ export function NightToDayHero({ rating, reviewCount }: { rating: number; review
       <div className="sticky top-0 h-svh overflow-hidden">
         {/* Night: the film */}
         <div className={`absolute inset-0 ${fade} ${day ? "scale-105 opacity-0" : "scale-100 opacity-100"}`}>
+          {/* The poster is a real image so it is the LCP element; the film fades in over it later. */}
+          <picture>
+            <source media="(max-aspect-ratio: 3/4)" srcSet={tallPoster.srcSet} sizes={tallPoster.sizes} />
+            <img {...widePoster} alt="" className="object-cover" />
+          </picture>
           <CineVideo
             src="/cine/hero-rat.mp4"
             tallSrc="/cine/hero-rat-tall.mp4"
-            poster="/cine/hero-rat-poster.jpg"
-            eager
-            className="h-full w-full object-cover"
+            deferred
+            className="absolute inset-0 h-full w-full object-cover"
           />
         </div>
 
@@ -63,7 +73,6 @@ export function NightToDayHero({ rating, reviewCount }: { rating: number; review
             src="/images/heroes/real-photo-2.jpg"
             alt="Yobani Arreola, owner of Yogis Pest Control, beside his service truck outside a Southern California home"
             fill
-            priority
             sizes="(min-width: 1024px) 66vw, 100vw"
             className="object-cover object-[50%_80%]"
           />

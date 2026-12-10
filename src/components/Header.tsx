@@ -4,10 +4,11 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import Link from "next/link";
 import Image from "next/image";
-import { Phone, Moon, Sun, ChevronDown, ArrowRight } from "lucide-react";
+import { Phone, MessageSquare, Moon, Sun, ChevronDown, ArrowRight } from "lucide-react";
 import { useTheme } from "./ThemeProvider";
 import { SITE_CONFIG, SERVICES } from "@/lib/constants";
 import { trackPhoneClick, trackBookClick } from "@/lib/analytics";
+import { TextYobaniLink } from "@/components/TextYobaniLink";
 
 const NAV_LINKS = [
   { href: "/", label: "Home" },
@@ -185,6 +186,13 @@ export function Header() {
               <Phone className="h-3.5 w-3.5" />
               {SITE_CONFIG.phone}
             </a>
+            <TextYobaniLink
+              location="header"
+              className="hidden items-center gap-1.5 text-sm font-medium text-muted transition-colors hover:text-primary xl:flex"
+            >
+              <MessageSquare className="h-3.5 w-3.5" aria-hidden />
+              Text
+            </TextYobaniLink>
 
             {/* Divider */}
             <div className="hidden h-5 w-px bg-border xl:block" />
@@ -310,6 +318,19 @@ export function Header() {
                 <Phone className="h-5 w-5" />
                 {SITE_CONFIG.phone}
               </motion.a>
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.42, duration: 0.3 }}
+              >
+                <TextYobaniLink
+                  location="mobile_menu"
+                  className="mt-2 flex min-h-11 items-center gap-2 text-base text-white/70 transition-colors hover:text-white"
+                >
+                  <MessageSquare className="h-5 w-5" aria-hidden />
+                  Text Yobani a photo
+                </TextYobaniLink>
+              </motion.div>
 
               {/* CTA */}
               <motion.div

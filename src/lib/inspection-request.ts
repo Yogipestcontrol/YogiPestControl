@@ -1,4 +1,5 @@
-import { bookingLeadEmail, bookingConfirmationEmail } from "@/lib/email-templates";
+import { bookingLeadEmail, bookingConfirmationEmail, contactConfirmationEmail } from "@/lib/email-templates";
+import { describeLeadSource, leadChannel, sanitizeLeadSource, type LeadSource } from "@/lib/lead-source";
 import { SERVICES, SERVICE_CITIES, SITE_CONFIG } from "@/lib/constants";
 import {
   checkSpam,
@@ -15,6 +16,10 @@ import { forwardLeadToOffice } from "@/lib/office-intake";
  * One place for "a customer asked for a free inspection": validation, normalization,
  * spam screening and the two emails. Used by the /book form (/api/booking), the GPT
  * Action (/api/inspection) and the ChatGPT app MCP server (/api/mcp).
+ *
+ * Website requests are a short callback request first (name, phone, city, what's going
+ * on). Address, ZIP, email and a preferred day/time are optional there and can follow in
+ * a second "details" submission from the success screen. Agents still send everything.
  */
 
 export type InspectionSource = "web" | "chatgpt" | "chatgpt-app";
@@ -65,6 +70,14 @@ export type InspectionInput = {
   /** Browser-only spam guard fields from useFormGuard(). */
   _hp?: unknown;
   _t?: unknown;
+  /** Web only: landing page, referrer host and utm tags (see src/lib/lead-source.ts). */
+  leadSource?: unknown;
+  /** Web only: "callback" (the short first form) or "details" (optional extras sent afterwards). */
+  stage?: unknown;
+  /** Web only: which page form sent it, "book" (default) or "free-inspection". */
+  form?: unknown;
+  /** Web only: "es" when the customer used the Spanish form on /es. Anything else means English. */
+  language?: unknown;
 };
 
 export type InspectionResult = {
@@ -89,7 +102,17 @@ export type NormalizedInspection = {
   date: string;
   time: string;
   notes: string;
+  /** Web only: true when no address, ZIP, date or time was given, so Yobani just calls back. */
+  callback: boolean;
+  /** Web only: "details" when this adds information to an earlier callback request. */
+  stage: WebStage;
+  form: "book" | "free-inspection";
+  leadSource: LeadSource;
+  /** "es" when the customer asked in Spanish (the /es form), so Yobani calls in Spanish. */
+  language: "en" | "es";
 };
+
+export type WebStage = "callback" | "details" | "request";
 
 const SOURCE_TAG: Record<InspectionSource, string> = {
   web: "",
@@ -240,9 +263,13 @@ export function validateInspection(
     if (values[k].length > max) return { ok: false, error: `${k} is too long (max ${max} characters).` };
   }
 
-  const missing = (["name", "email", "phone", "pestType", "city", "address", "zip", "date", "time"] as const).filter(
-    (k) => !values[k]
-  );
+  // Agents send the full request. The website asks for a callback first, so only the
+  // fields needed to phone the customer back are required there.
+  const required = agent
+    ? (["name", "email", "phone", "pestType", "city", "address", "zip", "date", "time"] as const)
+    : (["name", "phone", "city"] as const);
+  const missing: string[] = required.filter((k) => !values[k]);
+  if (!agent && !values.pestType && !values.notes) missing.push("pestType");
   if (missing.length) return { ok: false, error: `Missing required field(s): ${missing.join(", ")}.` };
 
   if (agent && input.customerConfirmed !== true) {
@@ -253,21 +280,29 @@ export function validateInspection(
     };
   }
 
-  if (!isValidEmail(values.email)) return { ok: false, error: "email must be a valid email address." };
+  if ((agent || values.email) && !isValidEmail(values.email)) {
+    return { ok: false, error: "email must be a valid email address." };
+  }
 
-  // The web form has always accepted any phone text; agents must send a real US number.
+  // Agents must send a real US number. On the website the phone is often the only way to
+  // reach the customer, so it needs at least 10 digits (extensions and +1 are fine).
   const phoneDigits = values.phone.replace(/\D/g, "").replace(/^1(?=\d{10}$)/, "");
   if (agent && phoneDigits.length !== 10) {
     return { ok: false, error: "phone must be a 10-digit US phone number, e.g. 714-555-0123." };
   }
+  if (!agent && phoneDigits.length < 10) {
+    return { ok: false, error: "phone must be a phone number with area code, e.g. 714-555-0123." };
+  }
 
-  if (values.address.length < 5) return { ok: false, error: "address must be the street address, e.g. 123 Main St." };
-  if (!/^\d{5}$/.test(values.zip)) return { ok: false, error: "zip must be a 5-digit ZIP code." };
+  if ((agent || values.address) && values.address.length < 5) {
+    return { ok: false, error: "address must be the street address, e.g. 123 Main St." };
+  }
+  if ((agent || values.zip) && !/^\d{5}$/.test(values.zip)) return { ok: false, error: "zip must be a 5-digit ZIP code." };
 
   const pest = normalizePest(values.pestType);
   // Unknown pests are still worth a call: keep the customer's words.
   const pestSlug = pest?.slug ?? "other";
-  const pestName = pest?.name ?? `Other: ${values.pestType}`;
+  const pestName = pest?.name ?? (values.pestType ? `Other: ${values.pestType}` : OTHER_PEST_NAME);
 
   const city = normalizeCity(values.city);
   if (!city && agent) {
@@ -277,14 +312,31 @@ export function validateInspection(
     };
   }
 
-  const date = normalizeDate(values.date);
-  if (!date) return { ok: false, error: "date must be a calendar date in YYYY-MM-DD format, e.g. 2026-10-25." };
-  const today = todayPacific(now);
-  if (date < today) return { ok: false, error: `date can't be in the past (today is ${today} Pacific time).` };
-  if (date > addDays(today, 365)) return { ok: false, error: "date must be within the next 12 months." };
+  let date = "";
+  if (agent || values.date) {
+    const d = normalizeDate(values.date);
+    if (!d) return { ok: false, error: "date must be a calendar date in YYYY-MM-DD format, e.g. 2026-10-25." };
+    const today = todayPacific(now);
+    if (d < today) return { ok: false, error: `date can't be in the past (today is ${today} Pacific time).` };
+    if (d > addDays(today, 365)) return { ok: false, error: "date must be within the next 12 months." };
+    date = d;
+  }
 
-  const time = normalizeTimeSlot(values.time);
-  if (!time) return { ok: false, error: `time must be one of: ${TIME_SLOTS.join(", ")}.` };
+  let time = "";
+  if (agent || values.time) {
+    const t = normalizeTimeSlot(values.time);
+    if (!t) return { ok: false, error: `time must be one of: ${TIME_SLOTS.join(", ")}.` };
+    time = t;
+  }
+
+  const callback = !agent && !values.address && !values.zip && !date && !time;
+  const stage: WebStage = agent
+    ? "request"
+    : input.stage === "details"
+      ? "details"
+      : callback
+        ? "callback"
+        : "request";
 
   return {
     ok: true,
@@ -301,8 +353,30 @@ export function validateInspection(
       date,
       time,
       notes: values.notes,
+      callback,
+      stage,
+      form: !agent && input.form === "free-inspection" ? "free-inspection" : "book",
+      leadSource: agent ? sanitizeLeadSource(null) : sanitizeLeadSource(input.leadSource),
+      language: !agent && input.language === "es" ? "es" : "en",
     },
   };
+}
+
+/** Street, city and ZIP joined from whatever the customer gave. */
+function joinAddress(v: NormalizedInspection): string {
+  const cityZip = [v.cityName, `CA${v.zip ? ` ${v.zip}` : ""}`].filter(Boolean).join(", ");
+  return [v.address, cityZip].filter(Boolean).join(", ");
+}
+
+/** Subject line for Yobani's lead email. Website callbacks say CALLBACK REQUEST up front. */
+export function leadEmailSubject(v: NormalizedInspection, source: InspectionSource, flag = ""): string {
+  const who = subjectSafe(v.name);
+  const what = `${subjectSafe(v.pestName, 40)} in ${subjectSafe(v.cityName, 40)}`;
+  if (v.language === "es") flag = `${flag}[Customer prefers Spanish] `;
+  if (source !== "web") return `${flag}${SOURCE_TAG[source]}New Booking: ${who} - ${what}`;
+  if (v.stage === "details") return `${flag}MORE DETAILS for callback request: ${who} - ${what}`;
+  if (v.callback) return `${flag}CALLBACK REQUEST: ${who} - ${what}`;
+  return `${flag}New Inspection Request (call to set a time): ${who} - ${what}`;
 }
 
 export async function submitInspectionRequest(
@@ -364,7 +438,8 @@ export async function submitInspectionRequest(
     dateStyle: "medium",
     timeStyle: "short",
   });
-  const fullAddress = `${v.address}, ${v.cityName}, CA ${v.zip}`;
+  const fullAddress = joinAddress(v);
+  const foundVia = agent ? SOURCE_LABEL[source] : describeLeadSource(v.leadSource);
   const notesForEmail = agent
     ? [v.notes, `Submitted through ${SOURCE_LABEL[source]}. Please call to confirm the appointment.`]
         .filter(Boolean)
@@ -377,21 +452,33 @@ export async function submitInspectionRequest(
     phone: v.phone,
     pestType: v.pestName,
     city: v.cityName,
-    address: fullAddress,
-    date: v.date,
+    address: v.address ? fullAddress : "",
+    date: v.date ? formatDateLong(v.date) : "",
     time: v.time,
     notes: notesForEmail,
+    foundVia,
+    language: v.language === "es" ? "Customer prefers Spanish" : "",
   });
-  const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(fullAddress)}`;
+  const mapsUrl = v.address ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(fullAddress)}` : "";
   const flag = verdict === "suspect" ? "[Possible spam, please check] " : "";
+  const kind = agent ? "agent" : v.stage;
 
   await sendLeadNotification({
-    subject: `${flag}${SOURCE_TAG[source]}New Booking: ${subjectSafe(v.name)} — ${subjectSafe(v.pestName, 40)} in ${subjectSafe(v.cityName, 40)}`,
-    html: bookingLeadEmail({ ...safe, mapsUrl, timestamp }),
-    replyTo: v.email,
+    subject: leadEmailSubject(v, source, flag),
+    html: bookingLeadEmail({ ...safe, mapsUrl, timestamp, kind }),
+    replyTo: v.email || undefined,
   });
 
-  if (verdict === "ok") {
+  if (!agent) {
+    // Nothing is scheduled until Yobani calls, so the website never says "booked".
+    if (verdict === "ok" && v.email) {
+      await sendConfirmation({
+        to: v.email,
+        subject: "We got your request | Yogis Pest Control",
+        html: contactConfirmationEmail({ name: safe.name }),
+      });
+    }
+  } else if (verdict === "ok") {
     await sendConfirmation({
       to: v.email,
       subject: "Your inspection is booked! — Yogis Pest Control",
@@ -405,19 +492,27 @@ export async function submitInspectionRequest(
     });
   }
 
+  const stageNote = !agent && v.stage === "details" ? "[More details for an earlier callback request] " : "";
   forwardLeadToOffice({
-    source: agent ? "chatgpt" : "web_booking",
+    source: agent ? "chatgpt" : v.form === "free-inspection" ? "free_inspection" : "web_booking",
     name: v.name,
-    email: v.email,
+    email: v.email || null,
     phone: v.phone,
-    address: v.address,
+    address: v.address || null,
     city: v.cityName,
-    zip: v.zip,
+    zip: v.zip || null,
     pest: v.pestName,
-    preferredDate: v.date,
-    preferredWindow: v.time,
-    message: `${flag}${v.notes}`.trim() || null,
+    preferredDate: v.date || null,
+    preferredWindow: v.time || null,
+    message: `${flag}${v.language === "es" ? "[Customer prefers Spanish] " : ""}${stageNote}${v.notes}`.trim() || null,
+    leadSource: agent
+      ? { ...v.leadSource, channel: "ChatGPT" }
+      : { ...v.leadSource, channel: leadChannel(v.leadSource) },
   });
+
+  if (!agent) {
+    return { ok: true, status: 200, message: "Got it. Yobani will call you to set up a time." };
+  }
 
   return {
     ok: true,

@@ -1,4 +1,5 @@
 import { after } from "next/server";
+import type { LeadSource } from "@/lib/lead-source";
 
 /**
  * Copy a lead into Yogis Office (app.yogispestcontrol.com) so it shows up in the /leads inbox.
@@ -21,6 +22,12 @@ export type OfficeLead = {
   preferredDate?: string | null;
   preferredWindow?: string | null;
   message?: string | null;
+  /**
+   * Optional: how the visitor found us. `channel` is the short name ("ChatGPT", "Google",
+   * "Direct"); the rest is the raw landing path, referrer host and utm tags. The office
+   * side can ignore it until it has somewhere to put it.
+   */
+  leadSource?: (LeadSource & { channel: string }) | null;
 };
 
 async function post(lead: OfficeLead & { externalId: string }): Promise<void> {

@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Phone, ArrowRight, CheckCircle, AlertTriangle, Wrench, ShieldCheck } from "lucide-react";
+import { Phone, MessageSquare, ArrowRight, CheckCircle, AlertTriangle, Wrench, ShieldCheck } from "lucide-react";
 import { servicesData } from "@/data/services";
 import { CTABanner } from "@/components/CTABanner";
+import { TextYobaniLink } from "@/components/TextYobaniLink";
 import { GuaranteeBadges } from "@/components/GuaranteeBadges";
 import { SITE_CONFIG, SERVICES, bookHref } from "@/lib/constants";
 import { serviceHeroImages } from "@/lib/images";
@@ -12,6 +13,7 @@ import { pageMeta, breadcrumbJsonLd, BUSINESS_ID, SERVED_COUNTIES, serviceId } f
 import { getServiceContent } from "@/data/service-content";
 import { cityServicePagesForService } from "@/data/city-services";
 import { ContentSections, FAQList, LinkGrid, PriceTable, faqJsonLd } from "@/components/ContentBlocks";
+import { JobStoriesForService } from "@/components/JobStory";
 
 // Only the slugs from generateStaticParams exist; anything else is a real 404.
 export const dynamicParams = false;
@@ -100,6 +102,13 @@ export default async function ServicePage({
               <Phone className="h-5 w-5" /> Call {SITE_CONFIG.phone}
             </a>
           </div>
+          <TextYobaniLink
+            service={service.slug}
+            location="service_page_hero"
+            className="mt-4 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-white/80 underline decoration-white/30 underline-offset-4 transition-colors hover:text-white"
+          >
+            <MessageSquare className="h-4 w-4 shrink-0" aria-hidden /> Or text Yobani a photo of the problem
+          </TextYobaniLink>
         </div>
       </section>
 
@@ -183,6 +192,9 @@ export default async function ServicePage({
                 </ul>
               </div>
 
+              {/* Recent job stories: renders nothing until one for this service is published. */}
+              <JobStoriesForService service={service.slug} />
+
               <FAQList faqs={allFaqs} heading="Frequently Asked Questions" />
 
               <LinkGrid heading={`${service.name} Near You`} links={cityLinks} />
@@ -209,6 +221,13 @@ export default async function ServicePage({
                     >
                       <Phone className="h-4 w-4" /> {SITE_CONFIG.phone}
                     </a>
+                    <TextYobaniLink
+                      service={service.slug}
+                      location="service_page_sidebar"
+                      className="flex items-center justify-center gap-2 rounded-lg border border-border px-6 py-3 text-sm font-semibold text-primary transition-all hover:border-primary hover:bg-primary/5"
+                    >
+                      <MessageSquare className="h-4 w-4" aria-hidden /> Text Yobani a photo
+                    </TextYobaniLink>
                   </div>
                 </div>
 
@@ -249,6 +268,7 @@ export default async function ServicePage({
 
       <CTABanner
         headline={`Need ${service.name}?`}
+        textService={service.slug}
         subtext="Schedule your free inspection. Serving Orange County and southeast Los Angeles County."
         bookHref={book}
       />

@@ -2,10 +2,11 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { Phone, Mail, Clock, MapPin, CheckCircle, Loader2 } from "lucide-react";
+import { Phone, MessageSquare, Mail, Clock, MapPin, CheckCircle, Loader2 } from "lucide-react";
 import { SITE_CONFIG, SERVICES } from "@/lib/constants";
 import { heroImages } from "@/lib/images";
-import { trackContactFormSubmit } from "@/lib/analytics";
+import { trackContactFormSubmit, trackPhoneClick, trackTextClick } from "@/lib/analytics";
+import { smsHref } from "@/lib/sms";
 import { useFormGuard } from "@/components/FormGuard";
 
 const contactInfo = [
@@ -15,6 +16,15 @@ const contactInfo = [
     value: SITE_CONFIG.phone,
     href: SITE_CONFIG.phoneTel,
     detail: "Call or text, 7 days a week",
+    onClick: () => trackPhoneClick("contact_page"),
+  },
+  {
+    icon: MessageSquare,
+    label: "Text a Photo",
+    value: "Text Yobani",
+    href: smsHref(),
+    detail: "Send a photo of the pest, droppings or damage from your phone",
+    onClick: () => trackTextClick("contact_page"),
   },
   {
     icon: Mail,
@@ -291,7 +301,7 @@ export default function ContactPage() {
               <h2 className="text-2xl font-bold text-foreground">
                 Contact Information
               </h2>
-              {contactInfo.map(({ icon: Icon, label, value, href, detail }) => (
+              {contactInfo.map(({ icon: Icon, label, value, href, detail, onClick }) => (
                 <div
                   key={label}
                   className="rounded-xl border border-border bg-surface p-6 transition-shadow hover:shadow-md"
@@ -305,6 +315,7 @@ export default function ContactPage() {
                   {href ? (
                     <a
                       href={href}
+                      onClick={onClick}
                       className="inline-flex min-h-11 items-center text-base font-medium text-primary hover:text-primary-light"
                     >
                       {value}

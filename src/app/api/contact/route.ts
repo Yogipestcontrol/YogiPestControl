@@ -11,6 +11,7 @@ import {
   subjectSafe,
 } from "@/lib/leads";
 import { forwardLeadToOffice } from "@/lib/office-intake";
+import { describeLeadSource, leadChannel, sanitizeLeadSource } from "@/lib/lead-source";
 
 export async function POST(request: Request) {
   try {
@@ -60,11 +61,18 @@ export async function POST(request: Request) {
       ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(fullAddress)}`
       : "";
     const flag = verdict === "suspect" ? "[Possible spam, please check] " : "";
+    const leadSource = sanitizeLeadSource(body.leadSource);
     const kind = source === "free-inspection" ? "Free Inspection Request" : "Contact Lead";
 
     await sendLeadNotification({
       subject: `${flag}New ${kind}: ${subjectSafe(name)}`,
-      html: contactLeadEmail({ ...safe, address: escapeHtml(fullAddress), mapsUrl, timestamp }),
+      html: contactLeadEmail({
+        ...safe,
+        address: escapeHtml(fullAddress),
+        mapsUrl,
+        timestamp,
+        foundVia: escapeHtml(describeLeadSource(leadSource)),
+      }),
       replyTo: hasEmail ? email : undefined,
     });
 
@@ -85,6 +93,7 @@ export async function POST(request: Request) {
       zip: zip || null,
       pest: typeof service === "string" && service ? service : null,
       message: `${flag}${message}`.trim() || null,
+      leadSource: { ...leadSource, channel: leadChannel(leadSource) },
     });
 
     return NextResponse.json({ success: true });

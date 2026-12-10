@@ -8,6 +8,7 @@ import { Footer } from "@/components/Footer";
 import { EmergencyButton } from "@/components/EmergencyButton";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { SmoothScroll } from "@/components/SmoothScroll";
+import { LeadSourceCapture } from "@/components/LeadSourceCapture";
 import { SITE_CONFIG, SERVICES, SERVICE_CITIES } from "@/lib/constants";
 import { BUSINESS_ID, DEFAULT_OG_IMAGE, SERVED_COUNTIES, serviceId } from "@/lib/seo";
 
@@ -212,6 +213,7 @@ export default function RootLayout({
       </head>
       <body className="flex min-h-full flex-col bg-background text-foreground">
         <SmoothScroll />
+        <LeadSourceCapture />
         <ThemeProvider>
           <Header />
           <main className="flex-1">{children}</main>
