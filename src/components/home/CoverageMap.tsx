@@ -106,7 +106,7 @@ export function CoverageMap() {
               );
             })}
           </svg>
-          <figcaption className="mt-2 text-sm text-[#10201A]/60">
+          <figcaption className="mt-2 text-sm text-[#10201A]/70">
             Gold: home base in Santa Ana. Labeled: cities we work most often. Every dot links to its local page.
           </figcaption>
         </figure>

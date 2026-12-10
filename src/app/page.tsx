@@ -129,11 +129,11 @@ export default function Home() {
                   ))}
                 </div>
                 <blockquote className="mt-3 leading-relaxed text-white/90">&ldquo;{r.text}&rdquo;</blockquote>
-                <figcaption className="mt-3 text-sm text-white/55">{r.name}</figcaption>
+                <figcaption className="mt-3 text-sm text-white/75">{r.name}</figcaption>
               </figure>
             ))}
           </div>
-          <p className="mt-4 text-sm text-white/60">
+          <p className="mt-4 text-sm text-white/75">
             Also rated {HOMEADVISOR_PROFILE.rating.toFixed(1)} from {HOMEADVISOR_PROFILE.reviewCount} reviews on HomeAdvisor.{" "}
             <Link href="/reviews" className="font-semibold text-white underline underline-offset-4">
               See all reviews

@@ -23,17 +23,17 @@ export const servicesData: ServiceData[] = [
     shortDesc: "Rats, mice & rodent removal",
     metaTitle: "Rodent Control in Orange County, CA",
     metaDescription: "Rodent control in Orange and LA County. Rat and mouse removal, trapping and exclusion from a licensed owner-operator. Free inspection. Call 714-323-8262.",
-    heroHeadline: "Professional Rodent Control in Orange County",
-    heroSubtext: "Expert rat and mouse removal with thorough inspection, trapping, and exclusion services. We eliminate infestations and prevent future problems.",
+    heroHeadline: "Rats in the Attic? Rodent Control That Seals the Way In",
+    heroSubtext: "Owner-operator Yobani Arreola inspects your attic, garage and roofline for free and photographs every entry point. Then he traps, seals the openings with steel mesh and sheet metal, and comes back until the traps stay empty. Orange County and southeast LA County.",
     content: {
-      overview: "Orange County's mild climate and dense suburban development make it a hotspot for rodent activity year-round. Roof rats, Norway rats, and house mice commonly invade homes through gaps as small as a quarter. At Yogis Pest Control, we provide comprehensive rodent control that goes beyond basic trapping — we identify entry points, eliminate the infestation, and seal your home to prevent re-entry.",
+      overview: "Most rodent calls in Orange County are roof rats in the attic. Norway rats and house mice show up more in crawlspaces, garages and kitchens. Yobani Arreola, the owner (CA license OPR 14866), does the work himself. The inspection is free, and you get a photo of each opening he finds. The quote lists trapping, sealing and any cleanup as separate lines: trapping with follow-up visits typically runs $200 to $500, sealing $300 to $1,500 or more, and attic cleanout $500 to $3,000 or more. Openings are sealed with galvanized steel mesh, hardware cloth and sheet metal, not foam, and the sealed openings carry a one-year warranty. The exact price comes after the inspection.",
       signs: [
         "Droppings found along walls, in cabinets, or near food sources",
         "Gnaw marks on wood, wires, or food packaging",
         "Scratching or scurrying sounds in walls, ceilings, or attics",
         "Grease marks or rub marks along baseboards and walls",
         "Nests made of shredded paper, fabric, or insulation",
-        "Unusual pet behavior — dogs or cats fixating on walls or cabinets",
+        "Unusual pet behavior, like dogs or cats fixating on walls or cabinets",
       ],
       risks: [
         "Disease transmission including hantavirus, salmonella, and leptospirosis",
@@ -46,7 +46,7 @@ export const servicesData: ServiceData[] = [
         "Comprehensive inspection of interior, exterior, attic, and crawl spaces",
         "Identification of species, entry points, and nesting locations",
         "Strategic placement of traps and monitoring stations",
-        "Exclusion repairs — sealing gaps, vents, and entry points",
+        "Exclusion repairs: sealing gaps, vents, and entry points",
         "Attic cleanup and sanitation if contaminated",
         "Follow-up inspection to ensure complete elimination",
       ],
@@ -77,7 +77,7 @@ export const servicesData: ServiceData[] = [
     content: {
       overview: "Cockroaches are among the most resilient pests in Orange County, thriving in the warm climate and finding easy access to food and water in residential and commercial properties. German cockroaches, American cockroaches, and Oriental cockroaches are the most common species in OC. At Yogis Pest Control, we use targeted gel baits, residual treatments, and integrated pest management to eliminate roaches at the source.",
       signs: [
-        "Live roaches spotted during daytime — indicates a large infestation",
+        "Live roaches seen during the day, which usually means a large infestation",
         "Small dark droppings resembling coffee grounds or black pepper",
         "Musty or oily odor in kitchen, bathroom, or storage areas",
         "Egg casings (oothecae) found behind appliances or in cabinets",
@@ -87,7 +87,7 @@ export const servicesData: ServiceData[] = [
         "Trigger asthma and allergic reactions, especially in children",
         "Spread bacteria including E. coli and Salmonella",
         "Contaminate food preparation surfaces and stored food",
-        "Rapid reproduction — a single pair can produce thousands in a year",
+        "Fast breeding: a single pair can produce thousands in a year",
       ],
       process: [
         "Thorough inspection of kitchen, bathrooms, and common harborage areas",
@@ -98,7 +98,7 @@ export const servicesData: ServiceData[] = [
         "Follow-up treatment within 2 weeks to address any remaining population",
       ],
       prevention: [
-        "Fix all water leaks — cockroaches need moisture to survive",
+        "Fix water leaks, since cockroaches need moisture to survive",
         "Keep kitchen surfaces clean and free of food debris",
         "Store food in sealed containers",
         "Take out trash regularly and use bins with tight lids",
@@ -121,19 +121,19 @@ export const servicesData: ServiceData[] = [
     heroHeadline: "Effective Ant Control in Orange County",
     heroSubtext: "From sugar ants to fire ants, we provide fast, reliable, and effective ant extermination and prevention methods to keep your home completely pest-free.",
     content: {
-      overview: "Ants are the most common household pest in Orange County. Argentine ants, fire ants, and carpenter ants regularly invade homes seeking food and water, especially during warm months and after rainfall. At Yogis Pest Control, we identify the species, locate the colony, and apply targeted treatments that eliminate the entire colony — not just the ants you see.",
+      overview: "Ants are the most common household pest in Orange County. Argentine ants, fire ants, and carpenter ants regularly invade homes seeking food and water, especially during warm months and after rainfall. At Yogis Pest Control, we identify the species, find the colony, and treat all of it, not just the ants you see.",
       signs: [
         "Trails of ants marching along walls, countertops, or floors",
         "Small piles of dirt or sand near foundations or walkways",
         "Winged ants (swarmers) inside your home",
         "Ants congregating around pet food, sugar, or water sources",
-        "Sawdust-like debris near wood — may indicate carpenter ants",
+        "Sawdust-like debris near wood, a possible sign of carpenter ants",
       ],
       risks: [
         "Fire ants deliver painful stings that can cause allergic reactions",
         "Carpenter ants can cause structural damage by tunneling through wood",
         "Food contamination from ants traveling through unsanitary areas",
-        "Rapid colony growth — some colonies have multiple queens and millions of workers",
+        "Fast colony growth (some colonies have multiple queens and millions of workers)",
       ],
       process: [
         "Identify the ant species to determine the most effective treatment",
@@ -146,14 +146,14 @@ export const servicesData: ServiceData[] = [
       prevention: [
         "Clean up food spills and crumbs immediately",
         "Store sweet and greasy foods in sealed containers",
-        "Fix leaky pipes and faucets — ants seek water",
+        "Fix leaky pipes and faucets, since ants look for water",
         "Trim vegetation away from your home's exterior",
         "Seal cracks and gaps around windows, doors, and foundations",
         "Keep firewood and mulch away from your foundation",
       ],
     },
     faqs: [
-      { question: "Why do ants keep coming back?", answer: "Argentine ants, the most common species in Orange County, form supercolonies with multiple queens. Killing the ants you see does nothing — the colony simply sends more. Effective treatment requires bait that reaches the queens to collapse the entire colony." },
+      { question: "Why do ants keep coming back?", answer: "Argentine ants, the most common species in Orange County, form supercolonies with multiple queens. Killing the ants you see does nothing. The colony just sends more. Effective treatment requires bait that reaches the queens to collapse the entire colony." },
       { question: "How much does ant control cost?", answer: "Ant control in Orange County typically ranges from $150 to $250 for a one-time residential treatment. The cost depends on the species, severity, and property size. We provide free inspections and transparent pricing before any work begins." },
       { question: "Are fire ants common in Orange County?", answer: "Yes. Red imported fire ants are increasingly common in Orange County, especially in yards, parks, and near irrigation. Their stings are painful and can cause serious allergic reactions. Professional treatment is strongly recommended." },
     ],
@@ -209,9 +209,9 @@ export const servicesData: ServiceData[] = [
     content: {
       overview: "Orange County's warm climate and proximity to water features make it a prime habitat for mosquitoes. Invasive Aedes aegypti (yellow fever mosquito) and Aedes albopictus (Asian tiger mosquito), along with native Culex species, thrive in standing water found in yards, planters, and gutters. At Yogis Pest Control, we provide comprehensive mosquito control that targets both adult mosquitoes and their breeding sites.",
       signs: ["Persistent mosquito bites, especially during dawn and dusk", "Mosquitoes swarming around doorways or patio areas", "Standing water in planters, gutters, or low spots in the yard", "Mosquito larvae visible in stagnant water (tiny wriggling organisms)"],
-      risks: ["Transmission of West Nile virus, Zika virus, and dengue fever", "Painful and itchy bites that can become infected", "Reduced enjoyment of outdoor spaces", "Risk to pets — mosquitoes can transmit heartworm to dogs"],
+      risks: ["Transmission of West Nile virus, Zika virus, and dengue fever", "Painful and itchy bites that can become infected", "Reduced enjoyment of outdoor spaces", "Risk to pets: mosquitoes can transmit heartworm to dogs"],
       process: ["Property survey to identify breeding sites and resting areas", "Elimination of standing water sources", "Application of larvicide to water features that can't be drained", "Barrier spray treatment to vegetation, fences, and structures", "Installation of monitoring traps if needed", "Monthly maintenance program during peak season"],
-      prevention: ["Eliminate all standing water on your property", "Clean gutters and downspouts regularly", "Change birdbath water weekly", "Repair window and door screens", "Keep pools properly chlorinated and filtered", "Use fans on patios — mosquitoes are weak fliers"],
+      prevention: ["Eliminate all standing water on your property", "Clean gutters and downspouts regularly", "Change birdbath water weekly", "Repair window and door screens", "Keep pools properly chlorinated and filtered", "Use fans on patios, since mosquitoes are weak fliers"],
     },
     faqs: [
       { question: "How often do I need mosquito treatment?", answer: "During peak season (May-October in Orange County), monthly treatments provide the best protection. The barrier spray typically lasts 3-4 weeks before needing reapplication." },
@@ -227,7 +227,7 @@ export const servicesData: ServiceData[] = [
     heroHeadline: "Professional Fly Control in Orange County",
     heroSubtext: "Our fly control solutions target both the source and the infestation, keeping your indoor and outdoor spaces clean, sanitary, and completely pest-free.",
     content: {
-      overview: "Flies are more than a nuisance — they're a health hazard. House flies, fruit flies, and drain flies are common in Orange County homes and restaurants. Flies carry and spread bacteria from garbage, animal waste, and decaying matter to your food and surfaces. At Yogis Pest Control, we identify the source, eliminate breeding sites, and apply targeted treatments.",
+      overview: "Flies are more than a nuisance. They're a health hazard. House flies, fruit flies, and drain flies are common in Orange County homes and restaurants. Flies carry and spread bacteria from garbage, animal waste, and decaying matter to your food and surfaces. At Yogis Pest Control, we identify the source, eliminate breeding sites, and apply targeted treatments.",
       signs: ["Large numbers of flies congregating indoors", "Fruit flies hovering around produce or drains", "Maggots found near garbage or organic waste", "Flies appearing from drain or plumbing openings"],
       risks: ["Spread over 100 pathogens including E. coli and Salmonella", "Contaminate food and preparation surfaces", "Can trigger health code violations in restaurants", "Indicate underlying sanitation issues"],
       process: ["Identify fly species and breeding sources", "Eliminate breeding sites and organic matter buildup", "Apply targeted treatments to resting areas", "Install UV light traps for commercial properties", "Drain treatment for drain fly infestations", "Ongoing monitoring and maintenance"],
@@ -265,7 +265,7 @@ export const servicesData: ServiceData[] = [
     heroHeadline: "Flea & Tick Treatment in Orange County",
     heroSubtext: "Protect your family and pets with our specialized flea and tick treatments that eliminate infestations inside and outside your home.",
     content: {
-      overview: "Fleas and ticks are a persistent problem in Orange County, especially for homes with pets. These parasites reproduce rapidly — a single female flea can lay up to 50 eggs per day. At Yogis Pest Control, we provide comprehensive treatment that targets all life stages (eggs, larvae, pupae, and adults) to break the reproduction cycle completely.",
+      overview: "Fleas and ticks are a persistent problem in Orange County, especially for homes with pets. These parasites breed fast: a single female flea can lay up to 50 eggs per day. At Yogis Pest Control, we provide comprehensive treatment that targets all life stages (eggs, larvae, pupae, and adults) to break the reproduction cycle completely.",
       signs: ["Pets scratching excessively or losing fur", "Flea dirt (tiny black specks) on pet bedding or furniture", "Tiny jumping insects on carpet, furniture, or pet fur", "Tick attached to a pet or family member", "Red, itchy bite marks on ankles and legs"],
       risks: ["Fleas transmit tapeworms to pets and occasionally humans", "Ticks carry Lyme disease, Rocky Mountain spotted fever, and other illnesses", "Severe flea infestations cause anemia in pets", "Allergic reactions to flea bites (flea allergy dermatitis)"],
       process: ["Inspect home interior, yard, and pet resting areas", "Identify species and severity of infestation", "Treat interior with growth regulators that break the reproduction cycle", "Treat exterior yard areas where fleas and ticks harbor", "Provide guidance on pet treatment coordination with your veterinarian", "Follow-up treatment in 2-3 weeks to catch newly hatched fleas"],
@@ -281,10 +281,10 @@ export const servicesData: ServiceData[] = [
     shortDesc: "Seal entry points",
     metaTitle: "Pest Exclusion Services in Orange County, CA",
     metaDescription: "Pest exclusion and sealing services in Orange and LA County. Prevent rodents, wildlife, and insects from entering your home. Call 714-323-8262.",
-    heroHeadline: "Pest Exclusion Services in Orange County",
-    heroSubtext: "Prevent future pest problems with our exclusion services. We seal cracks, vents, and gaps to keep rodents, wildlife, and insects out of your property for good.",
+    heroHeadline: "Rodent Exclusion: Every Entry Point Found, Photographed and Sealed",
+    heroSubtext: "Yobani walks the roofline, vents, foundation and garage, photographs each opening, and closes them with steel mesh, hardware cloth and sheet metal. Sealed openings carry a one-year warranty. Orange County and southeast LA County.",
     content: {
-      overview: "The most effective pest control is prevention. Exclusion work involves identifying and sealing every potential entry point that pests use to enter your home. At Yogis Pest Control, we perform thorough exclusion repairs using professional-grade materials that keep rodents, wildlife, and insects out permanently. This is the long-term solution that stops infestations before they start.",
+      overview: "Exclusion is the sealing part of rodent and wildlife work. Trapping removes the animals inside today; sealing closes the openings so the next ones cannot follow. Yobani inspects for free and gives you a photo of every entry point with the quote, so you can see what you are paying to close. Gaps get galvanized hardware cloth, steel mesh, sheet metal and eave closures, not foam, which rats chew through. Most homes fall between $300 and $1,500, and tile roofs or two-story rooflines can push it higher. Sealed openings carry a one-year warranty.",
       signs: ["Recurring pest problems despite treatment", "Visible gaps around pipes, vents, or utility lines", "Daylight visible through gaps under doors or around windows", "Damaged weather stripping or door sweeps", "Open soffit vents or damaged roof screens"],
       risks: ["Without exclusion, pests will continue to re-enter after treatment", "Gaps allow moisture intrusion that can cause mold", "Open entry points reduce energy efficiency", "Wildlife can cause significant damage if they gain access to attics"],
       process: ["Complete exterior inspection identifying all potential entry points", "Document findings with photos and detailed report", "Seal gaps with appropriate materials (steel mesh, caulk, expanding foam, metal flashing)", "Install or replace vent screens and chimney caps", "Replace damaged weather stripping and door sweeps", "Final inspection to verify all entry points are sealed"],
@@ -300,10 +300,10 @@ export const servicesData: ServiceData[] = [
     shortDesc: "Waste removal & sanitation",
     metaTitle: "Attic Cleanout & Pest Damage Repair in Orange County, CA",
     metaDescription: "Professional attic cleanout and sanitation in Orange and LA County. Remove pest waste, contaminated insulation, and restore your attic. Call 714-323-8262.",
-    heroHeadline: "Attic Cleanout & Restoration in Orange County",
-    heroSubtext: "Our attic cleanout service removes pest waste and contamination, leaving your space clean, fresh, and fully protected from future infestations.",
+    heroHeadline: "Attic Cleanout After Rats or Wildlife in Orange County",
+    heroSubtext: "Droppings, nesting material and soiled insulation taken out, the attic sanitized, and new insulation put in if it needs it. The entry points get sealed first so the clean attic stays clean.",
     content: {
-      overview: "After a rodent or wildlife infestation, your attic can be left with contaminated insulation, droppings, urine, and nesting materials. This creates health hazards and attracts new pests. At Yogis Pest Control, we provide complete attic cleanout and restoration services — removing contaminated materials, sanitizing the space, and installing new insulation.",
+      overview: "Once the rats, raccoons or squirrels are out, what they left stays behind: droppings, urine-soaked insulation, nests and sometimes a dead animal. A cleanout can be spot cleanup along the runways or full insulation removal, sanitizing and new insulation, which is why the published range runs from $500 to $3,000 or more. Yobani inspects for free and lists each part of the job separately on the quote. Entry points are sealed before cleanup, because new insulation in an attic that rats can still reach just gives them a new place to nest. Please do not dry-sweep or vacuum droppings yourself in the meantime.",
       signs: ["Foul odor coming from the attic", "Stained or compressed insulation", "Visible droppings, urine stains, or nesting materials", "Damaged ductwork or wiring in the attic", "Increased allergy symptoms in the home"],
       risks: ["Airborne pathogens from rodent droppings (hantavirus)", "Contaminated insulation loses R-value, increasing energy costs", "Damaged wiring creates fire hazards", "Pest waste attracts new infestations"],
       process: ["Full attic inspection and contamination assessment", "Remove all contaminated insulation and debris", "Vacuum and remove all droppings and nesting materials", "Sanitize and deodorize the entire attic space", "Photograph any damaged ductwork or wiring so an HVAC contractor or electrician can repair it", "Install new insulation to restore energy efficiency"],
@@ -329,7 +329,7 @@ export const servicesData: ServiceData[] = [
       prevention: ["Inspect hotel rooms before unpacking when traveling", "Keep luggage on hard surfaces, not beds or carpet", "Inspect secondhand furniture before bringing it home", "Use mattress encasements on all beds", "Reduce clutter around beds and bedroom furniture"],
     },
     faqs: [
-      { question: "How did I get bed bugs?", answer: "Bed bugs are hitchhikers — they travel on luggage, clothing, used furniture, and even through shared walls in apartments. Having bed bugs is not a sign of poor hygiene. Anyone can get them." },
+      { question: "How did I get bed bugs?", answer: "Bed bugs are hitchhikers. They travel on luggage, clothing, used furniture, and even through shared walls in apartments. Having bed bugs is not a sign of poor hygiene. Anyone can get them." },
       { question: "Can I treat bed bugs myself?", answer: "DIY treatments rarely eliminate bed bugs completely because they hide in so many hard-to-reach places. Over-the-counter sprays can actually scatter them, making the problem worse. Professional treatment is the most effective and cost-efficient solution." },
     ],
   },
@@ -339,10 +339,10 @@ export const servicesData: ServiceData[] = [
     shortDesc: "Humane wildlife capture",
     metaTitle: "Wildlife Removal in Orange County, CA",
     metaDescription: "Wildlife trapping in Orange and LA County. Raccoons, opossums, skunks and squirrels removed from attics and crawlspaces, entry points sealed. Call 714-323-8262.",
-    heroHeadline: "Humane Wildlife Removal in Orange County",
-    heroSubtext: "We humanely capture and remove nuisance wildlife like raccoons, opossums, and squirrels, keeping your home safe and your property protected.",
+    heroHeadline: "Raccoon, Skunk, Opossum and Squirrel Removal in Orange County",
+    heroSubtext: "Yobani holds a California Fish and Wildlife trapping license (TP-10962) on top of his pest control license. He finds how the animal gets in, traps it, checks for young, and seals the opening so the next one can't move in.",
     content: {
-      overview: "Orange County's mix of suburban development and natural canyon areas brings wildlife into close contact with homes. Raccoons, opossums, squirrels, and skunks commonly enter attics, garages, and crawl spaces. At Yogis Pest Control, we trap and remove nuisance wildlife in compliance with California Department of Fish and Wildlife regulations, then seal the entry points so new animals can't move in.",
+      overview: "Raccoons in the attic, skunks and opossums under the house or deck, squirrels chewing in at the eaves: these calls come mostly from homes near canyons, greenbelts and big old trees. In California, trapping these animals for a customer takes a trapping license from the Department of Fish and Wildlife as well as a pest control license, and Yobani holds both (TP-10962 and OPR 14866). Traps are checked every day while they are set, and trapped animals are handled under state rules, which do not allow relocating them. The inspection is free, trapping typically runs $250 to $600, and sealing or cleanup is quoted separately.",
       signs: ["Loud noises in the attic, especially at night (raccoons, opossums) or morning (squirrels)", "Damage to roofline, soffits, or attic vents", "Overturned trash cans or scattered garbage", "Animal droppings on the roof, in the attic, or around the property", "Strong odor from a den or nesting area"],
       risks: ["Raccoons carry rabies and raccoon roundworm", "Structural damage to roofing, insulation, and wiring", "Flea and tick introduction into your home", "Aggressive behavior when cornered, especially mothers with young", "Fire hazard from damaged electrical wiring"],
       process: ["Inspection to identify the species, entry points, and den locations", "Humane trap placement in strategic locations", "Daily trap monitoring and animal removal", "Exclusion repairs to prevent re-entry", "Attic cleanout if contaminated", "Ongoing monitoring during trapping period"],

@@ -129,14 +129,14 @@ export function Footer() {
 
       {/* Bottom bar */}
       <div className="border-t border-white/10">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-4 text-xs text-white/50 sm:flex-row">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-4 text-xs text-white/70 sm:flex-row">
           <p>
             &copy; {new Date().getFullYear()} {SITE_CONFIG.name}. {SITE_CONFIG.licenseLabel}. {SITE_CONFIG.trappingLicenseLabel}.
           </p>
           <div className="flex gap-4">
-            <Link href="/privacy" className="inline-flex min-h-11 items-center md:min-h-0 hover:text-white/70">Privacy</Link>
-            <Link href="/terms" className="inline-flex min-h-11 items-center md:min-h-0 hover:text-white/70">Terms</Link>
-            <Link href="/sitemap.xml" className="inline-flex min-h-11 items-center md:min-h-0 hover:text-white/70">Sitemap</Link>
+            <Link href="/privacy" className="inline-flex min-h-11 items-center md:min-h-0 hover:text-white">Privacy</Link>
+            <Link href="/terms" className="inline-flex min-h-11 items-center md:min-h-0 hover:text-white">Terms</Link>
+            <Link href="/sitemap.xml" className="inline-flex min-h-11 items-center md:min-h-0 hover:text-white">Sitemap</Link>
           </div>
         </div>
       </div>

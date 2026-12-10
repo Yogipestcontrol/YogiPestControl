@@ -33,7 +33,7 @@ export default async function JobStoryPage({ params }: { params: Promise<{ slug:
     <>
       <section className="bg-primary section-divider">
         <div className="mx-auto max-w-4xl px-4 pb-20 pt-16 sm:pt-20">
-          <nav className="mb-6 text-sm text-white/50">
+          <nav className="mb-6 text-sm text-white/75">
             <Link href="/" className="inline-flex min-h-11 items-center md:min-h-0 hover:text-white/70">Home</Link>
             <span className="mx-2">/</span>
             <Link href="/jobs" className="inline-flex min-h-11 items-center md:min-h-0 hover:text-white/70">Recent Jobs</Link>

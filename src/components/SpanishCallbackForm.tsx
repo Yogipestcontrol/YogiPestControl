@@ -48,9 +48,11 @@ const PEST_OPTIONS = [
   ...SERVICES.filter((s) => !PEST_ES[s.slug]).map((s) => ({ slug: s.slug, name: s.name })),
 ];
 
+// Fixed light colors: the form sits on a white card in the /es page's cream section,
+// styled like the English home page, so it must not follow the dark theme toggle.
 const inputClass =
-  "w-full rounded-lg border border-border bg-background px-4 py-3 text-sm text-foreground placeholder:text-muted focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20";
-const labelClass = "mb-1.5 block text-sm font-medium text-foreground";
+  "min-h-12 w-full rounded-lg border border-[#10201A]/20 bg-white px-4 py-3 text-base text-[#10201A] placeholder:text-[#10201A]/70 focus:border-[#1B4332] focus:outline-none focus:ring-2 focus:ring-[#1B4332]/25";
+const labelClass = "mb-1.5 block text-sm font-semibold text-[#10201A]";
 
 type Fields = { name: string; phone: string; city: string; pestType: string; notes: string };
 const EMPTY: Fields = { name: "", phone: "", city: "", pestType: "", notes: "" };
@@ -69,6 +71,16 @@ export function SpanishCallbackForm() {
     phoneDigits(f.phone).length >= 10 &&
     f.city !== "" &&
     (f.pestType !== "" || f.notes.trim() !== "");
+
+  // Plain-language list of what is still missing, shown under the disabled button.
+  const missing = [
+    f.name.trim() === "" && "su nombre",
+    phoneDigits(f.phone).length < 10 && "un teléfono de 10 números",
+    f.city === "" && "su ciudad",
+    f.pestType === "" && f.notes.trim() === "" && "el problema",
+  ].filter(Boolean) as string[];
+  const missingText =
+    missing.length > 1 ? `${missing.slice(0, -1).join(", ")} y ${missing[missing.length - 1]}` : missing[0];
 
   const send = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -89,7 +101,7 @@ export function SpanishCallbackForm() {
   };
 
   const callLink = (
-    <a href={SITE_CONFIG.phoneTel} className="font-semibold text-primary underline">
+    <a href={SITE_CONFIG.phoneTel} className="font-semibold text-[#1B4332] underline underline-offset-4">
       {SITE_CONFIG.phone}
     </a>
   );
@@ -97,9 +109,9 @@ export function SpanishCallbackForm() {
   if (status === "sent") {
     return (
       <div className="text-center" role="status">
-        <CheckCircle className="mx-auto mb-4 h-12 w-12 text-green-600" aria-hidden="true" />
-        <h3 className="mb-2 text-2xl font-bold text-foreground">Listo. Yobani le llamará para fijar una hora.</h3>
-        <p className="text-sm text-muted">
+        <CheckCircle className="mx-auto mb-4 h-12 w-12 text-[#1B4332]" aria-hidden="true" />
+        <h3 className="mb-2 text-2xl font-bold text-[#10201A]">Listo. Yobani le llamará para fijar una hora.</h3>
+        <p className="text-sm text-[#10201A]/75">
           Le va a llamar al {f.phone}. ¿Quiere hablar antes? Llame al {callLink}.
         </p>
       </div>
@@ -167,7 +179,7 @@ export function SpanishCallbackForm() {
             </optgroup>
           ))}
         </select>
-        <p className="mt-1.5 text-xs text-muted">¿No ve su ciudad? Llame al {callLink} y pregunte.</p>
+        <p className="mt-1.5 text-sm text-[#10201A]/70">¿No ve su ciudad? Llame al {callLink} y pregunte.</p>
       </div>
       <div>
         <label htmlFor="es-pest" className={labelClass}>¿Qué problema tiene? *</label>
@@ -197,11 +209,8 @@ export function SpanishCallbackForm() {
           className={`${inputClass} mt-3`}
         />
       </div>
-      <p id="es-hint" className="sr-only">
-        Escriba su nombre, un teléfono con código de área, su ciudad, y escoja el problema o descríbalo.
-      </p>
       {status === "error" && (
-        <p role="alert" className="text-sm text-red-600">
+        <p role="alert" className="text-sm font-medium text-[#A3261B]">
           No se pudo enviar. Por favor llámenos al {callLink}.
         </p>
       )}
@@ -209,7 +218,7 @@ export function SpanishCallbackForm() {
         type="submit"
         disabled={!canSend || status === "loading"}
         aria-describedby="es-hint"
-        className="flex items-center justify-center gap-2 rounded-lg bg-accent px-6 py-3.5 text-base font-semibold text-primary-dark transition-all hover:bg-accent-light hover:shadow-lg disabled:cursor-not-allowed disabled:opacity-50"
+        className="flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#D4A843] px-6 py-3.5 text-lg font-bold text-[#0B1A14] transition-colors hover:bg-[#E5BE5F] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1B4332] disabled:cursor-not-allowed disabled:opacity-60"
       >
         {status === "loading" ? (
           <><Loader2 className="h-5 w-5 animate-spin" aria-hidden="true" /> Enviando...</>
@@ -217,7 +226,8 @@ export function SpanishCallbackForm() {
           <><Phone className="h-5 w-5" aria-hidden="true" /> Llámenme</>
         )}
       </button>
-      <p className="text-center text-xs text-muted">
+      <p id="es-hint" className="text-center text-sm text-[#10201A]/70" aria-live="polite">
+        {canSend || status === "loading" ? "" : `Para enviar, falta ${missingText}. `}
         Inspección gratis, sin compromiso. Yobani le llama para escoger una hora.
       </p>
     </form>

@@ -124,7 +124,7 @@ export default async function BlogPostPage({
         <div className="absolute inset-0 bg-gradient-to-r from-primary/80 via-primary/65 to-primary/50" />
         <div className="relative mx-auto max-w-7xl px-4 pb-24 pt-16 sm:pb-32 sm:pt-20">
           {/* Breadcrumbs */}
-          <nav className="mb-6 text-sm text-white/50">
+          <nav className="mb-6 text-sm text-white/75">
             <Link href="/" className="inline-flex min-h-11 items-center md:min-h-0 hover:text-white/70">
               Home
             </Link>
@@ -140,7 +140,7 @@ export default async function BlogPostPage({
               <Tag className="h-3 w-3" />
               {post.category}
             </span>
-            <span className="inline-flex items-center gap-1 text-sm text-white/60">
+            <span className="inline-flex items-center gap-1 text-sm text-white/75">
               <Calendar className="h-4 w-4" />
               {new Date(post.publishedAt).toLocaleDateString("en-US", {
                 month: "long",

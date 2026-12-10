@@ -34,7 +34,7 @@ const inputClass =
   "w-full rounded-lg border border-border bg-background px-4 py-3 text-sm text-foreground placeholder:text-muted focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20";
 const labelClass = "mb-1.5 block text-sm font-medium text-foreground";
 
-type ShortForm = { name: string; phone: string; city: string; pestType: string; notes: string };
+export type ShortForm = { name: string; phone: string; city: string; pestType: string; notes: string };
 type DetailsForm = { address: string; zip: string; date: string; time: string; email: string; notes: string };
 
 const EMPTY_SHORT: ShortForm = { name: "", phone: "", city: "", pestType: "", notes: "" };
@@ -57,6 +57,28 @@ function todayISO() {
 }
 
 const phoneDigits = (v: string) => v.replace(/\D/g, "").replace(/^1(?=\d{10}$)/, "");
+
+type ShortErrorKey = "name" | "phone" | "city" | "pestType";
+
+/** Input id for each required field, in the order they appear on the form. */
+const SHORT_FIELD_IDS: Record<ShortErrorKey, string> = {
+  name: "cb-name",
+  phone: "cb-phone",
+  city: "cb-city",
+  pestType: "cb-pest",
+};
+
+/** Missing or invalid fields on the short form, with the message shown under each. Exported for tests. */
+export function getShortErrors(f: ShortForm): Partial<Record<ShortErrorKey, string>> {
+  const errors: Partial<Record<ShortErrorKey, string>> = {};
+  if (f.name.trim() === "") errors.name = "Please enter your name.";
+  if (phoneDigits(f.phone).length < 10) errors.phone = "Enter a phone number with the area code.";
+  if (f.city === "") errors.city = "Pick your city from the list.";
+  if (f.pestType === "" && f.notes.trim() === "") errors.pestType = "Pick a pest or type what you're hearing or seeing.";
+  return errors;
+}
+
+const errorClass = "mt-1.5 text-sm font-medium text-red-700 [.dark_&]:text-red-400";
 
 export function FreeInspectionForm({
   form = "free-inspection",
@@ -118,15 +140,22 @@ export function FreeInspectionForm({
   const setDetailsField = (field: keyof DetailsForm, value: string) =>
     setDetails((prev) => ({ ...prev, [field]: value }));
 
-  const canSend =
-    short.name.trim() !== "" &&
-    phoneDigits(short.phone).length >= 10 &&
-    short.city !== "" &&
-    (short.pestType !== "" || short.notes.trim() !== "");
+  // Field errors, in form order. Only shown after the first send attempt, then they
+  // update live as the visitor fixes each field.
+  const [showErrors, setShowErrors] = useState(false);
+  const shortErrors = getShortErrors(short);
+  const errors = showErrors ? shortErrors : {};
+  const canSend = Object.keys(shortErrors).length === 0;
 
   const sendShort = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    if (!canSend || status === "loading") return;
+    if (status === "loading") return;
+    if (!canSend) {
+      setShowErrors(true);
+      const first = (Object.keys(SHORT_FIELD_IDS) as ShortErrorKey[]).find((k) => shortErrors[k]);
+      if (first) document.getElementById(SHORT_FIELD_IDS[first])?.focus();
+      return;
+    }
     setStatus("loading");
     try {
       const res = await fetch("/api/booking", {
@@ -353,8 +382,11 @@ export function FreeInspectionForm({
           value={short.name}
           onChange={(e) => setShortField("name", e.target.value)}
           placeholder="Maria Lopez"
+          aria-invalid={errors.name ? true : undefined}
+          aria-describedby={errors.name ? "cb-name-error" : undefined}
           className={inputClass}
         />
+        {errors.name && <p id="cb-name-error" className={errorClass}>{errors.name}</p>}
       </div>
       <div>
         <label htmlFor="cb-phone" className={labelClass}>Phone number *</label>
@@ -369,8 +401,11 @@ export function FreeInspectionForm({
           value={short.phone}
           onChange={(e) => setShortField("phone", e.target.value)}
           placeholder="(714) 555-0123"
+          aria-invalid={errors.phone ? true : undefined}
+          aria-describedby={errors.phone ? "cb-phone-error" : undefined}
           className={inputClass}
         />
+        {errors.phone && <p id="cb-phone-error" className={errorClass}>{errors.phone}</p>}
       </div>
       <div>
         <label htmlFor="cb-city" className={labelClass}>City *</label>
@@ -381,6 +416,8 @@ export function FreeInspectionForm({
           autoComplete="address-level2"
           value={short.city}
           onChange={(e) => setShortField("city", e.target.value)}
+          aria-invalid={errors.city ? true : undefined}
+          aria-describedby={errors.city ? "cb-city-error cb-city-help" : "cb-city-help"}
           className={inputClass}
         >
           <option value="" disabled>Select your city</option>
@@ -392,7 +429,8 @@ export function FreeInspectionForm({
             </optgroup>
           ))}
         </select>
-        <p className="mt-1.5 text-xs text-muted">City not listed? Call {callLink} and ask.</p>
+        {errors.city && <p id="cb-city-error" className={errorClass}>{errors.city}</p>}
+        <p id="cb-city-help" className="mt-1.5 text-xs text-muted">City not listed? Call {callLink} and ask.</p>
       </div>
       <div>
         <label htmlFor="cb-pest" className={labelClass}>What&apos;s going on? *</label>
@@ -402,6 +440,8 @@ export function FreeInspectionForm({
           autoComplete="off"
           value={short.pestType}
           onChange={(e) => setShortField("pestType", e.target.value)}
+          aria-invalid={errors.pestType ? true : undefined}
+          aria-describedby={errors.pestType ? "cb-pest-error" : undefined}
           className={inputClass}
         >
           <option value="">Pick a pest, or describe it below</option>
@@ -419,12 +459,12 @@ export function FreeInspectionForm({
           value={short.notes}
           onChange={(e) => setShortField("notes", e.target.value)}
           placeholder="e.g. scratching in the attic at night"
+          aria-invalid={errors.pestType ? true : undefined}
+          aria-describedby={errors.pestType ? "cb-pest-error" : undefined}
           className={`${inputClass} mt-3`}
         />
+        {errors.pestType && <p id="cb-pest-error" className={errorClass}>{errors.pestType}</p>}
       </div>
-      <p id="cb-hint" className="sr-only">
-        Enter your name, a phone number with area code, your city, and pick a pest or describe the problem.
-      </p>
       {status === "error" && (
         <p role="alert" className="text-sm text-red-600">
           Something went wrong sending your request. Please call us at {callLink}.
@@ -432,9 +472,8 @@ export function FreeInspectionForm({
       )}
       <button
         type="submit"
-        disabled={!canSend || status === "loading"}
-        aria-describedby="cb-hint"
-        className="flex items-center justify-center gap-2 rounded-lg bg-accent px-6 py-3.5 text-base font-semibold text-primary-dark transition-all hover:bg-accent-light hover:shadow-lg disabled:cursor-not-allowed disabled:opacity-50"
+        disabled={status === "loading"}
+        className="flex min-h-12 items-center justify-center gap-2 rounded-lg bg-accent px-6 py-3.5 text-base font-semibold text-primary-dark transition-all hover:bg-accent-light hover:shadow-lg disabled:cursor-not-allowed disabled:opacity-50"
       >
         {status === "loading" ? (
           <><Loader2 className="h-5 w-5 animate-spin" aria-hidden="true" /> Sending...</>

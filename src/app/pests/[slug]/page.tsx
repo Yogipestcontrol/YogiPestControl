@@ -75,7 +75,7 @@ export default async function PestPage({
         <div className="absolute inset-0 bg-gradient-to-r from-primary/80 via-primary/65 to-primary/50" />
         <div className="relative mx-auto max-w-7xl px-4 pb-24 pt-16 sm:pb-32 sm:pt-20">
           {/* Breadcrumbs */}
-          <nav className="mb-6 text-sm text-white/50">
+          <nav className="mb-6 text-sm text-white/75">
             <Link href="/" className="hover:text-white/70">
               Home
             </Link>
@@ -89,7 +89,7 @@ export default async function PestPage({
           <h1 className="mb-2 max-w-3xl text-4xl font-extrabold text-white sm:text-5xl">
             {pest.commonName}
           </h1>
-          <p className="mb-8 text-lg italic text-white/60">
+          <p className="mb-8 text-lg italic text-white/75">
             {pest.scientificName}
           </p>
           <div className="flex flex-col gap-4 sm:flex-row">

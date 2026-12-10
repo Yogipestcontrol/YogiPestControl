@@ -54,7 +54,7 @@ export default async function CityServicePage({ params }: { params: Params }) {
         <Image src={getCityHeroImage(city.slug)} alt="" fill className="object-cover opacity-35" priority />
         <div className="absolute inset-0 bg-gradient-to-r from-primary/85 via-primary/70 to-primary/50" />
         <div className="relative mx-auto max-w-7xl px-4 pb-24 pt-16 sm:pb-32 sm:pt-20">
-          <nav className="mb-6 text-sm text-white/50" aria-label="Breadcrumb">
+          <nav className="mb-6 text-sm text-white/75" aria-label="Breadcrumb">
             <Link href="/" className="inline-flex min-h-11 items-center md:min-h-0 hover:text-white/70">Home</Link>
             <span className="mx-2">/</span>
             <Link href="/areas-we-serve" className="inline-flex min-h-11 items-center md:min-h-0 hover:text-white/70">Areas We Serve</Link>

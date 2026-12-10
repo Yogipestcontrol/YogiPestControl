@@ -63,36 +63,40 @@ export function SeasonalBanner({ initialMonth }: { initialMonth?: number } = {})
   );
   const alert = getSeasonalAlert(month);
 
+  const buttonClass =
+    "inline-flex min-h-11 w-full items-center justify-center rounded-md bg-accent px-4 py-2 text-sm font-semibold text-primary-dark transition-colors hover:bg-accent-light sm:w-auto";
+
   return (
     <div className="bg-accent/10 border-b border-accent/20">
-      <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-3 px-4 py-3">
-        <AlertTriangle className="h-5 w-5 shrink-0 text-accent" aria-hidden />
-        <div className="flex min-w-0 flex-1 flex-col gap-0.5 sm:flex-row sm:items-center sm:gap-2">
-          <span className="text-sm font-semibold text-foreground">{alert.headline}</span>
-          <span className="hidden text-sm text-muted sm:inline">{alert.description}</span>
+      {/* Phones: icon + text on one row, actions stacked full width below.
+          sm and up: text and actions share one row and wrap as a group. */}
+      <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-4">
+        <div className="flex min-w-0 items-start gap-3 sm:flex-1 sm:basis-80 sm:items-center">
+          <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-accent sm:mt-0" aria-hidden />
+          <p className="min-w-0 text-sm text-foreground">
+            <span className="font-semibold">{alert.headline}</span>{" "}
+            <span className="hidden text-muted md:inline">{alert.description}</span>
+          </p>
         </div>
-        <div className="flex shrink-0 items-center gap-3">
+        <div className="flex flex-col-reverse items-stretch gap-1 sm:flex-row sm:items-center sm:gap-4">
           {alert.secondary ? (
             <>
               <Link
                 href={alert.link}
-                className="inline-flex min-h-11 items-center text-xs font-semibold text-primary underline underline-offset-4 hover:text-primary-light md:min-h-0"
+                className="inline-flex min-h-11 items-center justify-center px-2 text-sm font-semibold text-primary underline underline-offset-4 hover:text-primary-light"
               >
                 {alert.linkText}
               </Link>
               <Link
                 href={alert.secondary.link}
                 onClick={() => trackBookClick("seasonal_banner")}
-                className="rounded-md bg-accent px-3 py-1.5 text-xs font-semibold text-primary-dark transition-colors hover:bg-accent-light"
+                className={buttonClass}
               >
                 {alert.secondary.linkText}
               </Link>
             </>
           ) : (
-            <Link
-              href={alert.link}
-              className="rounded-md bg-accent px-3 py-1.5 text-xs font-semibold text-primary-dark transition-colors hover:bg-accent-light"
-            >
+            <Link href={alert.link} className={buttonClass}>
               {alert.linkText}
             </Link>
           )}

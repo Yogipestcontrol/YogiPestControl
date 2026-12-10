@@ -64,7 +64,7 @@ export function JobSteps() {
                 <p className="mt-2 text-white/75">{step.body}</p>
                 <figure className="mt-5 border-l-2 border-[#D4A843] pl-4">
                   <blockquote className="text-white/90">&ldquo;{step.quote}&rdquo;</blockquote>
-                  <figcaption className="mt-1 text-sm text-white/55">{step.who}, Google review</figcaption>
+                  <figcaption className="mt-1 text-sm text-white/75">{step.who}, Google review</figcaption>
                 </figure>
               </div>
             </li>

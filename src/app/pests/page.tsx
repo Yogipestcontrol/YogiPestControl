@@ -225,7 +225,7 @@ export default function PestsPage() {
                   </h2>
                   <p className="mt-4 max-w-md text-base leading-relaxed text-muted">
                     Answer 3 quick questions and we&apos;ll tell you exactly what
-                    pest you&apos;re dealing with — plus recommended next steps.
+                    pest you&apos;re dealing with, plus what to do next.
                   </p>
                   <div className="mt-8">
                     <Link

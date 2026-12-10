@@ -37,7 +37,7 @@ export function PageHero({
       <div className="absolute inset-0 bg-gradient-to-b from-primary/60 via-primary/70 to-primary" />
       <div className="relative mx-auto max-w-7xl px-4 pb-20 pt-24 sm:pb-28 sm:pt-32">
         {breadcrumbs && breadcrumbs.length > 0 && (
-          <nav className="mb-6 text-sm text-white/50">
+          <nav className="mb-6 text-sm text-white/75">
             {breadcrumbs.map((crumb, i) => (
               <span key={i}>
                 {i > 0 && <span className="mx-2">/</span>}

@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import Image from "next/image";
 import { Phone, MessageSquare, Moon, Sun, ChevronDown, ArrowRight } from "lucide-react";
 import { useTheme } from "./ThemeProvider";
@@ -41,6 +42,8 @@ export function Header() {
   const [servicesOpen, setServicesOpen] = useState(false);
   const [scrollPosition, setScrollPosition] = useState(0);
   const { theme, toggleTheme } = useTheme();
+  const pathname = usePathname() ?? "/";
+  const isSpanish = pathname === "/es" || pathname.startsWith("/es/");
 
   useEffect(() => {
     const handleScroll = () => setScrollPosition(window.scrollY);
@@ -58,6 +61,16 @@ export function Header() {
     return () => {
       document.body.style.overflow = "";
     };
+  }, [mobileOpen]);
+
+  // Close the mobile menu with Escape
+  useEffect(() => {
+    if (!mobileOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setMobileOpen(false);
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
   }, [mobileOpen]);
 
   const isScrolled = scrollPosition > 50;
@@ -84,9 +97,9 @@ export function Header() {
             />
             <div className="leading-tight">
               <span className="font-[family-name:var(--font-display)] text-base sm:text-lg font-extrabold text-foreground tracking-tight">
-                YOGI&apos;S
+                YOGIS
               </span>
-              <span className="block font-[family-name:var(--font-display)] text-[10px] sm:text-xs font-bold text-muted tracking-widest">
+              <span className="block font-[family-name:var(--font-display)] text-[11px] sm:text-xs font-bold text-muted tracking-widest">
                 PEST CONTROL
               </span>
             </div>
@@ -197,11 +210,26 @@ export function Header() {
             {/* Divider */}
             <div className="hidden h-5 w-px bg-border xl:block" />
 
-            {/* Dark mode toggle */}
+            {/* Tap-to-call: phones and tablets (the full number shows at xl) */}
+            <a
+              href={SITE_CONFIG.phoneTel}
+              onClick={() => trackPhoneClick("header_mobile")}
+              className="inline-flex h-11 items-center gap-1.5 rounded-full bg-accent px-4 text-sm font-bold text-primary-dark transition-colors hover:bg-accent-light xl:hidden"
+              aria-label={
+                isSpanish
+                  ? `Llamar a Yobani al ${SITE_CONFIG.phone}`
+                  : `Call Yobani at ${SITE_CONFIG.phone}`
+              }
+            >
+              <Phone className="h-4 w-4" aria-hidden />
+              {isSpanish ? "Llamar" : "Call"}
+            </a>
+
+            {/* Dark mode toggle - desktop (on phones it lives in the menu) */}
             <button
               onClick={toggleTheme}
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full text-muted transition-colors hover:bg-surface-alt hover:text-foreground"
-              aria-label="Toggle dark mode"
+              className="hidden lg:inline-flex h-11 w-11 items-center justify-center rounded-full text-muted transition-colors hover:bg-surface-alt hover:text-foreground"
+              aria-label={theme === "light" ? "Switch to dark mode" : "Switch to light mode"}
             >
               {theme === "light" ? (
                 <Moon className="h-5 w-5" />
@@ -212,11 +240,23 @@ export function Header() {
 
             {/* Language toggle */}
             <div className="hidden items-center gap-1 text-sm text-muted sm:flex">
-              <span className="font-semibold text-foreground">EN</span>
-              <span>|</span>
-              <Link href="/es" className="transition-colors hover:text-primary">
-                ES
-              </Link>
+              {isSpanish ? (
+                <>
+                  <Link href="/" hrefLang="en" className="transition-colors hover:text-primary">
+                    EN
+                  </Link>
+                  <span aria-hidden>|</span>
+                  <span className="font-semibold text-foreground" aria-current="page">ES</span>
+                </>
+              ) : (
+                <>
+                  <span className="font-semibold text-foreground" aria-current="page">EN</span>
+                  <span aria-hidden>|</span>
+                  <Link href="/es" hrefLang="es" lang="es" className="transition-colors hover:text-primary">
+                    ES
+                  </Link>
+                </>
+              )}
             </div>
 
             {/* CTA button */}
@@ -232,7 +272,9 @@ export function Header() {
             <button
               onClick={() => setMobileOpen(!mobileOpen)}
               className="relative flex h-11 w-11 flex-col items-center justify-center gap-1.5 lg:hidden"
-              aria-label="Toggle menu"
+              aria-label={mobileOpen ? "Close menu" : "Open menu"}
+              aria-expanded={mobileOpen}
+              aria-controls="mobile-menu"
             >
               <span
                 className={`block h-0.5 w-6 rounded-full transition-all duration-300 ${
@@ -258,17 +300,54 @@ export function Header() {
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
+            id="mobile-menu"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Menu"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
-            className="fixed inset-0 z-50 bg-primary-dark/95 backdrop-blur-md lg:hidden"
+            className="fixed inset-0 z-50 overflow-y-auto bg-primary-dark/95 backdrop-blur-md lg:hidden"
           >
-            {/* Close button */}
-            <div className="flex justify-end px-4 py-4">
+            {/* Top row: language, theme, close */}
+            <div className="flex items-center justify-between gap-2 px-4 py-4">
+              {isSpanish ? (
+                <Link
+                  href="/"
+                  hrefLang="en"
+                  lang="en"
+                  className="flex min-h-11 items-center rounded-full border border-white/25 px-4 text-sm font-semibold text-white transition-colors hover:bg-white/10"
+                  onClick={() => setMobileOpen(false)}
+                >
+                  English
+                </Link>
+              ) : (
+                <Link
+                  href="/es"
+                  hrefLang="es"
+                  lang="es"
+                  className="flex min-h-11 items-center rounded-full border border-white/25 px-4 text-sm font-semibold text-white transition-colors hover:bg-white/10"
+                  onClick={() => setMobileOpen(false)}
+                >
+                  Español
+                </Link>
+              )}
+              <button
+                onClick={toggleTheme}
+                className="ml-auto flex min-h-11 items-center gap-2 rounded-full px-3 text-sm text-white/80 transition-colors hover:bg-white/10 hover:text-white"
+                aria-label={theme === "light" ? "Switch to dark mode" : "Switch to light mode"}
+              >
+                {theme === "light" ? (
+                  <Moon className="h-5 w-5" aria-hidden />
+                ) : (
+                  <Sun className="h-5 w-5" aria-hidden />
+                )}
+                {theme === "light" ? "Dark mode" : "Light mode"}
+              </button>
               <button
                 onClick={() => setMobileOpen(false)}
-                className="relative flex h-10 w-10 flex-col items-center justify-center"
+                className="relative flex h-11 w-11 flex-col items-center justify-center"
                 aria-label="Close menu"
               >
                 <span className="block h-0.5 w-6 translate-y-0.5 rotate-45 rounded-full bg-white transition-all" />
@@ -310,12 +389,13 @@ export function Header() {
               {/* Phone link */}
               <motion.a
                 href={SITE_CONFIG.phoneTel}
+                onClick={() => trackPhoneClick("mobile_menu")}
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.4, duration: 0.3 }}
-                className="flex items-center gap-2 text-lg text-white/80 transition-colors hover:text-white"
+                className="flex min-h-11 items-center gap-2 text-lg text-white/80 transition-colors hover:text-white"
               >
-                <Phone className="h-5 w-5" />
+                <Phone className="h-5 w-5" aria-hidden />
                 {SITE_CONFIG.phone}
               </motion.a>
               <motion.div
@@ -348,23 +428,6 @@ export function Header() {
                 </Link>
               </motion.div>
 
-              {/* Language toggle */}
-              <motion.div
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ delay: 0.5, duration: 0.3 }}
-                className="mt-4 flex items-center gap-2 text-sm text-white/50"
-              >
-                <span className="font-semibold text-white">EN</span>
-                <span>|</span>
-                <Link
-                  href="/es"
-                  className="hover:text-white"
-                  onClick={() => setMobileOpen(false)}
-                >
-                  ES
-                </Link>
-              </motion.div>
             </div>
           </motion.div>
         )}

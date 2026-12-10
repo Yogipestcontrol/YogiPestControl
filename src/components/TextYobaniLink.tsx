@@ -17,6 +17,7 @@ export function TextYobaniLink({
   className,
   children,
   ariaLabel,
+  href,
 }: {
   /** City display name, e.g. "Irvine". */
   city?: string | null;
@@ -27,10 +28,12 @@ export function TextYobaniLink({
   className?: string;
   children?: ReactNode;
   ariaLabel?: string;
+  /** Full sms: link to use instead of the default English one (e.g. a Spanish body). */
+  href?: string;
 }) {
   return (
     <a
-      href={smsHref({ city, service })}
+      href={href ?? smsHref({ city, service })}
       onClick={() => trackTextClick(location)}
       className={className}
       aria-label={ariaLabel ?? `Text Yobani at ${SITE_CONFIG.phone}. You can send a photo of the problem.`}

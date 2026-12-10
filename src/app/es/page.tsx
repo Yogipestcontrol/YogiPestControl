@@ -1,33 +1,40 @@
 import Link from "next/link";
-import { pageMeta, BUSINESS_ID } from "@/lib/seo";
 import Image from "next/image";
-import { Phone, ArrowRight, Shield, Clock, CheckCircle } from "lucide-react";
+import { Phone, Star } from "lucide-react";
+import { pageMeta, BUSINESS_ID } from "@/lib/seo";
 import { SITE_CONFIG } from "@/lib/constants";
-import { heroImages } from "@/lib/images";
+import { GOOGLE_PROFILE, GOOGLE_REVIEWS } from "@/data/reviews";
 import { SpanishCallbackForm } from "@/components/SpanishCallbackForm";
+import { SpanishTextLink } from "@/components/SpanishTextLink";
+import { HtmlLang } from "@/components/HtmlLang";
 
 export const metadata = pageMeta({
   title: "Control de Plagas en Orange County y Los Angeles County | Yogis Pest Control",
   absoluteTitle: true,
   description:
-    "Control de plagas con licencia en Orange County y el sureste de Los Angeles County, con base en Santa Ana. Ratas, áticos, fauna silvestre y más. 714-323-8262.",
+    "Control de plagas con licencia en Orange County y el sureste de Los Angeles County, con base en Santa Ana. Ratas, áticos, animales y más. Yobani habla español. 714-323-8262.",
   path: "/es",
   locale: "es_US",
   languages: { "en-US": "/", "es-US": "/es", "x-default": "/" },
 });
 
+// Same styles as the English home page (src/app/page.tsx), so /es reads as the same company.
+const display =
+  "font-[family-name:var(--font-condensed)] font-extrabold uppercase leading-[0.95] [font-stretch:75%]";
+const focusRing = "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4";
+
 const services = [
-  { name: "Control de Roedores", desc: "Ratas, ratones y eliminación de roedores", slug: "rodent-control" },
-  { name: "Control de Cucarachas", desc: "Eliminación completa de cucarachas", slug: "cockroach-control" },
-  { name: "Control de Hormigas", desc: "Tratamiento de todas las especies de hormigas", slug: "ant-control" },
-  { name: "Control de Avispas", desc: "Remoción segura de nidos de avispas", slug: "wasp-control" },
-  { name: "Remoción de Abejas", desc: "Reubicación humanitaria de abejas", slug: "bee-removal" },
-  { name: "Control de Mosquitos", desc: "Tratamiento de jardín y exteriores", slug: "mosquito-control" },
-  { name: "Control de Arañas", desc: "Arañas comunes y venenosas", slug: "spider-control" },
-  { name: "Chinches de Cama", desc: "Tratamiento de chinches de cama", slug: "bed-bug-treatment" },
-  { name: "Trampeo de Vida Silvestre", desc: "Mapaches, zarigüeyas, zorrillos y ardillas", slug: "wildlife-trapping" },
-  { name: "Limpieza de Ático", desc: "Limpieza, desinfección y reemplazo de aislamiento", slug: "attic-cleanout" },
-  { name: "Sellado de Entradas", desc: "Sellamos por donde entran las ratas, con garantía de un año", slug: "exclusion-repairs" },
+  { name: "Ratas y ratones", desc: "Trampas y revisión de por dónde se meten", slug: "rodent-control" },
+  { name: "Sellado de entradas", desc: "Tapamos por donde entran, con garantía de un año", slug: "exclusion-repairs" },
+  { name: "Limpieza de ático", desc: "Sacamos excremento y nidos, desinfectamos y cambiamos el aislamiento", slug: "attic-cleanout" },
+  { name: "Mapaches, zorrillos y tlacuaches", desc: "Trampeo con licencia de Fish and Wildlife", slug: "wildlife-trapping" },
+  { name: "Cucarachas", desc: "Cucaracha alemana y americana", slug: "cockroach-control" },
+  { name: "Hormigas", desc: "Hormiga argentina, hormiga de fuego y más", slug: "ant-control" },
+  { name: "Avispas", desc: "Quitamos nidos de avispas", slug: "wasp-control" },
+  { name: "Abejas", desc: "Quitamos panales y enjambres", slug: "bee-removal" },
+  { name: "Mosquitos", desc: "Tratamiento del patio y alrededor de la casa", slug: "mosquito-control" },
+  { name: "Arañas", desc: "Viudas negras y arañas comunes", slug: "spider-control" },
+  { name: "Chinches de cama", desc: "Tratamiento de cuartos y colchones", slug: "bed-bug-treatment" },
 ];
 
 // Price ranges match PRICE_RANGES in src/app/api/mcp/business-info.ts (and /pest-control-cost).
@@ -38,7 +45,7 @@ const quickAnswers = [
   },
   {
     q: "Hay mapaches o zorrillos debajo de la casa",
-    a: `Yobani tiene licencia de trampeo de Fish and Wildlife (${SITE_CONFIG.trappingLicense}). Atrapa al animal de forma humanitaria y luego se tapa por donde entró para que no se meta otro. En California no se pueden soltar mapaches, zorrillos ni tlacuaches en otro lugar. El trampeo normalmente cuesta de $250 a $600.`,
+    a: `Yobani tiene licencia de trampeo de Fish and Wildlife (${SITE_CONFIG.trappingLicense}). Atrapa al animal sin lastimarlo y luego se tapa por donde entró para que no se meta otro. En California no se pueden soltar mapaches, zorrillos ni tlacuaches en otro lugar. El trampeo normalmente cuesta de $250 a $600.`,
   },
   {
     q: "Necesito limpiar el ático",
@@ -48,183 +55,244 @@ const quickAnswers = [
     q: "¿Cuánto cuesta la inspección?",
     a: "La inspección es gratis y sin compromiso. Yobani viene, revisa la casa y le da el precio antes de empezar cualquier trabajo.",
   },
+  {
+    q: "¿Yobani habla español?",
+    a: "Sí. Puede llamarle o mandarle un texto en español, y él mismo le explica todo en la inspección.",
+  },
 ];
+
+// Three short reviews. Customers wrote them in English, so they are shown as written.
+const reviews = GOOGLE_REVIEWS.filter((r) => r.text.length < 220).slice(0, 3);
 
 export default function SpanishPage() {
   return (
     <div lang="es">
-      {/* Hero */}
-      <section className="relative overflow-hidden bg-primary section-divider">
-        <Image
-          src={heroImages.homepage}
-          alt=""
-          fill
-          className="object-cover opacity-30"
-          priority
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-primary/80 via-primary/65 to-primary/50" />
-        <div className="relative mx-auto max-w-7xl px-4 pb-24 pt-16 text-center sm:pb-32 sm:pt-24">
-          <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-accent/20 px-4 py-1.5 text-sm font-semibold text-accent">
-            <Shield className="h-4 w-4" />
-            Licencia de California {SITE_CONFIG.license}
-          </div>
-          <h1 className="mb-6 text-4xl font-extrabold text-white sm:text-5xl lg:text-6xl">
-            Control de Plagas Profesional
-            <span className="block text-accent">en Orange County y Los Angeles County</span>
+      <HtmlLang lang="es" />
+
+      {/* Hero: same night palette, condensed type and gold call button as the English home page */}
+      <section className="relative overflow-hidden bg-[#0B1A14] text-white">
+        <div className="absolute inset-0 lg:left-[38%]">
+          <Image
+            src="/images/heroes/real-photo-2.jpg"
+            alt="Yobani Arreola, dueño de Yogis Pest Control, junto a su camioneta de trabajo frente a una casa"
+            fill
+            priority
+            sizes="(min-width: 1024px) 62vw, 100vw"
+            className="object-cover object-[50%_80%]"
+          />
+          <div aria-hidden className="absolute inset-y-0 left-0 hidden w-2/5 bg-gradient-to-r from-[#0B1A14] to-transparent lg:block" />
+        </div>
+        <div aria-hidden className="cine-vignette absolute inset-0" />
+        <div aria-hidden className="absolute inset-0 bg-gradient-to-r from-[#0B1A14]/95 via-[#0B1A14]/70 to-[#0B1A14]/20" />
+        <div aria-hidden className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-[#0B1A14] to-transparent" />
+        <div aria-hidden className="cine-grain absolute inset-0" />
+
+        <div className="relative mx-auto flex min-h-[80svh] max-w-7xl flex-col justify-end px-5 pb-20 pt-16 sm:px-8 sm:pb-24">
+          <h1 className="mb-6 max-w-xl">
+            <span className="block text-sm font-semibold text-[#D4A843] sm:text-base">Yogis Pest Control</span>
+            <span className="mt-1 block text-xl font-bold leading-snug text-white sm:text-3xl">
+              Control de plagas con licencia en Orange County y el sureste de Los Angeles County. El dueño viene en
+              persona.
+            </span>
           </h1>
-          <p className="mx-auto mb-8 max-w-2xl text-lg text-white/70">
-            Servimos todas las ciudades de Orange County y ciudades del sureste de Los Angeles
-            County, desde Long Beach hasta Diamond Bar. Con base en Santa Ana. Inspección gratuita,
-            abierto 7 días de 8 AM a 8 PM.
+
+          <p className="font-[family-name:var(--font-condensed)] text-[clamp(2.75rem,8vw,7rem)] font-extrabold uppercase leading-[0.98] [font-stretch:72%]">
+            ¿Ratas en
+            <br />
+            el ático a las
+            <br />2 de la mañana?
           </p>
-          <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
+          <p className="mt-4 font-[family-name:var(--font-condensed)] text-[clamp(1.75rem,4vw,3rem)] font-extrabold uppercase leading-[0.9] text-[#D4A843] [font-stretch:72%]">
+            Llame a Yobani. Habla español.
+          </p>
+
+          <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
             <a
               href={SITE_CONFIG.phoneTel}
-              className="flex items-center gap-2 rounded-xl bg-accent px-8 py-4 text-lg font-bold text-primary-dark transition-all hover:-translate-y-0.5 hover:bg-accent-light hover:shadow-lg"
+              className={`inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#D4A843] px-8 py-4 text-lg font-bold text-[#0B1A14] transition-colors hover:bg-[#E5BE5F] ${focusRing} focus-visible:outline-white`}
             >
-              <Phone className="h-5 w-5" />
-              Llame Ahora: {SITE_CONFIG.phone}
+              <Phone className="h-5 w-5" aria-hidden /> Llamar al {SITE_CONFIG.phone}
             </a>
-            <a
-              href="#formulario"
-              className="flex items-center gap-2 rounded-xl border-2 border-white/30 px-8 py-4 text-lg font-semibold text-white transition-all hover:border-white hover:bg-white/10"
-            >
-              Inspección Gratuita <ArrowRight className="h-5 w-5" />
-            </a>
+            <SpanishTextLink
+              location="es_hero"
+              className={`inline-flex min-h-12 items-center justify-center gap-3 rounded-full border border-white/40 px-8 py-4 text-lg font-semibold text-white backdrop-blur-sm transition-colors hover:border-white hover:bg-white/10 ${focusRing} focus-visible:outline-white`}
+            />
           </div>
+          <p className="mt-5 text-sm text-white/75">
+            <a href="#formulario" className="font-semibold text-white underline underline-offset-4 hover:text-[#D4A843]">
+              O pida que Yobani le llame
+            </a>
+            . {GOOGLE_PROFILE.rating.toFixed(1)} estrellas en {GOOGLE_PROFILE.reviewCount} reseñas de Google. Licencia de
+            California {SITE_CONFIG.license}. Abierto los 7 días, de 8 AM a 8 PM.
+          </p>
         </div>
       </section>
 
-      {/* Spanish callback form + quick answers */}
-      <section id="formulario" className="scroll-mt-24 bg-background py-20">
-        <div className="mx-auto grid max-w-6xl gap-10 px-4 lg:grid-cols-2">
-          <div className="rounded-2xl border border-border bg-surface p-8 sm:p-10">
-            <h2 className="mb-2 text-2xl font-bold text-foreground">Pida que le llamemos</h2>
-            <p className="mb-6 text-muted">
-              Son cuatro preguntas nada más. La dirección y la hora las arregla con Yobani por
-              teléfono.
+      {/* Callback form + quick answers */}
+      <section id="formulario" className="cine-curtain scroll-mt-24 bg-[#EEF2EC] py-20 text-[#10201A] sm:py-28">
+        <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-2">
+          <div className="rounded-lg bg-white p-6 shadow-[0_24px_48px_-32px_rgb(11_26_20/0.45)] sm:p-10">
+            <h2 className={`${display} text-[clamp(2rem,4vw,3rem)]`}>Pida que le llamemos</h2>
+            <p className="mb-6 mt-3 text-[#10201A]/75">
+              Son cuatro preguntas nada más. La dirección y la hora las arregla con Yobani por teléfono.
             </p>
             <SpanishCallbackForm />
           </div>
 
           <div>
-            <h2 className="mb-2 text-2xl font-bold text-foreground">Preguntas comunes</h2>
-            <p className="mb-6 text-muted">
+            <h2 className={`${display} text-[clamp(2rem,4vw,3rem)]`}>Lo que la gente pregunta primero</h2>
+            <p className="mt-3 text-lg text-[#10201A]/75">
               ¿Prefiere hablar? Llame al{" "}
-              <a href={SITE_CONFIG.phoneTel} className="font-semibold text-primary underline">
+              <a href={SITE_CONFIG.phoneTel} className="font-semibold text-[#1B4332] underline underline-offset-4">
                 {SITE_CONFIG.phone}
               </a>
               . Yobani habla español.
             </p>
-            <div className="space-y-3">
+            <div className="mt-8 divide-y divide-[#10201A]/15 border-y border-[#10201A]/15">
               {quickAnswers.map((qa) => (
-                <details key={qa.q} className="group rounded-xl border border-border bg-surface p-5">
-                  <summary className="cursor-pointer list-none font-semibold text-foreground marker:hidden">
+                <details key={qa.q} className="group py-5">
+                  <summary
+                    className={`flex min-h-11 cursor-pointer list-none items-center justify-between gap-6 text-lg font-semibold ${focusRing} focus-visible:outline-[#1B4332]`}
+                  >
                     {qa.q}
+                    <span aria-hidden className="text-2xl leading-none text-[#1B4332] transition-transform group-open:rotate-45">
+                      +
+                    </span>
                   </summary>
-                  <p className="mt-3 text-sm leading-relaxed text-muted">{qa.a}</p>
+                  <p className="mt-3 max-w-2xl leading-relaxed text-[#10201A]/75">{qa.a}</p>
                 </details>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Meet Yobani */}
+      <section className="bg-[#1B4332] py-20 text-white sm:py-28">
+        <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-2">
+          <div className="relative aspect-[4/5] overflow-hidden rounded-lg lg:order-2">
+            <Image
+              src="/images/heroes/real-photo-1.jpg"
+              alt="Yobani con traje de protección sacando un panal de abejas de adentro de una pared"
+              fill
+              sizes="(min-width: 1024px) 50vw, 100vw"
+              className="object-cover"
+            />
+          </div>
+          <div>
+            <h2 className={`${display} text-[clamp(2.25rem,5vw,4rem)]`}>
+              La persona que le contesta es la persona que llega
+            </h2>
+            <div className="mt-6 max-w-xl space-y-4 text-lg leading-relaxed text-white/80">
+              <p>
+                Yogis Pest Control es Yobani Arreola. Él contesta el teléfono, hace la inspección y hace el trabajo. No
+                manda a otra persona.
+              </p>
+              <p>
+                Tiene licencia de operador de la Junta de Control de Plagas de California ({SITE_CONFIG.license}) y
+                licencia de trampeo de Fish and Wildlife ({SITE_CONFIG.trappingLicense}), que el estado pide para atrapar
+                mapaches, zorrillos y tlacuaches.
+              </p>
+              <p>
+                El presupuesto incluye fotos de cada entrada que encuentra, para que usted vea lo mismo que él. Los
+                productos se aplican según la etiqueta.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Reviews */}
+      <section className="bg-[#0B1A14] pb-28 pt-20 text-white sm:pb-36 sm:pt-28">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8">
+          <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+            <h2 className={`${display} text-[clamp(2.25rem,5vw,4rem)]`}>
+              {GOOGLE_PROFILE.reviewCount} reseñas en Google, todas de cinco estrellas
+            </h2>
             <a
-              href={SITE_CONFIG.phoneTel}
-              className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-xl bg-primary px-6 py-3 font-bold text-white transition-all hover:bg-primary-light"
+              href={GOOGLE_PROFILE.mapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-11 shrink-0 items-center text-base font-semibold text-[#D4A843] hover:text-[#E5BE5F] md:min-h-0"
             >
-              <Phone className="h-5 w-5" aria-hidden="true" />
-              Llame Ahora: {SITE_CONFIG.phone}
+              Ver las {GOOGLE_PROFILE.reviewCount} en Google
             </a>
           </div>
-        </div>
-      </section>
-
-      {/* Why Choose Us */}
-      <section className="bg-background py-20">
-        <div className="mx-auto max-w-7xl px-4">
-          <div className="mb-12 text-center">
-            <h2 className="mb-4 text-3xl font-bold text-foreground sm:text-4xl">
-              ¿Por Qué Elegir Yogis Pest Control?
-            </h2>
-            <p className="mx-auto max-w-2xl text-lg text-muted">
-              El dueño, Yobani Arreola, hace cada inspección y cada trabajo él mismo.
-            </p>
-          </div>
-          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-            {[
-              { icon: Clock, title: "Abierto 7 Días", desc: "De 8 AM a 8 PM, todos los días. Para una urgencia, llame y le decimos cuándo podemos llegar." },
-              { icon: Shield, title: "Con Licencia", desc: `Operador con licencia de California (${SITE_CONFIG.license}) y licencia de trampeo de Fish and Wildlife (${SITE_CONFIG.trappingLicense}). Productos aplicados según la etiqueta.` },
-              { icon: CheckCircle, title: "Fotos de Cada Entrada", desc: "El presupuesto incluye fotos de cada entrada que encontramos. El sellado tiene garantía de un año." },
-            ].map(({ icon: Icon, title, desc }) => (
-              <div key={title} className="rounded-xl border border-border bg-surface p-8 text-center transition-shadow hover:shadow-lg">
-                <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-primary/10">
-                  <Icon className="h-7 w-7 text-primary" />
+          <p className="mt-4 text-sm text-white/75">Los clientes las escribieron en inglés. Aquí están tal como las dejaron.</p>
+          <div className="mt-10 grid gap-6 md:grid-cols-3">
+            {reviews.map((r) => (
+              <figure key={r.name + r.date} className="rounded-lg bg-white/[0.06] p-6">
+                <div className="flex gap-0.5" role="img" aria-label={`${r.rating} de 5 estrellas`}>
+                  {Array.from({ length: r.rating }).map((_, i) => (
+                    <Star key={i} className="h-4 w-4 fill-[#D4A843] text-[#D4A843]" aria-hidden />
+                  ))}
                 </div>
-                <h3 className="mb-2 text-lg font-bold text-foreground">{title}</h3>
-                <p className="text-muted">{desc}</p>
-              </div>
+                <blockquote lang="en" className="mt-3 leading-relaxed text-white/90">
+                  &ldquo;{r.text}&rdquo;
+                </blockquote>
+                <figcaption className="mt-3 text-sm text-white/75">{r.name}</figcaption>
+              </figure>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Services */}
-      <section className="bg-surface-alt py-20">
-        <div className="mx-auto max-w-7xl px-4">
-          <div className="mb-12 text-center">
-            <h2 className="mb-4 text-3xl font-bold text-foreground sm:text-4xl">
-              Nuestros Servicios
-            </h2>
-            <p className="mx-auto max-w-2xl text-lg text-muted">
-              Ofrecemos soluciones completas para todo tipo de plagas.
+      {/* Services index */}
+      <section className="cine-curtain bg-[#EEF2EC] py-20 text-[#10201A] sm:py-28">
+        <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]">
+          <div>
+            <h2 className={`${display} text-[clamp(2rem,4vw,3.25rem)]`}>Lo que hacemos</h2>
+            <p className="mt-4 max-w-sm text-[#10201A]/75">
+              Las páginas de cada servicio están en inglés. Si tiene preguntas, llame o mándele un texto a Yobani en
+              español.
             </p>
           </div>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {services.map((service) => (
-              <Link
-                key={service.slug}
-                href={`/services/${service.slug}`}
-                className="group flex items-start gap-4 rounded-xl border border-border bg-surface p-6 transition-all hover:border-primary/30 hover:shadow-md"
-              >
-                <div>
-                  <h3 className="mb-1 font-bold text-foreground group-hover:text-primary">
-                    {service.name}
-                  </h3>
-                  <p className="text-sm text-muted">{service.desc}</p>
-                </div>
-                <ArrowRight className="mt-1 h-4 w-4 shrink-0 text-muted transition-colors group-hover:text-primary" />
-              </Link>
+          <ul className="grid gap-x-10 sm:grid-cols-2">
+            {services.map((s) => (
+              <li key={s.slug} className="border-b border-[#10201A]/15">
+                <Link
+                  href={`/services/${s.slug}`}
+                  hrefLang="en"
+                  className={`group block py-4 ${focusRing} focus-visible:outline-[#1B4332]`}
+                >
+                  <span className="block text-lg font-semibold text-[#1B4332] group-hover:underline group-hover:underline-offset-4">
+                    {s.name}
+                  </span>
+                  <span className="mt-0.5 block text-sm text-[#10201A]/70">{s.desc}</span>
+                </Link>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="bg-primary py-20">
-        <div className="mx-auto max-w-4xl px-4 text-center">
-          <h2 className="mb-4 text-3xl font-bold text-white sm:text-4xl">
-            ¿Tiene un Problema de Plagas?
-          </h2>
-          <p className="mb-8 text-lg text-white/70">
-            Llámenos hoy para una inspección gratuita. Hablamos español.
+      {/* Closing call */}
+      <section className="cine-curtain bg-[#D4A843] py-20 text-[#0B1A14] sm:py-24">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8">
+          <p className="max-w-xl text-lg text-[#0B1A14]/75">
+            ¿Los volvió a oír esta noche? Llame y le decimos qué tan pronto podemos ir.
           </p>
-          <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-            <a
-              href={SITE_CONFIG.phoneTel}
-              className="flex items-center gap-2 rounded-xl bg-accent px-8 py-4 text-lg font-bold text-primary-dark transition-all hover:-translate-y-0.5 hover:bg-accent-light hover:shadow-lg"
-            >
-              <Phone className="h-5 w-5" />
-              {SITE_CONFIG.phone}
+          <a
+            href={SITE_CONFIG.phoneTel}
+            className={`mt-4 inline-flex items-center gap-4 font-[family-name:var(--font-condensed)] text-[clamp(3rem,10vw,8rem)] font-extrabold leading-none text-[#1B4332] [font-stretch:70%] hover:text-[#0B1A14] ${focusRing} focus-visible:outline-[#0B1A14]`}
+          >
+            <Phone className="h-[0.6em] w-[0.6em]" aria-hidden />
+            {SITE_CONFIG.phone}
+          </a>
+          <p className="mt-6 text-[#0B1A14]/75">
+            También puede{" "}
+            <SpanishTextLink location="es_closing" className="font-semibold text-[#0B1A14] underline underline-offset-4">
+              mandarle un texto con una foto
+            </SpanishTextLink>{" "}
+            o{" "}
+            <a href="#formulario" className="font-semibold text-[#0B1A14] underline underline-offset-4">
+              pedir que le llame
             </a>
-            <Link
-              href="/contact"
-              className="flex items-center gap-2 rounded-xl border-2 border-white/30 px-8 py-4 text-lg font-semibold text-white transition-all hover:border-white hover:bg-white/10"
-            >
-              Contáctenos <ArrowRight className="h-5 w-5" />
-            </Link>
-          </div>
+            . Abierto los 7 días, de 8 AM a 8 PM.
+          </p>
         </div>
       </section>
 
-      {/* JSON-LD */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -236,7 +304,7 @@ export default function SpanishPage() {
             inLanguage: "es-US",
             name: "Control de Plagas en Orange County y Los Angeles County, CA",
             description:
-              "Control de plagas con licencia en Orange County y el sureste de Los Angeles County, con base en Santa Ana. Inspección gratuita.",
+              "Control de plagas con licencia en Orange County y el sureste de Los Angeles County, con base en Santa Ana. Inspección gratis.",
             about: { "@id": BUSINESS_ID },
           }),
         }}
