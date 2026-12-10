@@ -48,7 +48,7 @@ export const servicesData: ServiceData[] = [
         "Strategic placement of traps and monitoring stations",
         "Exclusion repairs: sealing gaps, vents, and entry points",
         "Attic cleanup and sanitation if contaminated",
-        "Follow-up inspection to ensure complete elimination",
+        "Follow-up visits to check traps until activity stops",
       ],
       prevention: [
         "Seal all gaps and cracks larger than 1/4 inch around your home's exterior",
@@ -61,7 +61,7 @@ export const servicesData: ServiceData[] = [
     },
     faqs: [
       { question: "How much does rodent control cost in Orange County?", answer: "Rodent control in Orange County typically ranges from $200 to $500 depending on the severity of the infestation and the size of your property. We offer free inspections so you know exactly what you're dealing with before committing to treatment." },
-      { question: "How long does rodent removal take?", answer: "Most rodent infestations can be resolved within 1-2 weeks. The initial trapping and exclusion work is done in the first visit, with follow-up visits to remove traps and verify elimination. Severe infestations may require additional time." },
+      { question: "How long does rodent removal take?", answer: "It depends on how many rats are inside and how many ways in there are. Yobani sets traps and seals the entry points he finds, then comes back to check the traps until there is no more activity. Many homes take two to four visits over a few weeks. He will give you his plan after the free inspection." },
       { question: "Are your rodent control methods safe for pets?", answer: "Yes. We use tamper-resistant bait stations and snap traps that are placed in areas inaccessible to pets and children. We never use loose poison that could harm your family or animals." },
       { question: "What's the difference between rats and mice?", answer: "Rats are larger (up to 18 inches including tail), leave larger droppings, and cause more structural damage. Mice are smaller (up to 7 inches), reproduce faster, and can squeeze through tiny gaps. Both require different treatment approaches." },
     ],
@@ -69,7 +69,7 @@ export const servicesData: ServiceData[] = [
   {
     slug: "cockroach-control",
     name: "Cockroach Control",
-    shortDesc: "Complete roach elimination",
+    shortDesc: "Roach baiting and follow-up visits",
     metaTitle: "Cockroach Exterminator in Orange County, CA",
     metaDescription: "Cockroach control in Orange and LA County. German, American and Oriental roach treatment for homes and businesses. Free inspection. Call 714-323-8262.",
     heroHeadline: "Expert Cockroach Control in Orange County",
