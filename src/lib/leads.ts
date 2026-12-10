@@ -148,7 +148,9 @@ export function checkSpam(input: {
   if (typeof input.honeypot === "string" && input.honeypot.trim() !== "") return "drop";
 
   const started = Number(input.startedAt);
-  if (Number.isFinite(started) && started > 0 && Date.now() - started < 3000) return "drop";
+  // Filled in under 3 seconds usually means a bot, but autofill can do it too, so a
+  // fast entry that describes a pest problem is kept and flagged, never thrown away.
+  const tooFast = Number.isFinite(started) && started > 0 && Date.now() - started < 3000;
 
   const message = input.message.trim();
   // A "message" that is only a phone number, digits or a link is a scraper.
@@ -160,6 +162,7 @@ export function checkSpam(input: {
 
   if (pitchHits >= 3) return "drop";
   if (pitchHits >= 1 || links >= 2) return mentionsPests ? "suspect" : "drop";
+  if (tooFast) return mentionsPests ? "suspect" : "drop";
   return "ok";
 }
 // Best-effort, per-instance rate limit. Serverless instances don't share memory,

@@ -306,7 +306,7 @@ export const servicesData: ServiceData[] = [
       overview: "After a rodent or wildlife infestation, your attic can be left with contaminated insulation, droppings, urine, and nesting materials. This creates health hazards and attracts new pests. At Yogis Pest Control, we provide complete attic cleanout and restoration services — removing contaminated materials, sanitizing the space, and installing new insulation.",
       signs: ["Foul odor coming from the attic", "Stained or compressed insulation", "Visible droppings, urine stains, or nesting materials", "Damaged ductwork or wiring in the attic", "Increased allergy symptoms in the home"],
       risks: ["Airborne pathogens from rodent droppings (hantavirus)", "Contaminated insulation loses R-value, increasing energy costs", "Damaged wiring creates fire hazards", "Pest waste attracts new infestations"],
-      process: ["Full attic inspection and contamination assessment", "Remove all contaminated insulation and debris", "Vacuum and remove all droppings and nesting materials", "Sanitize and deodorize the entire attic space", "Repair any damaged ductwork or wiring", "Install new insulation to restore energy efficiency"],
+      process: ["Full attic inspection and contamination assessment", "Remove all contaminated insulation and debris", "Vacuum and remove all droppings and nesting materials", "Sanitize and deodorize the entire attic space", "Photograph any damaged ductwork or wiring so an HVAC contractor or electrician can repair it", "Install new insulation to restore energy efficiency"],
       prevention: ["Address any pest infestation immediately", "Schedule regular attic inspections", "Ensure proper exclusion to prevent re-entry", "Maintain adequate attic ventilation"],
     },
     faqs: [

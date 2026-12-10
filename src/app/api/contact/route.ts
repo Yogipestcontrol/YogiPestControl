@@ -59,7 +59,7 @@ export async function POST(request: Request) {
     const mapsUrl = address
       ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(fullAddress)}`
       : "";
-    const flag = verdict === "suspect" ? "[Likely sales pitch] " : "";
+    const flag = verdict === "suspect" ? "[Possible spam, please check] " : "";
     const kind = source === "free-inspection" ? "Free Inspection Request" : "Contact Lead";
 
     await sendLeadNotification({

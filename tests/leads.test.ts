@@ -65,7 +65,8 @@ describe("checkSpam: bot checks", () => {
     expect(checkSpam({ honeypot: "x", message: "rats in attic" })).toBe("drop");
   });
   it("drops forms filled in under 3 seconds", () => {
-    expect(checkSpam({ startedAt: Date.now() - 500, message: "rats in attic" })).toBe("drop");
+    expect(checkSpam({ startedAt: Date.now() - 500, message: "rats in attic" })).toBe("suspect");
+    expect(checkSpam({ startedAt: Date.now() - 500, message: "hello there friend" })).toBe("drop");
   });
   it("drops number-only messages", () => {
     expect(checkSpam({ ...human, message: "7145550123" })).toBe("drop");

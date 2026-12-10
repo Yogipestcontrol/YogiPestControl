@@ -103,11 +103,11 @@ export function NightToDayHero({ rating, reviewCount }: { rating: number; review
                 day ? "translate-y-0 opacity-100 delay-300" : "translate-y-6 opacity-0"
               }`}
             >
-              By morning,
+              Call him.
               <br />
-              Yobani&apos;s in
+              Yobani comes
               <br />
-              your driveway.
+              out himself.
             </p>
           </div>
 
@@ -126,7 +126,7 @@ export function NightToDayHero({ rating, reviewCount }: { rating: number; review
             </Link>
           </div>
           <p className="mt-5 text-sm text-white/70">
-            {rating.toFixed(1)} stars from {reviewCount} reviews on Google and HomeAdvisor. CA license {SITE_CONFIG.license}. Open 7 days, 8AM to 8PM.
+            {rating.toFixed(1)} stars from {reviewCount} Google reviews. CA license {SITE_CONFIG.license}. Open 7 days, 8AM to 8PM.
           </p>
         </div>
       </div>

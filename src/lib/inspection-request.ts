@@ -383,7 +383,7 @@ export async function submitInspectionRequest(
     notes: notesForEmail,
   });
   const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(fullAddress)}`;
-  const flag = verdict === "suspect" ? "[Likely sales pitch] " : "";
+  const flag = verdict === "suspect" ? "[Possible spam, please check] " : "";
 
   await sendLeadNotification({
     subject: `${flag}${SOURCE_TAG[source]}New Booking: ${subjectSafe(v.name)} — ${subjectSafe(v.pestName, 40)} in ${subjectSafe(v.cityName, 40)}`,
