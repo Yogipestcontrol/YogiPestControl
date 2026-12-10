@@ -333,7 +333,7 @@ export function bookingConfirmationEmail(data: {
   const firstName = data.name.split(" ")[0];
   return emailWrapper(`
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
-      <tr>${headerBanner(`You're all set, ${firstName}!`, "Your free pest inspection has been scheduled")}</tr>
+      <tr>${headerBanner(`You're all set, ${firstName}!`, "We got your free inspection request")}</tr>
       <tr>
         <td style="padding: 32px;">
           <!-- Appointment Card -->
@@ -356,7 +356,7 @@ export function bookingConfirmationEmail(data: {
                   <div style="width: 24px; height: 24px; background: ${BRAND.dark}; border-radius: 50%; text-align: center; line-height: 24px; font-size: 12px; font-weight: 700; color: ${BRAND.goldLight};">1</div>
                 </td>
                 <td style="padding: 8px 0 8px 12px; font-size: 14px; color: ${BRAND.textLight}; line-height: 1.5;">
-                  <strong style="color: ${BRAND.text};">Confirmation call</strong> — we'll call you to verify the details
+                  <strong style="color: ${BRAND.text};">Confirmation call</strong>: Yobani will call you to confirm a time
                 </td>
               </tr>
               <tr>
@@ -364,7 +364,7 @@ export function bookingConfirmationEmail(data: {
                   <div style="width: 24px; height: 24px; background: ${BRAND.dark}; border-radius: 50%; text-align: center; line-height: 24px; font-size: 12px; font-weight: 700; color: ${BRAND.goldLight};">2</div>
                 </td>
                 <td style="padding: 8px 0 8px 12px; font-size: 14px; color: ${BRAND.textLight}; line-height: 1.5;">
-                  <strong style="color: ${BRAND.text};">Thorough inspection</strong> — a licensed tech inspects your property
+                  <strong style="color: ${BRAND.text};">Thorough inspection</strong>: Yobani, a licensed operator, inspects your property
                 </td>
               </tr>
               <tr>
@@ -372,7 +372,7 @@ export function bookingConfirmationEmail(data: {
                   <div style="width: 24px; height: 24px; background: ${BRAND.dark}; border-radius: 50%; text-align: center; line-height: 24px; font-size: 12px; font-weight: 700; color: ${BRAND.goldLight};">3</div>
                 </td>
                 <td style="padding: 8px 0 8px 12px; font-size: 14px; color: ${BRAND.textLight}; line-height: 1.5;">
-                  <strong style="color: ${BRAND.text};">Custom treatment plan</strong> — with transparent pricing, no surprises
+                  <strong style="color: ${BRAND.text};">Treatment plan</strong>: a written estimate with photos before any work
                 </td>
               </tr>
             </table>
@@ -386,7 +386,7 @@ export function bookingConfirmationEmail(data: {
           </div>
 
           <p style="font-size: 14px; color: ${BRAND.textLight}; margin: 0 0 4px; text-align: center;">
-            Need to reschedule? No problem — just call us:
+            Need to change the time? Just call:
           </p>
 
           ${ctaButton("Call (714) 323-8262", "tel:7143238262", "gold")}

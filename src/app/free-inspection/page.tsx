@@ -83,8 +83,7 @@ export default function FreeInspectionPage() {
                 Book Your Free Inspection
               </h2>
               <p className="mb-6 text-sm text-muted">
-                Fill out this quick form and we&apos;ll call you within 30 minutes to
-                confirm your appointment.
+                Fill out this quick form and Yobani will call you to set up a time.
               </p>
               <FreeInspectionForm />
             </div>

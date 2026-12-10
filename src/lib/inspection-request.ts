@@ -481,7 +481,7 @@ export async function submitInspectionRequest(
   } else if (verdict === "ok") {
     await sendConfirmation({
       to: v.email,
-      subject: "Your inspection is booked! — Yogis Pest Control",
+      subject: "We got your inspection request | Yogis Pest Control",
       html: bookingConfirmationEmail({
         name: safe.name,
         date: safe.date,
