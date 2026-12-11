@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",
-    "gen:openapi": "node scripts/gen-openapi-cities.mjs"
+    "gen:openapi": "node scripts/gen-openapi-cities.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.1",
