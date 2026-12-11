@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Phone, MessageSquare, Mail, MapPin, Clock, ShieldCheck, Star } from "lucide-react";
 import { SITE_CONFIG, SERVICES, OC_CITIES, LA_CITIES } from "@/lib/constants";
-import { GOOGLE_PROFILE } from "@/data/reviews";
+import { GOOGLE_PROFILE, REVIEWS_LABEL } from "@/data/reviews";
 import { TextYobaniLink } from "@/components/TextYobaniLink";
 
 const highPriorityCities = [
@@ -58,7 +58,7 @@ export function Footer() {
                 className="flex min-h-11 items-center gap-2 transition-colors hover:text-accent md:min-h-0"
               >
                 <Star className="h-4 w-4 shrink-0 fill-accent text-accent" />
-                {GOOGLE_PROFILE.rating.toFixed(1)} stars, {GOOGLE_PROFILE.reviewCount} Google reviews
+                {GOOGLE_PROFILE.rating.toFixed(1)} stars, {REVIEWS_LABEL}
               </a>
               <div className="flex items-center gap-2 text-white/70">
                 <Clock className="h-4 w-4 shrink-0" />

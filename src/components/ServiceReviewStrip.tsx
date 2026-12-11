@@ -1,5 +1,5 @@
 import { ExternalLink, Star } from "lucide-react";
-import { GOOGLE_PROFILE, GOOGLE_REVIEWS, reviewMonth, type Review } from "@/data/reviews";
+import { GOOGLE_PROFILE, GOOGLE_REVIEWS, REVIEWS_LABEL, reviewMonth, type Review } from "@/data/reviews";
 
 // Which review tags (Review.service in src/data/reviews.ts) count as relevant for each
 // service page, best match first. Services with fewer than two matches are topped up
@@ -78,7 +78,7 @@ export function ServiceReviewStrip({ slug }: { slug: string }) {
           <div className="mt-2 flex items-center gap-2 text-sm text-muted">
             <Stars rating={Math.round(GOOGLE_PROFILE.rating)} />
             <span>
-              {GOOGLE_PROFILE.rating.toFixed(1)} from {GOOGLE_PROFILE.reviewCount} Google reviews
+              {GOOGLE_PROFILE.rating.toFixed(1)} from {REVIEWS_LABEL}
             </span>
           </div>
         </div>

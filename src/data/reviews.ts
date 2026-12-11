@@ -11,13 +11,22 @@ export const GOOGLE_PROFILE = {
   writeReviewUrl: "https://g.page/r/CSKOVZC37LFCEBM/review",
 } as const;
 
-export const HOMEADVISOR_PROFILE = {
+// Angi and HomeAdvisor share one review list (21 on 2026-12-10). 5 of those are copies of
+// his Google reviews and 1 is posted twice, so only the 15 written on Angi count here.
+// Recount by hand when it changes: never count the "Google Review" copies.
+export const ANGI_PROFILE = {
   rating: 5.0,
-  reviewCount: 13,
+  reviewCount: 15,
+  asOf: "2026-12-10",
+  url: "https://www.angi.com/companylist/us/ca/anaheim/yogis-pest-control-reviews-1.htm",
 } as const;
+/** @deprecated use ANGI_PROFILE (same list). */
+export const HOMEADVISOR_PROFILE = ANGI_PROFILE;
 
-/** All verified five-star reviews across Google and HomeAdvisor. */
-export const TOTAL_REVIEWS = GOOGLE_PROFILE.reviewCount + HOMEADVISOR_PROFILE.reviewCount;
+/** All five-star reviews across Google and Angi, with no review counted twice. */
+export const TOTAL_REVIEWS = GOOGLE_PROFILE.reviewCount + ANGI_PROFILE.reviewCount;
+/** Short label, e.g. "26 reviews on Google and Angi". */
+export const REVIEWS_LABEL = `${TOTAL_REVIEWS} reviews on Google and Angi`;
 
 export interface Review {
   name: string;

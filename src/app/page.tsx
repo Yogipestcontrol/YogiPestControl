@@ -8,7 +8,7 @@ import { CoverageMap } from "@/components/home/CoverageMap";
 import { SeasonalBanner } from "@/components/SeasonalBanner";
 import { faqJsonLd } from "@/components/ContentBlocks";
 import { SITE_CONFIG, SERVICES } from "@/lib/constants";
-import { GOOGLE_PROFILE, GOOGLE_REVIEWS, HOMEADVISOR_PROFILE } from "@/data/reviews";
+import { ANGI_PROFILE, GOOGLE_PROFILE, GOOGLE_REVIEWS, TOTAL_REVIEWS } from "@/data/reviews";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
@@ -58,7 +58,7 @@ const FAQS = [
 export default function Home() {
   return (
     <>
-      <NightToDayHero rating={GOOGLE_PROFILE.rating} reviewCount={GOOGLE_PROFILE.reviewCount} />
+      <NightToDayHero rating={GOOGLE_PROFILE.rating} reviewCount={TOTAL_REVIEWS} />
 
       <SeasonalBanner initialMonth={new Date().getMonth()} />
 
@@ -109,7 +109,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
             <h2 className="font-[family-name:var(--font-condensed)] text-[clamp(2.25rem,5vw,4rem)] font-extrabold uppercase leading-[0.95] [font-stretch:75%]">
-              {GOOGLE_PROFILE.reviewCount} Google reviews, every one five stars
+              {TOTAL_REVIEWS} reviews on Google and Angi, every one five stars
             </h2>
             <a
               href={GOOGLE_PROFILE.mapsUrl}
@@ -134,7 +134,11 @@ export default function Home() {
             ))}
           </div>
           <p className="mt-4 text-sm text-white/75">
-            Also rated {HOMEADVISOR_PROFILE.rating.toFixed(1)} from {HOMEADVISOR_PROFILE.reviewCount} reviews on HomeAdvisor.{" "}
+            {GOOGLE_PROFILE.reviewCount} on Google and {ANGI_PROFILE.reviewCount} on{" "}
+            <a href={ANGI_PROFILE.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
+              Angi
+            </a>
+            .{" "}
             <Link href="/reviews" className="font-semibold text-white underline underline-offset-4">
               See all reviews
             </Link>

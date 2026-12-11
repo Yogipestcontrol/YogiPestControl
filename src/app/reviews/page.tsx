@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Star, ArrowRight, ExternalLink } from "lucide-react";
 import { CTABanner } from "@/components/CTABanner";
 import { heroImages } from "@/lib/images";
-import { GOOGLE_PROFILE, GOOGLE_REVIEWS, HOMEADVISOR_PROFILE, reviewMonth } from "@/data/reviews";
+import { GOOGLE_PROFILE, GOOGLE_REVIEWS, ANGI_PROFILE, reviewMonth } from "@/data/reviews";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
@@ -63,9 +63,8 @@ export default function ReviewsPage() {
             <div>
               <StarRating rating={Math.round(GOOGLE_PROFILE.rating)} size="h-7 w-7" />
               <div className="mt-1 text-sm text-muted">
-                {GOOGLE_PROFILE.reviewCount} Google reviews &middot; also{" "}
-                {HOMEADVISOR_PROFILE.rating.toFixed(1)} from {HOMEADVISOR_PROFILE.reviewCount} reviews on
-                HomeAdvisor
+                {GOOGLE_PROFILE.reviewCount + ANGI_PROFILE.reviewCount} reviews: {GOOGLE_PROFILE.reviewCount} on Google
+                and {ANGI_PROFILE.reviewCount} on Angi, all five stars
               </div>
               <a
                 href={GOOGLE_PROFILE.mapsUrl}

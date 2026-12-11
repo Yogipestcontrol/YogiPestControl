@@ -4,7 +4,7 @@ import { ArrowRight, Shield, Heart, Leaf, Users, MapPin, Award } from "lucide-re
 import { CTABanner } from "@/components/CTABanner";
 import { GuaranteeBadges } from "@/components/GuaranteeBadges";
 import { SITE_CONFIG } from "@/lib/constants";
-import { GOOGLE_PROFILE } from "@/data/reviews";
+import { GOOGLE_PROFILE, REVIEWS_LABEL } from "@/data/reviews";
 import { heroImages } from "@/lib/images";
 import { pageMeta } from "@/lib/seo";
 
@@ -115,7 +115,7 @@ export default function AboutPage() {
               </div>
               <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3">
                 {[
-                  { stat: `${GOOGLE_PROFILE.rating.toFixed(1)}★`, label: `${GOOGLE_PROFILE.reviewCount} Google reviews` },
+                  { stat: `${GOOGLE_PROFILE.rating.toFixed(1)}★`, label: REVIEWS_LABEL },
                   { stat: SITE_CONFIG.license, label: "CA SPCB license" },
                   { stat: SITE_CONFIG.trappingLicense, label: "CDFW trapping license" },
                   { stat: `Est. ${SITE_CONFIG.founded}`, label: "Based in Santa Ana" },

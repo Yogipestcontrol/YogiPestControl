@@ -135,7 +135,7 @@ export function NightToDayHero({ rating, reviewCount }: { rating: number; review
             </Link>
           </div>
           <p className="mt-5 text-sm text-white/70">
-            {rating.toFixed(1)} stars from {reviewCount} Google reviews. CA license {SITE_CONFIG.license}. Open 7 days, 8AM to 8PM.
+            {rating.toFixed(1)} stars from {reviewCount} reviews on Google and Angi. CA license {SITE_CONFIG.license}. Open 7 days, 8AM to 8PM.
           </p>
         </div>
       </div>

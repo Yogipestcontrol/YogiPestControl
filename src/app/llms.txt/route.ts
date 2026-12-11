@@ -1,7 +1,7 @@
 import { SITE_CONFIG, SERVICE_CITIES, COUNTY_LABEL, type ServiceCounty } from "@/lib/constants";
 import { servicesData } from "@/data/services";
 import { blogPosts } from "@/data/blog-posts";
-import { GOOGLE_PROFILE, HOMEADVISOR_PROFILE } from "@/data/reviews";
+import { GOOGLE_PROFILE, ANGI_PROFILE } from "@/data/reviews";
 import { CITY_SERVICE_PAGES } from "@/data/city-services";
 import { HUB_GUIDES } from "@/app/api/mcp/business-info";
 
@@ -46,7 +46,8 @@ ${specialtyPages.map((p) => `- [${p.h1}](${url}/areas-we-serve/${p.citySlug}/${p
 - License: CA Structural Pest Control Board ${SITE_CONFIG.license} (verify at https://www.pestboard.ca.gov)
 - Trapping license: California Department of Fish and Wildlife ${SITE_CONFIG.trappingLicense}
 - Google rating: ${GOOGLE_PROFILE.rating.toFixed(1)} from ${GOOGLE_PROFILE.reviewCount} reviews (${GOOGLE_PROFILE.mapsUrl})
-- HomeAdvisor rating: ${HOMEADVISOR_PROFILE.rating.toFixed(1)} from ${HOMEADVISOR_PROFILE.reviewCount} reviews
+- Angi (also HomeAdvisor) rating: ${ANGI_PROFILE.rating.toFixed(1)} from ${ANGI_PROFILE.reviewCount} reviews written there (${ANGI_PROFILE.url})
+- Total: ${GOOGLE_PROFILE.reviewCount + ANGI_PROFILE.reviewCount} five-star reviews on Google and Angi
 - Free inspections, open 7 days a week
 - Languages: English, Spanish
 - Book: ${url}/book (or call). Cities not listed below: call ${SITE_CONFIG.phone} to check coverage.

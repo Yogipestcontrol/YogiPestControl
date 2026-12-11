@@ -3,7 +3,7 @@ import { Phone, CheckCircle, Shield, Clock, Leaf, Star } from "lucide-react";
 import { GuaranteeBadges } from "@/components/GuaranteeBadges";
 import { FreeInspectionForm } from "@/components/FreeInspectionForm";
 import { SITE_CONFIG, SERVICE_CITIES } from "@/lib/constants";
-import { GOOGLE_PROFILE } from "@/data/reviews";
+import { GOOGLE_PROFILE, TOTAL_REVIEWS } from "@/data/reviews";
 import { heroImages } from "@/lib/images";
 import { pageMeta } from "@/lib/seo";
 
@@ -19,7 +19,7 @@ const trustPoints = [
   { icon: Shield, text: `CA Licensed Operator (${SITE_CONFIG.license})` },
   { icon: Leaf, text: "EPA-Registered Products, Applied Per Label" },
   { icon: CheckCircle, text: "1-Year Warranty on Sealing Work" },
-  { icon: Star, text: `${GOOGLE_PROFILE.rating.toFixed(1)} Stars on Google (${GOOGLE_PROFILE.reviewCount} reviews)` },
+  { icon: Star, text: `${GOOGLE_PROFILE.rating.toFixed(1)} Stars on Google and Angi (${TOTAL_REVIEWS} reviews)` },
 ];
 
 export default function FreeInspectionPage() {
@@ -110,7 +110,7 @@ export default function FreeInspectionPage() {
               {GOOGLE_PROFILE.rating.toFixed(1)} out of 5 Stars on Google
             </p>
             <p className="mb-6 text-muted">
-              From {GOOGLE_PROFILE.reviewCount} verified Google reviews.{" "}
+              From {TOTAL_REVIEWS} reviews on Google and Angi.{" "}
               <a href={GOOGLE_PROFILE.mapsUrl} target="_blank" rel="noopener noreferrer" className="font-medium text-primary hover:text-primary-light">
                 Read them on Google
               </a>

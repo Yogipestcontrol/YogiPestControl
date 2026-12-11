@@ -3,7 +3,7 @@ import Image from "next/image";
 import { Phone, Star } from "lucide-react";
 import { pageMeta, BUSINESS_ID } from "@/lib/seo";
 import { SITE_CONFIG } from "@/lib/constants";
-import { GOOGLE_PROFILE, GOOGLE_REVIEWS } from "@/data/reviews";
+import { GOOGLE_PROFILE, GOOGLE_REVIEWS, TOTAL_REVIEWS } from "@/data/reviews";
 import { SpanishCallbackForm } from "@/components/SpanishCallbackForm";
 import { SpanishTextLink } from "@/components/SpanishTextLink";
 import { HtmlLang } from "@/components/HtmlLang";
@@ -122,7 +122,7 @@ export default function SpanishPage() {
             <a href="#formulario" className="font-semibold text-white underline underline-offset-4 hover:text-[#D4A843]">
               O pida que Yobani le llame
             </a>
-            . {GOOGLE_PROFILE.rating.toFixed(1)} estrellas en {GOOGLE_PROFILE.reviewCount} reseñas de Google. Licencia de
+            . {GOOGLE_PROFILE.rating.toFixed(1)} estrellas en {TOTAL_REVIEWS} reseñas de Google y Angi. Licencia de
             California {SITE_CONFIG.license}. Abierto los 7 días, de 8 AM a 8 PM.
           </p>
         </div>
@@ -207,7 +207,7 @@ export default function SpanishPage() {
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
             <h2 className={`${display} text-[clamp(2.25rem,5vw,4rem)]`}>
-              {GOOGLE_PROFILE.reviewCount} reseñas en Google, todas de cinco estrellas
+              {TOTAL_REVIEWS} reseñas en Google y Angi, todas de cinco estrellas
             </h2>
             <a
               href={GOOGLE_PROFILE.mapsUrl}

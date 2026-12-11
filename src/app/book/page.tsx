@@ -3,10 +3,10 @@
 import Image from "next/image";
 import { Clock, Phone, ShieldCheck, Star } from "lucide-react";
 import { SITE_CONFIG } from "@/lib/constants";
-import { GOOGLE_PROFILE } from "@/data/reviews";
+import { GOOGLE_PROFILE, REVIEWS_LABEL } from "@/data/reviews";
 import { FreeInspectionForm } from "@/components/FreeInspectionForm";
 
-const reviewsLabel = `${GOOGLE_PROFILE.rating.toFixed(1)} from ${GOOGLE_PROFILE.reviewCount} Google reviews`;
+const reviewsLabel = `${GOOGLE_PROFILE.rating.toFixed(1)} from ${REVIEWS_LABEL}`;
 
 /** Compact trust strip shown under the form heading on phones and tablets. */
 function TrustStrip() {
